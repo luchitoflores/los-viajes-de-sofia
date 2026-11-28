@@ -333,6 +333,20 @@
         "frameRate": 3,
         "anchorY": 1
       }
+    },
+    "cave-entry-shaft": {
+      "src": "assets/cave-entry-shaft.png",
+      "width": 1672,
+      "height": 941,
+      "kind": "rock",
+      "label": "Entrada por caída · pozo de la caverna"
+    },
+    "cave-key": {
+      "src": "assets/cave-key.png",
+      "width": 96,
+      "height": 96,
+      "kind": "scroll",
+      "label": "Llave de las cadenas"
     }
   },
   "terrain": "terrain",
@@ -602,23 +616,25 @@
       "template": "room",
       "name": "A · Entrada de la caverna",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "background-61c24302-657d-44b5-9feb-0151f5558d05",
+      "background": "cave-entry-shaft",
       "backgroundGround": 420,
       "width": 1280,
       "floor": 560,
       "spawn": {
-        "x": 160,
+        "x": 275,
         "y": 560
       },
       "items": [
         {
           "id": "entrada-planeta",
           "type": "door",
-          "x": 141,
-          "y": 520,
-          "label": "Regresar al planeta",
-          "integrated": true,
-          "behavior": "entrada-planeta"
+          "x": 900,
+          "y": 560,
+          "label": "Portal de regreso a la superficie",
+          "integrated": false,
+          "behavior": "entrada-planeta",
+          "asset": "surface-portal",
+          "tooltip": "Este portal permite regresar con Platón. El pozo por el que caíste no se puede escalar."
         },
         {
           "id": "entrada-prisioneros",
@@ -693,7 +709,10 @@
           "to": 320,
           "behavior": "evento-entrada"
         }
-      ]
+      ],
+      "entryFall": {
+        "height": 400
+      }
     },
     "prisioneros": {
       "viewport": {
@@ -893,81 +912,6 @@
           "passage": "left"
         },
         {
-          "id": "objeto-fuego",
-          "type": "vase",
-          "x": 349,
-          "y": 544,
-          "label": "Examinar la fuente de fuego",
-          "integrated": true,
-          "behavior": "examinar-fuego",
-          "hotspot": {
-            "x": 349,
-            "y": 479,
-            "w": 180,
-            "h": 300
-          }
-        },
-        {
-          "id": "objeto-caballo",
-          "type": "vase",
-          "x": 530,
-          "y": 555,
-          "label": "Examinar la figura de caballo",
-          "integrated": true,
-          "behavior": "examinar-caballo",
-          "hotspot": {
-            "x": 530,
-            "y": 345,
-            "w": 190,
-            "h": 190
-          }
-        },
-        {
-          "id": "objeto-vasija",
-          "type": "vase",
-          "x": 208,
-          "y": 552,
-          "label": "Examinar la vasija",
-          "integrated": true,
-          "behavior": "examinar-vasija",
-          "hotspot": {
-            "x": 208,
-            "y": 532,
-            "w": 105,
-            "h": 190
-          }
-        },
-        {
-          "id": "objeto-figura",
-          "type": "vase",
-          "x": 704,
-          "y": 554,
-          "label": "Examinar la figura humana",
-          "integrated": true,
-          "behavior": "examinar-figura",
-          "hotspot": {
-            "x": 704,
-            "y": 344,
-            "w": 120,
-            "h": 210
-          }
-        },
-        {
-          "id": "muro-proyeccion",
-          "type": "shadows",
-          "x": 963,
-          "y": 534,
-          "label": "Relacionar luz, objetos y proyección",
-          "integrated": true,
-          "behavior": "comprender-sombras",
-          "hotspot": {
-            "x": 963,
-            "y": 494,
-            "w": 180,
-            "h": 300
-          }
-        },
-        {
           "id": "fuego-ascenso",
           "type": "door",
           "x": 1226,
@@ -983,14 +927,6 @@
           },
           "tooltip": "Este arco conduce al camino del ascenso. Puedes cruzarlo cuando el prisionero esté liberado.",
           "passage": "right"
-        },
-        {
-          "id": "object-efdaf7f3-cf56-4375-b5a9-24d24f3032fb",
-          "type": "scroll",
-          "x": 845,
-          "y": 335,
-          "label": "pergamino",
-          "asset": "vase"
         }
       ],
       "regions": [
@@ -1035,10 +971,8 @@
             "width": 64,
             "height": 138
           },
-          "triggerRadius": 310,
-          "requires": [
-            "prisionero_escuchado"
-          ],
+          "triggerRadius": 120,
+          "requires": [],
           "beforeDialogue": "encapuchado-inicio",
           "afterDialogue": "encapuchado-victoria",
           "victoryFlag": "encapuchado_vencido",
@@ -1068,7 +1002,16 @@
               "height": 126
             }
           },
-          "characterId": "encapuchado"
+          "characterId": "encapuchado",
+          "trigger": "interact",
+          "reward": {
+            "flags": [
+              "llave_caverna_obtenida"
+            ],
+            "items": [
+              "llave-caverna"
+            ]
+          }
         }
       ]
     },
@@ -1511,7 +1454,7 @@
       "actions": [
         {
           "type": "activate",
-          "text": "Las cadenas se abren. El mismo prisionero se incorpora, da sus primeros pasos y se coloca junto a Sofía.",
+          "text": "Sofía abre las cadenas con la llave. El prisionero se incorpora y decide acompañarla.",
           "reward": {
             "flags": [
               "prisionero_liberado"
@@ -1520,9 +1463,10 @@
         }
       ],
       "requires": [
-        "prisionero_acepta"
+        "prisionero_acepta",
+        "llave_caverna_obtenida"
       ],
-      "blockedText": "Primero conversa con el prisionero y escucha si acepta salir contigo."
+      "blockedText": "Conversa con el prisionero para que decida salir. Necesitas la llave que guarda el encapuchado en la sala del fuego."
     },
     "encuentro-ascenso": {
       "actions": [
@@ -1994,7 +1938,7 @@
         },
         "evidencias": {
           "speaker": "Sofía",
-          "text": "Encontré un fuego y objetos que interrumpen su luz. La pared muestra proyecciones, no los objetos mismos.",
+          "text": "El encapuchado me explicó que el fuego proyecta las figuras sobre la pared. He conseguido la llave de tus cadenas. ¿Quieres comprobar conmigo qué hay más allá?",
           "choices": [
             {
               "id": "mostrar",
@@ -2022,7 +1966,7 @@
         },
         "aceptar": {
           "speaker": "El prisionero",
-          "text": "Quiero intentarlo. Abre mis cadenas y caminemos despacio.",
+          "text": "Sí, quiero intentarlo. Usa la llave para abrir mis cadenas y caminemos despacio.",
           "choices": [
             {
               "id": "consentir",
@@ -2038,7 +1982,7 @@
         },
         "espera": {
           "speaker": "El prisionero",
-          "text": "Estoy dispuesto. Puedes abrir las cadenas junto a mí. No quiero que me arrastres: iremos juntos.",
+          "text": "Estoy dispuesto. Usa la llave en las cadenas junto a mí. Iremos juntos.",
           "choices": [
             {
               "id": "seguir",
@@ -2091,7 +2035,8 @@
         },
         {
           "requires": [
-            "sombras_comprendidas"
+            "sombras_comprendidas",
+            "llave_caverna_obtenida"
           ],
           "node": "evidencias"
         }
@@ -2821,50 +2766,79 @@
       "start": "turno-1",
       "nodes": {
         "turno-1": {
-          "speaker": "Encapuchado",
-          "text": "¿Qué haces aquí? No deberías haber llegado tan lejos.",
+          "speaker": "Sofía",
+          "text": "Los prisioneros creen que esas sombras son todo lo que existe. ¿Qué ocurre detrás de la pared?",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-2"
             }
-          ],
-          "characterId": "encapuchado"
+          ]
         },
         "turno-2": {
-          "speaker": "Sofía",
-          "text": "Quiero descubrir de dónde vienen las sombras.",
+          "speaker": "Encapuchado",
+          "text": "El fuego ilumina las figuras que movemos. Ellos solo ven sus sombras y oyen nuestras voces.",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-3"
             }
-          ]
+          ],
+          "characterId": "encapuchado"
         },
         "turno-3": {
-          "speaker": "Encapuchado",
-          "text": "Hay cosas que es mejor no conocer. ¡Regresa por donde viniste!",
+          "speaker": "Sofía",
+          "text": "Entonces las sombras son proyecciones. No son las cosas mismas. ¿Por qué no les permites comprobarlo?",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-4"
             }
+          ]
+        },
+        "turno-4": {
+          "speaker": "Encapuchado",
+          "text": "Quiero que permanezcan encadenados, mirando lo mismo. Mientras acepten las sombras, no pondrán en duda mi poder.",
+          "choices": [
+            {
+              "id": "seguir",
+              "text": "Continuar",
+              "next": "turno-5"
+            }
           ],
           "characterId": "encapuchado"
         },
-        "turno-4": {
+        "turno-5": {
           "speaker": "Sofía",
-          "text": "No me iré hasta descubrir la verdad.",
+          "text": "No voy a obligarlos a pensar como yo. Pero deben poder mirar y decidir por sí mismos.",
+          "choices": [
+            {
+              "id": "seguir",
+              "text": "Continuar",
+              "next": "turno-6"
+            }
+          ]
+        },
+        "turno-6": {
+          "speaker": "Encapuchado",
+          "text": "No te entregaré la llave. ¡No te acercarás a sus cadenas!",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar"
             }
-          ]
+          ],
+          "characterId": "encapuchado"
         }
+      },
+      "reward": {
+        "flags": [
+          "sombras_comprendidas",
+          "prisionero_escuchado"
+        ]
       }
     },
     "encapuchado-victoria": {
@@ -2872,7 +2846,7 @@
       "nodes": {
         "turno-1": {
           "speaker": "Sofía",
-          "text": "Ahora puedo investigar qué produce esas sombras.",
+          "text": "He obtenido la llave de las cadenas. Volveré con los prisioneros: ahora uno de ellos podrá elegir salir conmigo.",
           "choices": [
             {
               "id": "seguir",
@@ -2930,13 +2904,13 @@
     },
     {
       "flag": "sombras_comprendidas",
-      "title": "Investigar antes de juzgar",
-      "goal": "Habla con el prisionero y examina el fuego, las figuras y la proyección en la sala C."
+      "title": "Detrás de las sombras",
+      "goal": "Acércate al encapuchado de la sala C y conversa sobre el origen de las sombras."
     },
     {
       "flag": "prisionero_liberado",
       "title": "Salir por decisión propia",
-      "goal": "Regresa a B, conversa con el prisionero y abre las cadenas cuando acepte."
+      "goal": "Vence al encapuchado, consigue la llave y regresa a B. Habla con el prisionero y abre sus cadenas cuando acepte."
     },
     {
       "flag": "primer_ascenso_completado",
@@ -3097,6 +3071,16 @@
           ]
         }
       }
+    },
+    "llave-caverna": {
+      "name": "Llave de las cadenas",
+      "asset": "cave-key",
+      "description": "La llave que guardaba el encapuchado. La obtuviste al vencerlo en la sala del fuego.",
+      "category": "Objeto de misión",
+      "functionality": "Abre las cadenas del prisionero cuando acepta salir contigo.",
+      "missions": [
+        "prisionero_liberado"
+      ]
     }
   },
   "mechanics": {
@@ -3143,6 +3127,10 @@
     "caverna_acceso_autorizado": {
       "label": "Una luz en la oscuridad · completada",
       "kind": "mission"
+    },
+    "llave_caverna_obtenida": {
+      "label": "Llave de las cadenas obtenida",
+      "kind": "event"
     }
   }
 }

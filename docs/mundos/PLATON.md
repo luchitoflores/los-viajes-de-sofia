@@ -1,4 +1,11 @@
 # Sofía y los mundos de las ideas — Diseño rector aprobado
+
+## Estado implementado · 28 de noviembre de 2026
+
+Cambio acotado en Phaser: entrada a A por caída desde lo alto, con un nuevo fondo sin puerta lateral; el pozo no permite volver a subir. Un portal independiente conserva el regreso temprano necesario para la misión de linterna. La sala C se simplifica a tocar al encapuchado, conversar sobre cómo se producen las sombras y su intención de mantener encadenados a los prisioneros, combatir y obtener una llave. Volver a B, escuchar el consentimiento y abrir las cadenas con esa llave. No es necesario inspeccionar los objetos de C. El resto de la aventura mantiene su funcionamiento anterior, incluidos ambos ascensos y el regreso. Detalle vigente: [Llave y caída](../PLATON-LLAVE-Y-CAIDA.md).
+
+El diseño rector que sigue conserva sus propuestas futuras; no debe confundirse con una lista de funcionalidades ya implementadas.
+
 **Fecha:** 24-11-2026. **Estado:** aprobado para desarrollo; no equivale a implementación. Sustituye las propuestas anteriores incompatibles. Preservar código, escenarios, arte, guardados, editores y mecánicas existentes; adaptar de forma incremental. Repositorio: https://github.com/luchitoflores/los-viajes-de-sofia.
 
 ## Visión y arquitectura del videojuego

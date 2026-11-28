@@ -20,10 +20,8 @@
       "width": 64,
       "height": 138
     },
-    "triggerRadius": 310,
-    "requires": [
-      "prisionero_escuchado"
-    ],
+    "triggerRadius": 120,
+    "requires": [],
     "beforeDialogue": "encapuchado-inicio",
     "afterDialogue": "encapuchado-victoria",
     "victoryFlag": "encapuchado_vencido",
@@ -53,57 +51,95 @@
         "height": 126
       }
     },
-    "characterId": "encapuchado"
+    "characterId": "encapuchado",
+    "trigger": "interact",
+    "reward": {
+      "flags": [
+        "llave_caverna_obtenida"
+      ],
+      "items": [
+        "llave-caverna"
+      ]
+    }
   },
   "dialogues": {
     "encapuchado-inicio": {
       "start": "turno-1",
       "nodes": {
         "turno-1": {
-          "speaker": "Encapuchado",
-          "text": "¿Qué haces aquí? No deberías haber llegado tan lejos.",
+          "speaker": "Sofía",
+          "text": "Los prisioneros creen que esas sombras son todo lo que existe. ¿Qué ocurre detrás de la pared?",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-2"
             }
-          ],
-          "characterId": "encapuchado"
+          ]
         },
         "turno-2": {
-          "speaker": "Sofía",
-          "text": "Quiero descubrir de dónde vienen las sombras.",
+          "speaker": "Encapuchado",
+          "text": "El fuego ilumina las figuras que movemos. Ellos solo ven sus sombras y oyen nuestras voces.",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-3"
             }
-          ]
+          ],
+          "characterId": "encapuchado"
         },
         "turno-3": {
-          "speaker": "Encapuchado",
-          "text": "Hay cosas que es mejor no conocer. ¡Regresa por donde viniste!",
+          "speaker": "Sofía",
+          "text": "Entonces las sombras son proyecciones. No son las cosas mismas. ¿Por qué no les permites comprobarlo?",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar",
               "next": "turno-4"
             }
+          ]
+        },
+        "turno-4": {
+          "speaker": "Encapuchado",
+          "text": "Quiero que permanezcan encadenados, mirando lo mismo. Mientras acepten las sombras, no pondrán en duda mi poder.",
+          "choices": [
+            {
+              "id": "seguir",
+              "text": "Continuar",
+              "next": "turno-5"
+            }
           ],
           "characterId": "encapuchado"
         },
-        "turno-4": {
+        "turno-5": {
           "speaker": "Sofía",
-          "text": "No me iré hasta descubrir la verdad.",
+          "text": "No voy a obligarlos a pensar como yo. Pero deben poder mirar y decidir por sí mismos.",
+          "choices": [
+            {
+              "id": "seguir",
+              "text": "Continuar",
+              "next": "turno-6"
+            }
+          ]
+        },
+        "turno-6": {
+          "speaker": "Encapuchado",
+          "text": "No te entregaré la llave. ¡No te acercarás a sus cadenas!",
           "choices": [
             {
               "id": "seguir",
               "text": "Continuar"
             }
-          ]
+          ],
+          "characterId": "encapuchado"
         }
+      },
+      "reward": {
+        "flags": [
+          "sombras_comprendidas",
+          "prisionero_escuchado"
+        ]
       }
     },
     "encapuchado-victoria": {
@@ -111,7 +147,7 @@
       "nodes": {
         "turno-1": {
           "speaker": "Sofía",
-          "text": "Ahora puedo investigar qué produce esas sombras.",
+          "text": "He obtenido la llave de las cadenas. Volveré con los prisioneros: ahora uno de ellos podrá elegir salir conmigo.",
           "choices": [
             {
               "id": "seguir",
@@ -122,13 +158,7 @@
       }
     }
   },
-  "gated": [
-    "examinar-fuego",
-    "examinar-caballo",
-    "examinar-vasija",
-    "examinar-figura",
-    "comprender-sombras"
-  ],
+  "gated": [],
   "characters": {
     "encapuchado": {
       "name": "Encapuchado",
@@ -136,5 +166,308 @@
       "spriteId": "warden",
       "portraitId": "warden-face"
     }
+  },
+  "rescue": {
+    "assets": {
+      "cave-entry-shaft": {
+        "src": "assets/cave-entry-shaft.png",
+        "width": 1672,
+        "height": 941,
+        "kind": "rock",
+        "label": "Entrada por caída · pozo de la caverna"
+      },
+      "cave-key": {
+        "src": "assets/cave-key.png",
+        "width": 96,
+        "height": 96,
+        "kind": "scroll",
+        "label": "Llave de las cadenas"
+      },
+      "surface-portal": {
+        "src": "assets/cave-prisoners/surface-portal-blue.png",
+        "width": 150,
+        "height": 225,
+        "kind": "door",
+        "label": "Portal azul · regreso a la superficie",
+        "animation": {
+          "columns": 2,
+          "rows": 2,
+          "frames": 4,
+          "frameRate": 3,
+          "anchorY": 1
+        }
+      }
+    },
+    "entry": {
+      "background": "cave-entry-shaft",
+      "entryFall": {
+        "height": 400
+      },
+      "spawn": {
+        "x": 275,
+        "y": 560
+      },
+      "portal": {
+        "id": "entrada-planeta",
+        "type": "door",
+        "x": 900,
+        "y": 560,
+        "label": "Portal de regreso a la superficie",
+        "integrated": false,
+        "behavior": "entrada-planeta",
+        "asset": "surface-portal",
+        "tooltip": "Este portal permite regresar con Platón. El pozo por el que caíste no se puede escalar."
+      }
+    },
+    "removedItems": [
+      "objeto-fuego",
+      "objeto-caballo",
+      "objeto-vasija",
+      "objeto-figura",
+      "muro-proyeccion",
+      "object-efdaf7f3-cf56-4375-b5a9-24d24f3032fb"
+    ],
+    "encounter": {
+      "id": "caverna-encapuchado",
+      "name": "Encapuchado",
+      "asset": "warden",
+      "x": 465,
+      "y": 560,
+      "scale": 1,
+      "grounded": true,
+      "hp": 3,
+      "speed": 45,
+      "behavior": "static",
+      "zone": {
+        "min": 420,
+        "max": 850
+      },
+      "hitbox": {
+        "width": 64,
+        "height": 138
+      },
+      "triggerRadius": 120,
+      "requires": [],
+      "beforeDialogue": "encapuchado-inicio",
+      "afterDialogue": "encapuchado-victoria",
+      "victoryFlag": "encapuchado_vencido",
+      "checkpoint": {
+        "x": 170,
+        "y": 560
+      },
+      "attack": {
+        "type": "projectile",
+        "damage": 1,
+        "interval": 2.1,
+        "range": 850,
+        "speed": 140,
+        "radius": 14,
+        "color": "#302046"
+      },
+      "sofia": {
+        "hp": 3,
+        "damage": 1,
+        "interval": 0.5,
+        "range": 650,
+        "speed": 650,
+        "invulnerability": 0.9,
+        "knockback": 26,
+        "hitbox": {
+          "width": 46,
+          "height": 126
+        }
+      },
+      "characterId": "encapuchado",
+      "trigger": "interact",
+      "reward": {
+        "flags": [
+          "llave_caverna_obtenida"
+        ],
+        "items": [
+          "llave-caverna"
+        ]
+      }
+    },
+    "dialogues": {
+      "encapuchado-inicio": {
+        "start": "turno-1",
+        "nodes": {
+          "turno-1": {
+            "speaker": "Sofía",
+            "text": "Los prisioneros creen que esas sombras son todo lo que existe. ¿Qué ocurre detrás de la pared?",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar",
+                "next": "turno-2"
+              }
+            ]
+          },
+          "turno-2": {
+            "speaker": "Encapuchado",
+            "text": "El fuego ilumina las figuras que movemos. Ellos solo ven sus sombras y oyen nuestras voces.",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar",
+                "next": "turno-3"
+              }
+            ],
+            "characterId": "encapuchado"
+          },
+          "turno-3": {
+            "speaker": "Sofía",
+            "text": "Entonces las sombras son proyecciones. No son las cosas mismas. ¿Por qué no les permites comprobarlo?",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar",
+                "next": "turno-4"
+              }
+            ]
+          },
+          "turno-4": {
+            "speaker": "Encapuchado",
+            "text": "Quiero que permanezcan encadenados, mirando lo mismo. Mientras acepten las sombras, no pondrán en duda mi poder.",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar",
+                "next": "turno-5"
+              }
+            ],
+            "characterId": "encapuchado"
+          },
+          "turno-5": {
+            "speaker": "Sofía",
+            "text": "No voy a obligarlos a pensar como yo. Pero deben poder mirar y decidir por sí mismos.",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar",
+                "next": "turno-6"
+              }
+            ]
+          },
+          "turno-6": {
+            "speaker": "Encapuchado",
+            "text": "No te entregaré la llave. ¡No te acercarás a sus cadenas!",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar"
+              }
+            ],
+            "characterId": "encapuchado"
+          }
+        },
+        "reward": {
+          "flags": [
+            "sombras_comprendidas",
+            "prisionero_escuchado"
+          ]
+        }
+      },
+      "encapuchado-victoria": {
+        "start": "turno-1",
+        "nodes": {
+          "turno-1": {
+            "speaker": "Sofía",
+            "text": "He obtenido la llave de las cadenas. Volveré con los prisioneros: ahora uno de ellos podrá elegir salir conmigo.",
+            "choices": [
+              {
+                "id": "seguir",
+                "text": "Continuar"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "prisonerNodes": {
+      "evidencias": {
+        "speaker": "Sofía",
+        "text": "El encapuchado me explicó que el fuego proyecta las figuras sobre la pared. He conseguido la llave de tus cadenas. ¿Quieres comprobar conmigo qué hay más allá?",
+        "choices": [
+          {
+            "id": "mostrar",
+            "text": "Puedo mostrarte cómo cambian las sombras.",
+            "next": "aceptar"
+          },
+          {
+            "id": "escuchar-miedo",
+            "text": "¿Qué te asusta de comprobarlo?",
+            "next": "miedo"
+          }
+        ]
+      },
+      "aceptar": {
+        "speaker": "El prisionero",
+        "text": "Sí, quiero intentarlo. Usa la llave para abrir mis cadenas y caminemos despacio.",
+        "choices": [
+          {
+            "id": "consentir",
+            "text": "Continuar",
+            "reward": {
+              "flags": [
+                "prisionero_acepta"
+              ]
+            }
+          }
+        ],
+        "characterId": "prisionero"
+      },
+      "espera": {
+        "speaker": "El prisionero",
+        "text": "Estoy dispuesto. Usa la llave en las cadenas junto a mí. Iremos juntos.",
+        "choices": [
+          {
+            "id": "seguir",
+            "text": "Continuar"
+          }
+        ],
+        "characterId": "prisionero"
+      }
+    },
+    "chains": {
+      "actions": [
+        {
+          "type": "activate",
+          "text": "Sofía abre las cadenas con la llave. El prisionero se incorpora y decide acompañarla.",
+          "reward": {
+            "flags": [
+              "prisionero_liberado"
+            ]
+          }
+        }
+      ],
+      "requires": [
+        "prisionero_acepta",
+        "llave_caverna_obtenida"
+      ],
+      "blockedText": "Conversa con el prisionero para que decida salir. Necesitas la llave que guarda el encapuchado en la sala del fuego."
+    },
+    "key": {
+      "name": "Llave de las cadenas",
+      "asset": "cave-key",
+      "description": "La llave que guardaba el encapuchado. La obtuviste al vencerlo en la sala del fuego.",
+      "category": "Objeto de misión",
+      "functionality": "Abre las cadenas del prisionero cuando acepta salir contigo.",
+      "missions": [
+        "prisionero_liberado"
+      ]
+    },
+    "missions": [
+      {
+        "flag": "sombras_comprendidas",
+        "title": "Detrás de las sombras",
+        "goal": "Acércate al encapuchado de la sala C y conversa sobre el origen de las sombras."
+      },
+      {
+        "flag": "prisionero_liberado",
+        "title": "Salir por decisión propia",
+        "goal": "Vence al encapuchado, consigue la llave y regresa a B. Habla con el prisionero y abre sus cadenas cuando acepte."
+      }
+    ]
   }
 }

@@ -1,0 +1,46 @@
+{
+  "rescue": [
+    {
+      "mobile_emulated": false,
+      "passive_nearby_does_not_start": true,
+      "clicked_enemy_dialogue": true,
+      "real_combat_victory": true,
+      "inventory_key": true,
+      "consent_then_unlock": true,
+      "reload": true,
+      "errors": []
+    },
+    {
+      "mobile_emulated": true,
+      "passive_nearby_does_not_start": true,
+      "clicked_enemy_dialogue": true,
+      "real_combat_victory": true,
+      "inventory_key": true,
+      "consent_then_unlock": true,
+      "reload": true,
+      "errors": []
+    }
+  ],
+  "fall": [
+    {
+      "mobile_emulated": false,
+      "entry_from_surface_click": true,
+      "fall_start_y": 160.34583470833334,
+      "landed_y": 560,
+      "left_wall_no_exit": true,
+      "portal_return": true,
+      "errors": []
+    },
+    {
+      "mobile_emulated": true,
+      "entry_from_surface_click": true,
+      "fall_start_y": 160.3452805,
+      "landed_y": 560,
+      "left_wall_no_exit": true,
+      "portal_return": true,
+      "errors": []
+    }
+  ],
+  "automated_tests": 141,
+  "physical_phone_tested": false
+}

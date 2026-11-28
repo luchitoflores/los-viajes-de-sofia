@@ -4,7 +4,7 @@ export interface CombatRecord {state:'inactive'|'active'|'defeated';attempts:num
 export interface CombatEncounter extends Conditions {
  id:string;name:string;asset:string;characterId?:string;x:number;y:number;scale:number;grounded:boolean;
  hp:number;speed:number;behavior:'static'|'patrol'|'chase';zone:{min:number;max:number};hitbox:{width:number;height:number};triggerRadius:number;
- beforeDialogue?:string;afterDialogue?:string;victoryFlag:string;reward?:{flags?:string[];concepts?:string[];memories?:string[]};checkpoint:{x:number;y:number};
+ trigger?:'nearby'|'interact';beforeDialogue?:string;afterDialogue?:string;victoryFlag:string;reward?:{items?:string[];flags?:string[];concepts?:string[];memories?:string[]};checkpoint:{x:number;y:number};
  attack:{type:'none'|'contact'|'projectile';damage:number;interval:number;range:number;speed:number;radius:number;color:string;asset?:string};
  sofia:{hp:number;damage:number;interval:number;range:number;speed:number;invulnerability:number;knockback:number;hitbox:{width:number;height:number}};
 }
@@ -14,12 +14,12 @@ const n=(v:unknown,min:number,max:number)=>typeof v==='number'&&Number.isFinite(
 export function parseCombatEncounter(raw:unknown):CombatEncounter{
  const c=structuredClone(raw) as CombatEncounter;
  if(!c||!id(c.id)||!id(c.asset)||c.characterId!==undefined&&!id(c.characterId)||typeof c.name!=='string'||!c.name||c.name.length>140||!id(c.victoryFlag)||![c.beforeDialogue,c.afterDialogue].every(v=>v===undefined||id(v)))throw Error('Identidad, aspecto o diálogo del encuentro inválido.');
- c.grounded??=true;c.scale??=1;c.hitbox??=structuredClone(combatPreset.hitbox);c.sofia={...structuredClone(combatPreset.sofia),...c.sofia};c.attack={...structuredClone(combatPreset.attack),...c.attack};
+ if(c.trigger!==undefined&&!['nearby','interact'].includes(c.trigger))throw Error('Activación de combate inválida.');c.grounded??=true;c.scale??=1;c.hitbox??=structuredClone(combatPreset.hitbox);c.sofia={...structuredClone(combatPreset.sofia),...c.sofia};c.attack={...structuredClone(combatPreset.attack),...c.attack};
  if(!n(c.x,0,10000)||!n(c.y,0,2000)||!n(c.scale,.15,3)||typeof c.grounded!=='boolean'||!Number.isInteger(c.hp)||!n(c.hp,1,1000)||!n(c.speed,0,600)||!['static','patrol','chase'].includes(c.behavior)||!c.zone||!n(c.zone.min,0,10000)||!n(c.zone.max,c.zone.min+1,10000)||!n(c.x,c.zone.min,c.zone.max)||!n(c.triggerRadius,40,700)||!c.checkpoint||!n(c.checkpoint.x,0,10000)||!n(c.checkpoint.y,0,2000))throw Error('Posición, zona o vida del encuentro inválida.');
  const a=c.attack,s=c.sofia;
  if(!['none','contact','projectile'].includes(a.type)||!n(a.damage,.1,20)||!n(a.interval,.3,10)||!n(a.range,50,1500)||!n(a.speed,40,900)||!n(a.radius,4,40)||!/^#[0-9a-fA-F]{6}$/.test(a.color)||a.asset!==undefined&&!id(a.asset)||!Number.isInteger(s.hp)||!n(s.hp,1,20)||!n(s.damage,.1,100)||!n(s.interval,.15,5)||!n(s.range,32,1500)||!n(s.speed,60,1800)||!n(s.invulnerability,.1,5)||!n(s.knockback,0,80))throw Error('Ataques o protección del encuentro inválidos.');
  for(const box of [c.hitbox,s.hitbox])if(!box||!n(box.width,12,200)||!n(box.height,20,240))throw Error('Hitbox del encuentro inválida.');
- for(const list of [c.requires,c.excludes,c.reward?.flags,c.reward?.concepts,c.reward?.memories])if(list!==undefined&&(!Array.isArray(list)||list.length>50||!list.every(id)))throw Error('Condiciones o recompensa de combate inválidas.');
+ for(const list of [c.requires,c.excludes,c.reward?.flags,c.reward?.concepts,c.reward?.memories,c.reward?.items])if(list!==undefined&&(!Array.isArray(list)||list.length>50||!list.every(id)))throw Error('Condiciones o recompensa de combate inválidas.');
  return c;
 }
 export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:number;vx:number;vy:number;distance:number;radius:number;range:number;damage:number}

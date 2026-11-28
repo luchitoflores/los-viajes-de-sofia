@@ -375,3 +375,6 @@ Implementación y pruebas: [COLECCIONES-Y-CONTINUIDAD.md](COLECCIONES-Y-CONTINUI
 - Hasta implementar el desafío visual de B, el requisito provisional es completar la conversación del prisionero. La evaluación ERCA final sigue pendiente. Recurso del encapuchado y efectos de pulso provisionales, sin animación nueva de ataque.
 - La linterna se recoge en A, primera habitación de la caverna, según la corrección más reciente del autor. No en la superficie.
 - Detalles y pruebas: `COMBATE-COMUN.md` e `INTRODUCCION-PLATON-IMPLEMENTACION.md`.
+
+## Ajuste de Platón · 28-11-2026
+En Phaser, la sala C usa conversación con el encapuchado, combate y llave para regresar a B y liberar al prisionero con su consentimiento. Se retiran las inspecciones obligatorias de objetos de C. La entrada a A desde superficie es una caída por un pozo sin camino de subida; un portal conserva el regreso temprano para la linterna. El resto de la aventura se mantiene. Detalle y validación: [PLATON-LLAVE-Y-CAIDA.md](PLATON-LLAVE-Y-CAIDA.md).
