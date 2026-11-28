@@ -1,0 +1,24 @@
+[
+  {
+    "touch_emulated": false,
+    "physical_phone": false,
+    "five_themes": true,
+    "four_circular_materials": true,
+    "radial_movement": true,
+    "catalog_navigation": true,
+    "real_jump_collision_fall_climb_portal": true,
+    "main_menu_link": true,
+    "errors": []
+  },
+  {
+    "touch_emulated": true,
+    "physical_phone": false,
+    "five_themes": true,
+    "four_circular_materials": true,
+    "radial_movement": true,
+    "catalog_navigation": true,
+    "real_jump_collision_fall_climb_portal": true,
+    "main_menu_link": true,
+    "errors": []
+  }
+]
