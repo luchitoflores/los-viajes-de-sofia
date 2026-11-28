@@ -1,0 +1,110 @@
+[
+  {
+    "frame": 0,
+    "sourceBox": [
+      116,
+      23,
+      375,
+      487
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  },
+  {
+    "frame": 1,
+    "sourceBox": [
+      116,
+      23,
+      378,
+      482
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  },
+  {
+    "frame": 2,
+    "sourceBox": [
+      109,
+      20,
+      375,
+      474
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  },
+  {
+    "frame": 3,
+    "sourceBox": [
+      115,
+      22,
+      382,
+      471
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  },
+  {
+    "frame": 4,
+    "sourceBox": [
+      115,
+      21,
+      377,
+      475
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  },
+  {
+    "frame": 5,
+    "sourceBox": [
+      110,
+      19,
+      359,
+      481
+    ],
+    "visibleHeight": 240,
+    "canvas": [
+      280,
+      314
+    ],
+    "origin": [
+      140,
+      304
+    ]
+  }
+]

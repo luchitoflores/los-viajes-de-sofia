@@ -1,0 +1,56 @@
+{
+  "image": "sofia-climb-sheet-v1.png",
+  "width": 1536,
+  "height": 1024,
+  "columns": 3,
+  "rows": 2,
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "suggestedFps": 6,
+  "loop": true,
+  "frames": [
+    {
+      "name": "climb-00",
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "climb-01",
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "climb-02",
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "climb-03",
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "climb-04",
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "climb-05",
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "status": "Generated sprite sheet. Animation not yet integrated or tested; normalize pivot/scale after importing."
+}

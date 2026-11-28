@@ -1,0 +1,26 @@
+[
+  {
+    "touch_emulated": false,
+    "physical_phone": false,
+    "fall_and_landing": true,
+    "climb_and_return": true,
+    "camera_xy": true,
+    "climb_frames_change": true,
+    "climb_pauses_when_still": true,
+    "downward_climb": true,
+    "constant_dimensions": true,
+    "errors": []
+  },
+  {
+    "touch_emulated": true,
+    "physical_phone": false,
+    "fall_and_landing": true,
+    "climb_and_return": true,
+    "camera_xy": true,
+    "climb_frames_change": true,
+    "climb_pauses_when_still": true,
+    "downward_climb": true,
+    "constant_dimensions": true,
+    "errors": []
+  }
+]
