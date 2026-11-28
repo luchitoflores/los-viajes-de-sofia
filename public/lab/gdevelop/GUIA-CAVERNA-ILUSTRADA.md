@@ -49,3 +49,6 @@ El fondo, las sombras y el primer plano no tienen física. No hace falta pintar 
 - Se reutilizan los sprites ilustrados existentes de Sofía y del prisionero. La liberación cambia de pose/sprite y retira cadenas; no es una animación nueva dibujada de desencadenarse.
 
 Antes de reabrir una versión actualizada externamente, conservar cualquier edición pendiente de GDevelop con Guardar como en otra copia. El editor abierto no reemplaza automáticamente el proyecto que tiene en memoria.
+
+## Caverna vertical
+También puedes abrir Laboratorio_Caverna_Vertical, dentro de 02 Laboratorios de diseño. Empieza con una caída, recorre la sala inferior, sube por la escalera de la derecha y usa el portal superior para regresar al planeta. Consulta docs/GDEVELOP-CAVERNA-VERTICAL.md para editarla.

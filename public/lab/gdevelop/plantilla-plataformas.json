@@ -9998,6 +9998,23 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "name": "LabVertical",
+          "x": 25,
+          "y": 486,
+          "angle": 0,
+          "zOrder": 20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 330,
+          "height": 46,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "4669e246-13a2-44eb-89fc-1b496939ae25"
         }
       ],
       "objects": [
@@ -11021,6 +11038,49 @@
             "lineHeight": 0,
             "color": "244;231;205"
           }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "LabVertical",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Probar caída y caverna vertical",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 23,
+          "color": {
+            "r": 244,
+            "g": 231,
+            "b": 205
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Probar caída y caverna vertical",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 23,
+            "lineHeight": 0,
+            "color": "244;231;205"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -11085,6 +11145,9 @@
           },
           {
             "objectName": "LabCatalogo"
+          },
+          {
+            "objectName": "LabVertical"
           }
         ]
       },
@@ -12693,6 +12756,47 @@
           "colorB": 228,
           "creationTime": 0,
           "folded": false
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject",
+                "inverted": false
+              },
+              "parameters": [
+                "LabVertical",
+                "",
+                "yes",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "\"Laboratorio_Caverna_Vertical\"",
+                "yes"
+              ]
+            }
+          ],
+          "events": []
         }
       ],
       "layers": [
@@ -31140,6 +31244,5021 @@
         }
       ],
       "behaviorsSharedData": []
+    },
+    {
+      "b": 37,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "Laboratorio_95Mundo_95Sombras",
+      "name": "Laboratorio_Caverna_Vertical",
+      "r": 25,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "Platón · Caverna pintada modular",
+      "v": 27,
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 0.5843784410740974,
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor"
+      },
+      "objectsGroups": [],
+      "variables": [
+        {
+          "name": "CheckpointX",
+          "type": "number",
+          "value": 760
+        },
+        {
+          "name": "CheckpointY",
+          "type": "number",
+          "value": 1800
+        },
+        {
+          "name": "TiempoAmbiente",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Caidas",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Puntos",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Fin",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "Interaccion",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "RescatesEnEscena",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "AvisoRescate",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "ParallaxFondo",
+          "type": "number",
+          "value": 0.16
+        },
+        {
+          "name": "ParallaxPared",
+          "type": "number",
+          "value": 0.42
+        },
+        {
+          "name": "ParallaxFrente",
+          "type": "number",
+          "value": 1.12
+        },
+        {
+          "name": "AnchoMundo",
+          "type": "number",
+          "value": 2400
+        },
+        {
+          "name": "AltoMundo",
+          "type": "number",
+          "value": 2160
+        }
+      ],
+      "instances": [
+        {
+          "name": "Mensaje",
+          "x": 26,
+          "y": 44,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "UI",
+          "customSize": true,
+          "width": 1220,
+          "height": 30,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Controles",
+          "x": 26,
+          "y": 704,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "UI",
+          "customSize": true,
+          "width": 1220,
+          "height": 18,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Izquierda",
+          "x": 35,
+          "y": 645,
+          "angle": 0,
+          "zOrder": 4,
+          "layer": "UI",
+          "customSize": true,
+          "width": 90,
+          "height": 60,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Derecha",
+          "x": 150,
+          "y": 645,
+          "angle": 0,
+          "zOrder": 4,
+          "layer": "UI",
+          "customSize": true,
+          "width": 90,
+          "height": 60,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Subir",
+          "x": 265,
+          "y": 640,
+          "angle": 0,
+          "zOrder": 4,
+          "layer": "UI",
+          "customSize": true,
+          "width": 70,
+          "height": 60,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Bajar",
+          "x": 345,
+          "y": 640,
+          "angle": 0,
+          "zOrder": 4,
+          "layer": "UI",
+          "customSize": true,
+          "width": 70,
+          "height": 60,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Saltar",
+          "x": 1060,
+          "y": 640,
+          "angle": 0,
+          "zOrder": 4,
+          "layer": "UI",
+          "customSize": true,
+          "width": 180,
+          "height": 60,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Accion",
+          "x": 440,
+          "y": 645,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "UI",
+          "customSize": true,
+          "width": 180,
+          "height": 55,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "TituloLab",
+          "x": 26,
+          "y": 12,
+          "angle": 0,
+          "zOrder": 20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 1200,
+          "height": 40,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "EstadoLab",
+          "x": 26,
+          "y": 84,
+          "angle": 0,
+          "zOrder": 20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 620,
+          "height": 26,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "VolverLab",
+          "x": 1115,
+          "y": 18,
+          "angle": 0,
+          "zOrder": 20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 150,
+          "height": 40,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaHUD",
+          "x": 0,
+          "y": 0,
+          "angle": 0,
+          "zOrder": -100,
+          "layer": "UI",
+          "customSize": true,
+          "width": 1280,
+          "height": 83,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaHUD-0",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 25,
+          "y": 640,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 90,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-25",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 140,
+          "y": 640,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 90,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-140",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 255,
+          "y": 635,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 70,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-255",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 335,
+          "y": 635,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 70,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-335",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 1050,
+          "y": 635,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 180,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-1050",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "PlacaControl",
+          "x": 430,
+          "y": 640,
+          "angle": 0,
+          "zOrder": -20,
+          "layer": "UI",
+          "customSize": true,
+          "width": 180,
+          "height": 50,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-PlacaControl-430",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "AvisoRescate",
+          "x": 26,
+          "y": 119,
+          "angle": 0,
+          "zOrder": 100,
+          "layer": "UI",
+          "customSize": true,
+          "width": 1100,
+          "height": 30,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "Laboratorio_Mundo_Sombras-AvisoRescate-300",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Sofia",
+          "x": 760,
+          "y": 250,
+          "angle": 0,
+          "zOrder": 100,
+          "layer": "",
+          "customSize": true,
+          "width": 104,
+          "height": 117,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "6c92441e-9a30-4f06-aae8-8cf63b8c5fbe"
+        },
+        {
+          "name": "SueloRoca",
+          "x": 0,
+          "y": 500,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 600,
+          "height": 160,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "eb631f49-9811-4a53-899c-209f61273611"
+        },
+        {
+          "name": "SueloRoca",
+          "x": 0,
+          "y": 1900,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 2400,
+          "height": 160,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "14432be2-6aff-4782-a934-bd5d0cbfe698"
+        },
+        {
+          "name": "PlataformaAncha",
+          "x": 1350,
+          "y": 500,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 1050,
+          "height": 70,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "17d77688-4081-46c2-bb51-9510d23b44de"
+        },
+        {
+          "name": "EscaleraPintada",
+          "x": 1370,
+          "y": 300,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 150,
+          "height": 1600,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "fceb2551-653d-412f-bc0e-ec231385e8c4"
+        },
+        {
+          "name": "Portal",
+          "x": 2010,
+          "y": 333,
+          "angle": 0,
+          "zOrder": 20,
+          "layer": "",
+          "customSize": true,
+          "width": 180,
+          "height": 167,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "daa14f8e-3329-48f0-8e75-84af6f341298"
+        },
+        {
+          "name": "PlataformaAncha",
+          "x": 100,
+          "y": 1600,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 380,
+          "height": 45,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "192d426e-a82c-4bc2-a756-1c187cf19b23"
+        },
+        {
+          "name": "PlataformaAncha",
+          "x": 100,
+          "y": 1320,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 380,
+          "height": 45,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "73d4baa5-61be-4ef6-aeb7-d0fe618cce00"
+        },
+        {
+          "name": "PlataformaAncha",
+          "x": 100,
+          "y": 1050,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 380,
+          "height": 45,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "66585db6-c1c9-426d-9d91-df8524d2f038"
+        },
+        {
+          "name": "PlataformaAncha",
+          "x": 1050,
+          "y": 780,
+          "angle": 0,
+          "zOrder": 0,
+          "layer": "",
+          "customSize": true,
+          "width": 300,
+          "height": 45,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "ec00311a-343c-437c-9e0a-56462e6dd924"
+        },
+        {
+          "name": "CavernaProfunda",
+          "x": -100,
+          "y": -100,
+          "angle": 0,
+          "zOrder": -100,
+          "layer": "FondoLejano",
+          "customSize": true,
+          "width": 2400,
+          "height": 2100,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "0c755cad-af52-4250-a38c-f4c1b54434df",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ParedDeSombras",
+          "x": 240,
+          "y": 580,
+          "angle": 0,
+          "zOrder": -50,
+          "layer": "FondoMedio",
+          "customSize": true,
+          "width": 1100,
+          "height": 750,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "97edb4e9-9cda-48e4-a0f4-452b56c44363",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 300,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "ab511566-40a6-45f5-9e54-1a28003de64c"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 396,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "4b20c073-7910-4d9e-a170-aac52d97daaf"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 492,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "8b149763-b55c-4bce-a794-323045da34b1"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 588,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "2e1a3ba7-f394-4bec-8745-c7f7ed04133d"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 684,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "c552667f-7f4e-4926-868a-d5ba46c7f5ec"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 780,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "f10b2894-ba38-48c0-b4b3-c540e515f073"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 876,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "4338e60f-aa2f-4d9c-bc50-19e6b50ab9f3"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 972,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "c05cb419-e887-405e-a671-4a04794705d7"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1068,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "d659df12-6be0-4cf2-9db2-76b55dc2b753"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1164,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "d32f9387-c355-4973-a35c-13dbf7468b67"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1260,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "252f0c98-c5cd-409d-8e82-1eb7e4fe3e3a"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1356,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "59211346-a515-40ff-a5cf-cbf0399bf7cf"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1452,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "313326d9-d344-48ce-b679-88ad0ee54288"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1548,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "fe9d3bb3-a1d8-4523-81e3-6b46eb2d46bd"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1644,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "add9f96f-084b-40e3-8c29-e8213ca9eeb8"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1740,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 96,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "5a6e9e39-eb76-4cf1-a405-fc436cba2a66"
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "x": 1410,
+          "y": 1836,
+          "angle": 0,
+          "zOrder": 5,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [],
+          "persistentUuid": "69c1e0d9-ef86-4021-a2df-615ae4c08701"
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "Sofia",
+          "type": "Sprite",
+          "updateIfNotVisible": true,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
+              "acceleration": 1700,
+              "canGoDownFromJumpthru": true,
+              "canGrabPlatforms": false,
+              "canGrabWithoutMoving": false,
+              "deceleration": 1900,
+              "gravity": 1100,
+              "ignoreDefaultControls": false,
+              "jumpSpeed": 690,
+              "jumpSustainTime": 0.3,
+              "ladderClimbingSpeed": 200,
+              "maxFallingSpeed": 800,
+              "maxSpeed": 350,
+              "slopeMaxAngle": 60,
+              "useLegacyTrajectory": false,
+              "xGrabTolerance": 10,
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.14285714285714285,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/sofia-0.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "center",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 304
+                          },
+                          {
+                            "x": 91,
+                            "y": 304
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Walk",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.14285714285714285,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/sofia-2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "center",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 304
+                          },
+                          {
+                            "x": 91,
+                            "y": 304
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/sofia-3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "center",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 304
+                          },
+                          {
+                            "x": 91,
+                            "y": 304
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/sofia-4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "center",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 304
+                          },
+                          {
+                            "x": 91,
+                            "y": 304
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/sofia-5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "center",
+                        "x": 140,
+                        "y": 304
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 91,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 90
+                          },
+                          {
+                            "x": 191,
+                            "y": 304
+                          },
+                          {
+                            "x": 91,
+                            "y": 304
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Portal",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/portal.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Mensaje",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Desciende por el pozo. Camina a la derecha y sube por la escalera hasta el portal.",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 18,
+          "color": {
+            "r": 234,
+            "g": 216,
+            "b": 174
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Desciende por el pozo. Camina a la derecha y sube por la escalera hasta el portal.",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 18,
+            "lineHeight": 0,
+            "color": "234;216;174"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Controles",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "A/D mover · Espacio saltar · ↑/↓ escalera · E interactuar",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 16,
+          "color": {
+            "r": 234,
+            "g": 216,
+            "b": 174
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "A/D mover · Espacio saltar · ↑/↓ escalera · E interactuar",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "234;216;174"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Izquierda",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "◀",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 24,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "◀",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 24,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Derecha",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "▶",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 24,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "▶",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 24,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Saltar",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Saltar",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 18,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Saltar",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 18,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Subir",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "↑",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 24,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "↑",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 24,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Bajar",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "↓",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 24,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "↓",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 24,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "name": "PuntoControl",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/antorcha.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Accion",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "E · Usar",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 18,
+          "color": {
+            "r": 241,
+            "g": 218,
+            "b": 175
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "E · Usar",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 18,
+            "lineHeight": 0,
+            "color": "241;218;175"
+          }
+        },
+        {
+          "name": "FondoArteLejano",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/fondo-lejano.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FondoArteMedio",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/escenarios/sombras-pared.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SueloRoca",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/plataforma-piedra.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 480.0,
+                        "y": 95.0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 179
+                          },
+                          {
+                            "x": 0,
+                            "y": 179
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MuroRoca",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/bloque-piedra.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 260,
+                            "y": 0
+                          },
+                          {
+                            "x": 260,
+                            "y": 179
+                          },
+                          {
+                            "x": 0,
+                            "y": 179
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlataformaRoca",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Jumpthru",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/plataforma-piedra.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 480.0,
+                        "y": 95.0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 20
+                          },
+                          {
+                            "x": 0,
+                            "y": 20
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BordeDecorativo",
+          "type": "TiledSpriteObject::TiledSprite",
+          "assetStoreId": "",
+          "texture": "assets/caverna-pintada/borde-superior.webp",
+          "width": 128,
+          "height": 64,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "name": "Escalera",
+          "type": "TiledSpriteObject::TiledSprite",
+          "assetStoreId": "",
+          "texture": "assets/plantilla-escalera.png",
+          "width": 128,
+          "height": 64,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Ladder",
+              "yGrabOffset": 0
+            }
+          ]
+        },
+        {
+          "name": "PrimerPlanoArte",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/escenarios/primer-plano.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pinchos",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/pinchos.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 10
+                          },
+                          {
+                            "x": 94,
+                            "y": 10
+                          },
+                          {
+                            "x": 94,
+                            "y": 48
+                          },
+                          {
+                            "x": 2,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sombra0",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "OrigenX",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "OrigenY",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Fase",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/escenarios/sombra-horse.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sombra1",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "OrigenX",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "OrigenY",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Fase",
+              "type": "number",
+              "value": 1.8
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/escenarios/sombra-tree.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sombra2",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "OrigenX",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "OrigenY",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Fase",
+              "type": "number",
+              "value": 3.6
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/escenarios/sombra-warrior.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TituloLab",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "CAVERNA VERTICAL · CAÍDA Y REGRESO",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 234,
+            "g": 216,
+            "b": 174
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "CAVERNA VERTICAL · CAÍDA Y REGRESO",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "234;216;174"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "EstadoLab",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 244,
+            "g": 231,
+            "b": 205
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "244;231;205"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "VolverLab",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "↶ Planeta",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 18,
+          "color": {
+            "r": 234,
+            "g": 216,
+            "b": 174
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "↶ Planeta",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 18,
+            "lineHeight": 0,
+            "color": "234;216;174"
+          }
+        },
+        {
+          "name": "RocaBloque",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/roca-bloque.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 4
+                          },
+                          {
+                            "x": 92,
+                            "y": 4
+                          },
+                          {
+                            "x": 92,
+                            "y": 94
+                          },
+                          {
+                            "x": 3,
+                            "y": 94
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlataformaAncha",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Jumpthru",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/plataforma-piedra.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 480.0,
+                        "y": 95.0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 20
+                          },
+                          {
+                            "x": 0,
+                            "y": 20
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlataformaFlotante",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Jumpthru",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/plataforma-piedra.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 480.0,
+                        "y": 95.0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 0
+                          },
+                          {
+                            "x": 960,
+                            "y": 20
+                          },
+                          {
+                            "x": 0,
+                            "y": 20
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ColumnaMuro",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/muro-columna.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 4,
+                            "y": 2
+                          },
+                          {
+                            "x": 47,
+                            "y": 2
+                          },
+                          {
+                            "x": 47,
+                            "y": 94
+                          },
+                          {
+                            "x": 4,
+                            "y": 94
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EsquinaIzquierda",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/esquina-izquierda.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EsquinaDerecha",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/esquina-derecha.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Estalactitas",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/estalactitas.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PuenteMadera",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Jumpthru",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/puente.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 32
+                          },
+                          {
+                            "x": 95,
+                            "y": 32
+                          },
+                          {
+                            "x": 95,
+                            "y": 39
+                          },
+                          {
+                            "x": 1,
+                            "y": 39
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "EscaleraPintada",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "Platform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "Ladder",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/escalera.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 6,
+                            "y": 1
+                          },
+                          {
+                            "x": 38,
+                            "y": 1
+                          },
+                          {
+                            "x": 38,
+                            "y": 95
+                          },
+                          {
+                            "x": 6,
+                            "y": 95
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ColumnaRota",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/columna-rota.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "RocasDecorativas",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/rocas.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CadenaDecorativa",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/cadena.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AntorchaMural",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/antorcha.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AguaDecorativa",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/agua.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FondoCuevaLejano",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/fondo-lejano.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FondoCuevaMedio",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/fondo-medio.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "FondoCuevaSombras",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/fondo-sombras.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ColumnaFondo",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/muro-columna.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CavernaProfunda",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/fondo-profundo.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 836.0,
+                        "y": 470.5
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ParedDeSombras",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/pared-sombras.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 768.0,
+                        "y": 512.0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "RocaPrimerPlano",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/primer-plano.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 836.0,
+                        "y": 470.5
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlacaHUD",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/hud.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0.5,
+                        "y": 0.5
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlacaControl",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/control-fondo.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 230.0,
+                        "y": 122.5
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MecanismoRescate",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Clave",
+              "type": "string",
+              "value": "Laboratorio_Mundo_Sombras-celda-1"
+            },
+            {
+              "name": "Activado",
+              "type": "number",
+              "value": 0
+            },
+            {
+              "name": "Radio",
+              "type": "number",
+              "value": 130
+            },
+            {
+              "name": "Solicitud",
+              "type": "number",
+              "value": 0
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-v3/palanca-bronce.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 369.0,
+                        "y": 540
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 369.0,
+                        "y": 270.0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PrisioneroRescate",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Clave",
+              "type": "string",
+              "value": "Laboratorio_Mundo_Sombras-celda-1"
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/prisoner.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140.0,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 140.0,
+                        "y": 157.0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Libre",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/companion-standing.png",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 140.0,
+                        "y": 304
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 140.0,
+                        "y": 157.0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CadenaPrisionero",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "Clave",
+              "type": "string",
+              "value": "Laboratorio_Mundo_Sombras-celda-1"
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.15,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/cadena.webp",
+                      "hasCustomCollisionMask": false,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 11.0,
+                        "y": 48.0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AvisoRescate",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "",
+          "font": "",
+          "textAlignment": "left",
+          "characterSize": 19,
+          "color": {
+            "r": 234,
+            "g": 216,
+            "b": 174
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": true,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 1,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 0,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 0,
+            "shadowOpacity": 0,
+            "smoothed": true,
+            "underlined": false,
+            "text": "",
+            "font": "",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 19,
+            "lineHeight": 0,
+            "color": "234;216;174"
+          }
+        },
+        {
+          "name": "TramoEscaleraVisual",
+          "type": "Sprite",
+          "assetStoreId": "",
+          "adaptCollisionMaskAutomatically": false,
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "image": "assets/caverna-pintada/escalera.webp",
+                      "hasCustomCollisionMask": true,
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 6,
+                            "y": 1
+                          },
+                          {
+                            "x": 38,
+                            "y": 1
+                          },
+                          {
+                            "x": 38,
+                            "y": 95
+                          },
+                          {
+                            "x": 6,
+                            "y": 95
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "folderName": "01 Personajes y objetos",
+            "children": [
+              {
+                "objectName": "Sofia"
+              },
+              {
+                "objectName": "Portal"
+              },
+              {
+                "objectName": "PuntoControl"
+              },
+              {
+                "objectName": "Pinchos"
+              },
+              {
+                "objectName": "AntorchaMural"
+              }
+            ]
+          },
+          {
+            "folderName": "02 Suelo, obstáculos y escaleras",
+            "children": [
+              {
+                "objectName": "SueloRoca"
+              },
+              {
+                "objectName": "MuroRoca"
+              },
+              {
+                "objectName": "PlataformaAncha"
+              },
+              {
+                "objectName": "PlataformaFlotante"
+              },
+              {
+                "objectName": "ColumnaMuro"
+              },
+              {
+                "objectName": "PuenteMadera"
+              },
+              {
+                "objectName": "EscaleraPintada"
+              }
+            ]
+          },
+          {
+            "folderName": "03 Rescate · misma Clave",
+            "children": [
+              {
+                "objectName": "MecanismoRescate"
+              },
+              {
+                "objectName": "PrisioneroRescate"
+              },
+              {
+                "objectName": "CadenaPrisionero"
+              }
+            ]
+          },
+          {
+            "folderName": "04 Arte · parallax",
+            "children": [
+              {
+                "objectName": "CavernaProfunda"
+              },
+              {
+                "objectName": "ParedDeSombras"
+              },
+              {
+                "objectName": "RocaPrimerPlano"
+              }
+            ]
+          },
+          {
+            "folderName": "05 Interfaz",
+            "children": [
+              {
+                "objectName": "Mensaje"
+              },
+              {
+                "objectName": "Controles"
+              },
+              {
+                "objectName": "Izquierda"
+              },
+              {
+                "objectName": "Derecha"
+              },
+              {
+                "objectName": "Saltar"
+              },
+              {
+                "objectName": "Subir"
+              },
+              {
+                "objectName": "Bajar"
+              },
+              {
+                "objectName": "Accion"
+              },
+              {
+                "objectName": "TituloLab"
+              },
+              {
+                "objectName": "EstadoLab"
+              },
+              {
+                "objectName": "VolverLab"
+              },
+              {
+                "objectName": "PlacaHUD"
+              },
+              {
+                "objectName": "PlacaControl"
+              },
+              {
+                "objectName": "AvisoRescate"
+              }
+            ]
+          },
+          {
+            "folderName": "Biblioteca anterior · sin colocar",
+            "children": [
+              {
+                "objectName": "FondoArteLejano"
+              },
+              {
+                "objectName": "FondoArteMedio"
+              },
+              {
+                "objectName": "PlataformaRoca"
+              },
+              {
+                "objectName": "BordeDecorativo"
+              },
+              {
+                "objectName": "Escalera"
+              },
+              {
+                "objectName": "PrimerPlanoArte"
+              },
+              {
+                "objectName": "Sombra0"
+              },
+              {
+                "objectName": "Sombra1"
+              },
+              {
+                "objectName": "Sombra2"
+              },
+              {
+                "objectName": "RocaBloque"
+              },
+              {
+                "objectName": "EsquinaIzquierda"
+              },
+              {
+                "objectName": "EsquinaDerecha"
+              },
+              {
+                "objectName": "Estalactitas"
+              },
+              {
+                "objectName": "ColumnaRota"
+              },
+              {
+                "objectName": "RocasDecorativas"
+              },
+              {
+                "objectName": "CadenaDecorativa"
+              },
+              {
+                "objectName": "AguaDecorativa"
+              },
+              {
+                "objectName": "FondoCuevaLejano"
+              },
+              {
+                "objectName": "FondoCuevaMedio"
+              },
+              {
+                "objectName": "FondoCuevaSombras"
+              },
+              {
+                "objectName": "ColumnaFondo"
+              }
+            ]
+          },
+          {
+            "objectName": "TramoEscaleraVisual"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "name": "01 · Movimiento nativo y controles",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "a"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateLeftKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "yes"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "d"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateRightKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "no"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "yes"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "Right"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "no"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Izquierda",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateLeftKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "yes"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Derecha",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateRightKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "FlipX",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "no"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Saltar",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateJumpKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Subir",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateUpKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Bajar",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextPressed",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::SimulateDownKey",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::IsMoving",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeAnimation",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "PlatformBehavior::IsMoving",
+                    "inverted": true
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "PlatformerObject"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ChangeAnimation",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": []
+            }
+          ],
+          "parameters": [],
+          "colorR": 74,
+          "colorG": 176,
+          "colorB": 228,
+          "creationTime": 0,
+          "folded": false
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*Variable(ParallaxFondo)",
+                "\"FondoLejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*Variable(ParallaxFondo)",
+                "\"FondoLejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*Variable(ParallaxPared)",
+                "\"FondoMedio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*Variable(ParallaxPared)",
+                "\"FondoMedio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*0.67",
+                "\"Ambiente\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*0.67",
+                "\"Ambiente\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*1",
+                "\"\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*1",
+                "\"\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*1",
+                "\"PrimerPlano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*1",
+                "\"PrimerPlano\"",
+                ""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia.Y()",
+                ">",
+                "2300"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia",
+                "=",
+                "Variable(CheckpointX)"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia",
+                "=",
+                "Variable(CheckpointY)"
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia.X()",
+                "<",
+                "45"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia",
+                "=",
+                "45"
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia.X()",
+                ">",
+                "2355"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia",
+                "=",
+                "2355"
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Group",
+          "name": "05 · Regreso y HUD",
+          "source": "",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Interaccion",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyReleased",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "e"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Interaccion",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyReleased",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "Return"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Interaccion",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Accion",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Interaccion",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "CollisionNP",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Sofia",
+                    "Portal",
+                    "",
+                    "",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "Interaccion",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Plantilla_Planeta_Circular\"",
+                    "yes"
+                  ]
+                }
+              ],
+              "events": []
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "IsCursorOnObject",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "VolverLab",
+                    "",
+                    "yes",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "MouseButtonFromTextReleased",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Left\""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene",
+                    "inverted": false
+                  },
+                  "parameters": [
+                    "",
+                    "\"Plantilla_Planeta_Circular\"",
+                    "yes"
+                  ]
+                }
+              ],
+              "events": []
+            }
+          ],
+          "parameters": [],
+          "colorR": 74,
+          "colorG": 176,
+          "colorB": 228,
+          "creationTime": 0,
+          "folded": false
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia.Y()",
+                ">",
+                "1750"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue",
+                "inverted": false
+              },
+              "parameters": [
+                "EstadoLab",
+                "Text",
+                "=",
+                "\"Sala inferior · La escalera de la derecha conecta con la galería superior.\""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::CompareNumbers",
+                "inverted": false
+              },
+              "parameters": [
+                "Sofia.Y()",
+                "<",
+                "700"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue",
+                "inverted": false
+              },
+              "parameters": [
+                "EstadoLab",
+                "Text",
+                "=",
+                "\"Galería superior · El portal permite regresar al planeta con E, Enter o Usar.\""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "Opacity",
+                "inverted": false
+              },
+              "parameters": [
+                "EscaleraPintada",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "events": []
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "FondoLejano",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "FondoMedio",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Ambiente",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "PrimerPlano",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "UI",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": []
+        }
+      ],
+      "behaviorsSharedData": []
     }
   ],
   "layoutsFolderStructure": {
@@ -31167,6 +36286,9 @@
           },
           {
             "itemName": "Laboratorio_Rio_Heraclito"
+          },
+          {
+            "itemName": "Laboratorio_Caverna_Vertical"
           }
         ]
       },

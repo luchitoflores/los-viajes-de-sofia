@@ -1,0 +1,18 @@
+[
+  {
+    "touch_emulated": false,
+    "physical_phone": false,
+    "fall_and_landing": true,
+    "climb_and_return": true,
+    "camera_xy": true,
+    "errors": []
+  },
+  {
+    "touch_emulated": true,
+    "physical_phone": false,
+    "fall_and_landing": true,
+    "climb_and_return": true,
+    "camera_xy": true,
+    "errors": []
+  }
+]
