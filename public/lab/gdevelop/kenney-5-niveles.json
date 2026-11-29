@@ -750,6 +750,70 @@
         "name": "assets/kenney/tiles/lava.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/top_left.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/top_left.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/top.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/top.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/top_right.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/top_right.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/center.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/center.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/repisa_left.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/repisa_left.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/repisa_middle.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/repisa_middle.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/repisa_right.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/repisa_right.webp",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/wall.webp",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/wall.webp",
+        "smoothed": true,
+        "userAdded": true
       }
     ]
   },
@@ -23888,7 +23952,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_top_left.png",
+                      "image": "assets/caverna-atlas/top_left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -23956,7 +24020,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_top.png",
+                      "image": "assets/caverna-atlas/top.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24024,7 +24088,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_top_right.png",
+                      "image": "assets/caverna-atlas/top_right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24092,7 +24156,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_left.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24160,7 +24224,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_center.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24228,7 +24292,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_right.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24296,7 +24360,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_bottom_left.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24364,7 +24428,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_bottom.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24432,7 +24496,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_block_bottom_right.png",
+                      "image": "assets/caverna-atlas/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24500,7 +24564,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_horizontal_left.png",
+                      "image": "assets/caverna-atlas/repisa_left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24568,7 +24632,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_horizontal_middle.png",
+                      "image": "assets/caverna-atlas/repisa_middle.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24636,7 +24700,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/kenney/tiles/terrain_stone_horizontal_right.png",
+                      "image": "assets/caverna-atlas/repisa_right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24723,7 +24787,7 @@
           "type": "TiledSpriteObject::TiledSprite",
           "width": 64,
           "height": 64,
-          "texture": "assets/kenney/tiles/terrain_stone_block_center.png",
+          "texture": "assets/caverna-atlas/wall.webp",
           "variables": [],
           "effects": [],
           "behaviors": []
