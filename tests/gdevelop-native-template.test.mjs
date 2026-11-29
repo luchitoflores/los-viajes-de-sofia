@@ -58,7 +58,19 @@ test('Five Kenney levels use their own new environment assets, tile geometry and
 
 
 test('The standalone Kenney project opens only the five new levels with a compact resource set',()=>{
- const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));assert.equal(compact.layouts.length,5);assert.equal(compact.objects.length,0);assert.ok(compact.resources.resources.length<100);const names=new Set(compact.layouts.map(s=>s.name));
+ const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));assert.equal(compact.layouts.length,5);assert.equal(compact.objects.length,0);assert.ok(compact.resources.resources.length<125);const names=new Set(compact.layouts.map(s=>s.name));
  for(const s of compact.layouts){assert.ok(s.name.startsWith('Kenney_'));for(const e of events(s.events))for(const a of e.actions??[])if(a.type.value==='Scene')assert.ok(names.has(JSON.parse(a.parameters[1])),a.parameters[1])}
  for(const r of compact.resources.resources)assert.ok(fs.existsSync(path.join(base,r.file)),r.file);
+});
+
+
+test('Crystal cave has a genuine vertical entry, independent parallax and unchanged native route',()=>{
+ const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));
+ const c=compact.layouts.find(s=>s.name==='Kenney_04_Caverna'); const hero=c.instances.find(i=>i.name==='Sofia');
+ assert.equal(hero.y,32); assert.equal(c.variables.find(v=>v.name==='AltoMundo').value,2112);
+ assert.ok(c.instances.filter(i=>i.name==='Terreno_center'&&i.y<1536).length>=40);
+ assert.ok(c.instances.some(i=>i.layer==='PrimerPlano'&&i.name.startsWith('SiluetaCaverna')));
+ for(const n of ['Cielo','ParedInterior','FondoCercanoCaverna'])assert.ok(c.objects.find(o=>o.name===n).animations[0].directions[0].sprites[0].image.startsWith('assets/caverna-cristal/'));
+ assert.ok(c.instances.some(i=>i.name==='EscaleraKenney'&&i.y===1376));
+ assert.ok(c.instances.some(i=>i.name==='LlaveKenney'&&i.y===1456));
 });

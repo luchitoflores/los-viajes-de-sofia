@@ -41,7 +41,10 @@ with sync_playwright() as p:
   try:
    print('Loading native preview',touch,flush=True);page.goto(f'http://127.0.0.1:{server.server_port}/');page.wait_for_function('!!window.gdjs && typeof gdjs.registerRuntimeScenePostEventsCallback==="function"',timeout=150000);page.evaluate('()=>{gdjs.registerRuntimeScenePostEventsCallback(function(s){window.__nativeScene=s})}')
    for idx,name in enumerate(names):
-    wait('s.getName()==='+json.dumps(name),150000);wait('h.getBehavior("PlatformerObject").isOnFloor()',150000);page.screenshot(path=str(CAP/(name+('-touch' if touch else '')+'.png')))
+    wait('s.getName()==='+json.dumps(name),150000);initial_y=ev('h.getY()');wait('h.getBehavior("PlatformerObject").isOnFloor()',150000);page.screenshot(path=str(CAP/(name+('-touch' if touch else '')+'.png')))
+    if idx==3:
+     assert initial_y<500, ('initial fall missing',initial_y)
+     assert ev('h.getY()')>1700, ('landing missing',ev('h.getY()'))
     if not touch and idx<start_at:tap('SiguienteNivel');continue
     if touch:
      floor=ev('h.getY()');tap('Saltar',380);wait('h.getY()<'+str(floor-20));wait('h.getBehavior("PlatformerObject").isOnFloor()');results.append({'level':name,'touch_emulated':True,'physical_phone':False,'touch_jump_and_level_navigation':True,'full_route_tested_with_keyboard':False,'errors':list(errors)});print('PASS mobile jump/navigation',name,flush=True);(CAP/'mobile-validation.json').write_text(json.dumps(results,indent=2),encoding='utf8');tap('SiguienteNivel');continue
@@ -57,7 +60,7 @@ with sync_playwright() as p:
       if 720<=x<=748:break
       page.keyboard.press('a' if x>748 else 'd',delay=60);page.wait_for_timeout(120)
      assert 704<ev('h.getX()')<768
-     page.keyboard.down('ArrowUp');wait('h.getY()<480');assert ev('h.getAnimation()')==2;page.keyboard.up('ArrowUp');walk(910);wait('h.getBehavior("PlatformerObject").isOnFloor()');assert ev('s.getVariables().get("Llave").getAsNumber()')==1;hop(1020,1280);hop(1600,1850)
+     page.keyboard.down('ArrowUp');wait('h.getY()<1504');assert ev('h.getAnimation()')==2;page.keyboard.up('ArrowUp');walk(910);wait('h.getBehavior("PlatformerObject").isOnFloor()');assert ev('s.getVariables().get("Llave").getAsNumber()')==1;hop(1020,1280);hop(1600,1850)
     else:
      # First prove that the actual lava collision safely retries at the start.
      page.keyboard.down('d');wait('h.getX()>550');wait('h.getX()<180');page.keyboard.up('d');wait('h.getBehavior("PlatformerObject").isOnFloor()');assert ev('s.getVariables().get("Completado").getAsNumber()')==0

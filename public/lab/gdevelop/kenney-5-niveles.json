@@ -752,90 +752,202 @@
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/top_left.webp",
+        "file": "assets/caverna-cristal/silhouette_3.webp",
+        "name": "assets/caverna-cristal/silhouette_3.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/top_left.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/top.webp",
+        "file": "assets/caverna-cristal/repisa_middle.webp",
+        "name": "assets/caverna-cristal/repisa_middle.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/top.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/top_right.webp",
+        "file": "assets/caverna-cristal/repisa_left.webp",
+        "name": "assets/caverna-cristal/repisa_left.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/top_right.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/center.webp",
+        "file": "assets/caverna-cristal/bottom_left.webp",
+        "name": "assets/caverna-cristal/bottom_left.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/center.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/repisa_left.webp",
+        "file": "assets/caverna-cristal/bottom.webp",
+        "name": "assets/caverna-cristal/bottom.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/repisa_left.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/repisa_middle.webp",
+        "file": "assets/caverna-cristal/silhouette_4.webp",
+        "name": "assets/caverna-cristal/silhouette_4.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/repisa_middle.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/repisa_right.webp",
+        "file": "assets/caverna-cristal/column.webp",
+        "name": "assets/caverna-cristal/column.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/repisa_right.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/wall.webp",
+        "file": "assets/caverna-cristal/ladder.webp",
+        "name": "assets/caverna-cristal/ladder.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/wall.webp",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/fondo-lejano.png",
+        "file": "assets/caverna-cristal/left.webp",
+        "name": "assets/caverna-cristal/left.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/fondo-lejano.png",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/fondo-mediano.png",
+        "file": "assets/caverna-cristal/top.webp",
+        "name": "assets/caverna-cristal/top.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/fondo-mediano.png",
         "smoothed": true,
         "userAdded": true
       },
       {
-        "file": "assets/caverna-atlas/fondo-cercano.png",
+        "file": "assets/caverna-cristal/top_left.webp",
+        "name": "assets/caverna-cristal/top_left.webp",
         "kind": "image",
         "metadata": "",
-        "name": "assets/caverna-atlas/fondo-cercano.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/bottom_right.webp",
+        "name": "assets/caverna-cristal/bottom_right.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/ladder_top.webp",
+        "name": "assets/caverna-cristal/ladder_top.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/crystal.webp",
+        "name": "assets/caverna-cristal/crystal.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/silhouette_2.webp",
+        "name": "assets/caverna-cristal/silhouette_2.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/right.webp",
+        "name": "assets/caverna-cristal/right.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/torch.webp",
+        "name": "assets/caverna-cristal/torch.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/silhouette_0.webp",
+        "name": "assets/caverna-cristal/silhouette_0.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/center.webp",
+        "name": "assets/caverna-cristal/center.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/far.webp",
+        "name": "assets/caverna-cristal/far.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/repisa_right.webp",
+        "name": "assets/caverna-cristal/repisa_right.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/silhouette_1.webp",
+        "name": "assets/caverna-cristal/silhouette_1.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/top_right.webp",
+        "name": "assets/caverna-cristal/top_right.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/near.webp",
+        "name": "assets/caverna-cristal/near.webp",
+        "kind": "image",
+        "metadata": "",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-cristal/mid.webp",
+        "name": "assets/caverna-cristal/mid.webp",
+        "kind": "image",
+        "metadata": "",
         "smoothed": true,
         "userAdded": true
       }
@@ -20754,7 +20866,7 @@
         {
           "name": "AltoMundo",
           "type": "number",
-          "value": 1088
+          "value": 2112
         },
         {
           "name": "Monedas",
@@ -20775,19 +20887,24 @@
           "name": "Aviso",
           "type": "number",
           "value": 0
+        },
+        {
+          "name": "CaidaInicial",
+          "type": "number",
+          "value": 0
         }
       ],
       "instances": [
         {
           "name": "Cielo",
-          "x": 0,
+          "x": -350,
           "y": 0,
           "angle": 0,
           "zOrder": -100,
           "layer": "FondoLejano",
           "customSize": true,
-          "width": 1920,
-          "height": 1080,
+          "width": 2400,
+          "height": 1350,
           "depth": 1,
           "locked": false,
           "persistentUuid": "46b7b754-1498-48a6-8dd6-403966bd26a9",
@@ -20798,7 +20915,7 @@
         {
           "name": "Terreno_top_left",
           "x": 0,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20815,7 +20932,7 @@
         {
           "name": "Terreno_top",
           "x": 64,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20832,7 +20949,7 @@
         {
           "name": "Terreno_top",
           "x": 128,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20849,7 +20966,7 @@
         {
           "name": "Terreno_top",
           "x": 192,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20866,7 +20983,7 @@
         {
           "name": "Terreno_top",
           "x": 256,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20883,7 +21000,7 @@
         {
           "name": "Terreno_top",
           "x": 320,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20900,7 +21017,7 @@
         {
           "name": "Terreno_top",
           "x": 384,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20917,7 +21034,7 @@
         {
           "name": "Terreno_top",
           "x": 448,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20934,7 +21051,7 @@
         {
           "name": "Terreno_top",
           "x": 512,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20951,7 +21068,7 @@
         {
           "name": "Terreno_top",
           "x": 576,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20968,7 +21085,7 @@
         {
           "name": "Terreno_top",
           "x": 640,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -20985,7 +21102,7 @@
         {
           "name": "Terreno_top",
           "x": 704,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21002,7 +21119,7 @@
         {
           "name": "Terreno_top",
           "x": 768,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21019,7 +21136,7 @@
         {
           "name": "Terreno_top",
           "x": 832,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21036,7 +21153,7 @@
         {
           "name": "Terreno_top",
           "x": 896,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21053,7 +21170,7 @@
         {
           "name": "Terreno_top",
           "x": 960,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21070,7 +21187,7 @@
         {
           "name": "Terreno_top",
           "x": 1024,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21087,7 +21204,7 @@
         {
           "name": "Terreno_top",
           "x": 1088,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21104,7 +21221,7 @@
         {
           "name": "Terreno_top",
           "x": 1152,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21121,7 +21238,7 @@
         {
           "name": "Terreno_top",
           "x": 1216,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21138,7 +21255,7 @@
         {
           "name": "Terreno_top",
           "x": 1280,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21155,7 +21272,7 @@
         {
           "name": "Terreno_top",
           "x": 1344,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21172,7 +21289,7 @@
         {
           "name": "Terreno_top",
           "x": 1408,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21189,7 +21306,7 @@
         {
           "name": "Terreno_top",
           "x": 1472,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21206,7 +21323,7 @@
         {
           "name": "Terreno_top",
           "x": 1536,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21223,7 +21340,7 @@
         {
           "name": "Terreno_top",
           "x": 1600,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21240,7 +21357,7 @@
         {
           "name": "Terreno_top",
           "x": 1664,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21257,7 +21374,7 @@
         {
           "name": "Terreno_top",
           "x": 1728,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21274,7 +21391,7 @@
         {
           "name": "Terreno_top",
           "x": 1792,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21291,7 +21408,7 @@
         {
           "name": "Terreno_top",
           "x": 1856,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21308,7 +21425,7 @@
         {
           "name": "Terreno_top",
           "x": 1920,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21325,7 +21442,7 @@
         {
           "name": "Terreno_top",
           "x": 1984,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21342,7 +21459,7 @@
         {
           "name": "Terreno_top",
           "x": 2048,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21359,7 +21476,7 @@
         {
           "name": "Terreno_top",
           "x": 2112,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21376,7 +21493,7 @@
         {
           "name": "Terreno_top",
           "x": 2176,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21393,7 +21510,7 @@
         {
           "name": "Terreno_top",
           "x": 2240,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21410,7 +21527,7 @@
         {
           "name": "Terreno_top",
           "x": 2304,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21427,7 +21544,7 @@
         {
           "name": "Terreno_top",
           "x": 2368,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21444,7 +21561,7 @@
         {
           "name": "Terreno_top",
           "x": 2432,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21461,7 +21578,7 @@
         {
           "name": "Terreno_top_right",
           "x": 2496,
-          "y": 960,
+          "y": 1984,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21478,7 +21595,7 @@
         {
           "name": "Terreno_bottom_left",
           "x": 0,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21495,7 +21612,7 @@
         {
           "name": "Terreno_bottom",
           "x": 64,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21512,7 +21629,7 @@
         {
           "name": "Terreno_bottom",
           "x": 128,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21529,7 +21646,7 @@
         {
           "name": "Terreno_bottom",
           "x": 192,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21546,7 +21663,7 @@
         {
           "name": "Terreno_bottom",
           "x": 256,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21563,7 +21680,7 @@
         {
           "name": "Terreno_bottom",
           "x": 320,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21580,7 +21697,7 @@
         {
           "name": "Terreno_bottom",
           "x": 384,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21597,7 +21714,7 @@
         {
           "name": "Terreno_bottom",
           "x": 448,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21614,7 +21731,7 @@
         {
           "name": "Terreno_bottom",
           "x": 512,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21631,7 +21748,7 @@
         {
           "name": "Terreno_bottom",
           "x": 576,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21648,7 +21765,7 @@
         {
           "name": "Terreno_bottom",
           "x": 640,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21665,7 +21782,7 @@
         {
           "name": "Terreno_bottom",
           "x": 704,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21682,7 +21799,7 @@
         {
           "name": "Terreno_bottom",
           "x": 768,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21699,7 +21816,7 @@
         {
           "name": "Terreno_bottom",
           "x": 832,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21716,7 +21833,7 @@
         {
           "name": "Terreno_bottom",
           "x": 896,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21733,7 +21850,7 @@
         {
           "name": "Terreno_bottom",
           "x": 960,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21750,7 +21867,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1024,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21767,7 +21884,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1088,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21784,7 +21901,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1152,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21801,7 +21918,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1216,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21818,7 +21935,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1280,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21835,7 +21952,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1344,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21852,7 +21969,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1408,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21869,7 +21986,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1472,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21886,7 +22003,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1536,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21903,7 +22020,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1600,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21920,7 +22037,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1664,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21937,7 +22054,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1728,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21954,7 +22071,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1792,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21971,7 +22088,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1856,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -21988,7 +22105,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1920,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22005,7 +22122,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1984,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22022,7 +22139,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2048,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22039,7 +22156,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2112,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22056,7 +22173,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2176,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22073,7 +22190,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2240,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22090,7 +22207,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2304,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22107,7 +22224,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2368,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22124,7 +22241,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2432,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22141,7 +22258,7 @@
         {
           "name": "Terreno_bottom_right",
           "x": 2496,
-          "y": 1024,
+          "y": 2048,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22158,7 +22275,7 @@
         {
           "name": "Repisa_left",
           "x": 576,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22175,7 +22292,7 @@
         {
           "name": "Repisa_middle",
           "x": 640,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22192,7 +22309,7 @@
         {
           "name": "Repisa_middle",
           "x": 704,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22209,7 +22326,7 @@
         {
           "name": "Repisa_middle",
           "x": 768,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22226,7 +22343,7 @@
         {
           "name": "Repisa_middle",
           "x": 832,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22243,7 +22360,7 @@
         {
           "name": "Repisa_middle",
           "x": 896,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22260,7 +22377,7 @@
         {
           "name": "Repisa_middle",
           "x": 960,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22277,7 +22394,7 @@
         {
           "name": "Repisa_right",
           "x": 1024,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 2,
           "layer": "",
@@ -22294,7 +22411,7 @@
         {
           "name": "Terreno_top_left",
           "x": 1216,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22311,7 +22428,7 @@
         {
           "name": "Terreno_top",
           "x": 1280,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22328,7 +22445,7 @@
         {
           "name": "Terreno_top",
           "x": 1344,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22345,7 +22462,7 @@
         {
           "name": "Terreno_top",
           "x": 1408,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22362,7 +22479,7 @@
         {
           "name": "Terreno_top",
           "x": 1472,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22379,7 +22496,7 @@
         {
           "name": "Terreno_top",
           "x": 1536,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22396,7 +22513,7 @@
         {
           "name": "Terreno_top_right",
           "x": 1600,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22413,7 +22530,7 @@
         {
           "name": "Terreno_bottom_left",
           "x": 1216,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22430,7 +22547,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1280,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22447,7 +22564,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1344,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22464,7 +22581,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1408,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22481,7 +22598,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1472,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22498,7 +22615,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1536,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22515,7 +22632,7 @@
         {
           "name": "Terreno_bottom_right",
           "x": 1600,
-          "y": 576,
+          "y": 1600,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22532,7 +22649,7 @@
         {
           "name": "Terreno_top_left",
           "x": 1792,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22549,7 +22666,7 @@
         {
           "name": "Terreno_top",
           "x": 1856,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22566,7 +22683,7 @@
         {
           "name": "Terreno_top",
           "x": 1920,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22583,7 +22700,7 @@
         {
           "name": "Terreno_top",
           "x": 1984,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22600,7 +22717,7 @@
         {
           "name": "Terreno_top",
           "x": 2048,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22617,7 +22734,7 @@
         {
           "name": "Terreno_top",
           "x": 2112,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22634,7 +22751,7 @@
         {
           "name": "Terreno_top",
           "x": 2176,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22651,7 +22768,7 @@
         {
           "name": "Terreno_top",
           "x": 2240,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22668,7 +22785,7 @@
         {
           "name": "Terreno_top",
           "x": 2304,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22685,7 +22802,7 @@
         {
           "name": "Terreno_top",
           "x": 2368,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22702,7 +22819,7 @@
         {
           "name": "Terreno_top",
           "x": 2432,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22719,7 +22836,7 @@
         {
           "name": "Terreno_top_right",
           "x": 2496,
-          "y": 448,
+          "y": 1472,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22736,7 +22853,7 @@
         {
           "name": "Terreno_bottom_left",
           "x": 1792,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22753,7 +22870,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1856,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22770,7 +22887,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1920,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22787,7 +22904,7 @@
         {
           "name": "Terreno_bottom",
           "x": 1984,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22804,7 +22921,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2048,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22821,7 +22938,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2112,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22838,7 +22955,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2176,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22855,7 +22972,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2240,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22872,7 +22989,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2304,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22889,7 +23006,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2368,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22906,7 +23023,7 @@
         {
           "name": "Terreno_bottom",
           "x": 2432,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22923,7 +23040,7 @@
         {
           "name": "Terreno_bottom_right",
           "x": 2496,
-          "y": 512,
+          "y": 1536,
           "angle": 0,
           "zOrder": 0,
           "layer": "",
@@ -22939,14 +23056,14 @@
         },
         {
           "name": "ParedInterior",
-          "x": 0,
+          "x": -650,
           "y": 0,
           "angle": 0,
           "zOrder": -50,
           "layer": "FondoMedio",
           "customSize": true,
-          "width": 1920,
-          "height": 1080,
+          "width": 3000,
+          "height": 1688,
           "depth": 1,
           "locked": false,
           "persistentUuid": "4fe45ef3-b2e5-4413-a2f0-1cae3692284e",
@@ -22957,7 +23074,7 @@
         {
           "name": "EscaleraKenney",
           "x": 704,
-          "y": 352,
+          "y": 1376,
           "angle": 0,
           "zOrder": 10,
           "layer": "",
@@ -22974,7 +23091,7 @@
         {
           "name": "EscaleraRemate",
           "x": 704,
-          "y": 320,
+          "y": 1344,
           "angle": 0,
           "zOrder": 5,
           "layer": "",
@@ -22991,7 +23108,7 @@
         {
           "name": "AntorchaKenney",
           "x": 320,
-          "y": 832,
+          "y": 1856,
           "angle": 0,
           "zOrder": 8,
           "layer": "",
@@ -23008,7 +23125,7 @@
         {
           "name": "AntorchaKenney",
           "x": 896,
-          "y": 384,
+          "y": 1408,
           "angle": 0,
           "zOrder": 8,
           "layer": "",
@@ -23025,7 +23142,7 @@
         {
           "name": "AntorchaKenney",
           "x": 1536,
-          "y": 384,
+          "y": 1408,
           "angle": 0,
           "zOrder": 8,
           "layer": "",
@@ -23042,7 +23159,7 @@
         {
           "name": "AntorchaKenney",
           "x": 2176,
-          "y": 320,
+          "y": 1344,
           "angle": 0,
           "zOrder": 8,
           "layer": "",
@@ -23059,7 +23176,7 @@
         {
           "name": "LlaveKenney",
           "x": 896,
-          "y": 432,
+          "y": 1456,
           "angle": 0,
           "zOrder": 20,
           "layer": "",
@@ -23076,7 +23193,7 @@
         {
           "name": "MonedaKenney",
           "x": 448,
-          "y": 884,
+          "y": 1908,
           "angle": 0,
           "zOrder": 20,
           "layer": "",
@@ -23093,7 +23210,7 @@
         {
           "name": "MonedaKenney",
           "x": 1344,
-          "y": 436,
+          "y": 1460,
           "angle": 0,
           "zOrder": 20,
           "layer": "",
@@ -23110,7 +23227,7 @@
         {
           "name": "MonedaKenney",
           "x": 2112,
-          "y": 372,
+          "y": 1396,
           "angle": 0,
           "zOrder": 20,
           "layer": "",
@@ -23127,7 +23244,7 @@
         {
           "name": "MetaKenney",
           "x": 2432,
-          "y": 384,
+          "y": 1408,
           "angle": 0,
           "zOrder": 15,
           "layer": "",
@@ -23143,8 +23260,8 @@
         },
         {
           "name": "Sofia",
-          "x": 128,
-          "y": 960,
+          "x": 320,
+          "y": 32,
           "angle": 0,
           "zOrder": 30,
           "layer": "",
@@ -23483,14 +23600,14 @@
         },
         {
           "name": "FondoCercanoCaverna",
-          "x": 0,
+          "x": -650,
           "y": 0,
           "angle": 0,
           "zOrder": -10,
           "layer": "Ambiente",
           "customSize": true,
-          "width": 1920,
-          "height": 1080,
+          "width": 3000,
+          "height": 1688,
           "depth": 1,
           "locked": false,
           "persistentUuid": "bbd4c161-8aae-4a0b-9e8d-8ce6e843ed11",
@@ -23499,18 +23616,1633 @@
           "initialVariables": []
         },
         {
-          "name": "FondoCercanoCaverna",
-          "x": 1920,
-          "y": 0,
+          "name": "Terreno_top",
+          "x": 0,
+          "y": 64,
           "angle": 0,
-          "zOrder": -10,
-          "layer": "Ambiente",
+          "zOrder": 1,
+          "layer": "",
           "customSize": true,
-          "width": 1920,
-          "height": 1080,
+          "width": 64,
+          "height": 64,
           "depth": 1,
           "locked": false,
-          "persistentUuid": "bbd4c161-8aae-4a0b-9e8d-8ce6e843ed12",
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000001",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 64,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000002",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 128,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000003",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top_right",
+          "x": 192,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000004",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top_left",
+          "x": 576,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000005",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 640,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000006",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 704,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000007",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 768,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000008",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 832,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000009",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 896,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000010",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 960,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000011",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 1024,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000012",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 1088,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000013",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 1152,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000014",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_top",
+          "x": 1216,
+          "y": 64,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000015",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 128,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000016",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 128,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000017",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 192,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000018",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 192,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000019",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 256,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000020",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 256,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000021",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 320,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000022",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 320,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000023",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 384,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000024",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 384,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000025",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 448,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000026",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 448,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000027",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 512,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000028",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 512,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000029",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 576,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000030",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 576,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000031",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 640,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000032",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 640,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000033",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 704,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000034",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 704,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000035",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 768,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000036",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 768,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000037",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 832,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000038",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 832,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000039",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 896,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000040",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 896,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000041",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 960,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000042",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 960,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000043",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1024,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000044",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1024,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000045",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1088,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000046",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1088,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000047",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1152,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000048",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1152,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000049",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1216,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000050",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1216,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000051",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1280,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000052",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1280,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000053",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1344,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000054",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1344,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000055",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1408,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000056",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1408,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000057",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 192,
+          "y": 1472,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000058",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "Terreno_center",
+          "x": 576,
+          "y": 1472,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "",
+          "customSize": true,
+          "width": 64,
+          "height": 64,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000059",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 30,
+          "y": 180,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000060",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 96,
+          "y": 290,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000061",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna0",
+          "x": 0,
+          "y": 210,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000062",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 590,
+          "y": 430,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000063",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 660,
+          "y": 540,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000064",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna1",
+          "x": 850,
+          "y": 460,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000065",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 30,
+          "y": 680,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000066",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 96,
+          "y": 790,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000067",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna2",
+          "x": 0,
+          "y": 710,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000068",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 590,
+          "y": 930,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000069",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 660,
+          "y": 1040,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000070",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna3",
+          "x": 850,
+          "y": 960,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000071",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 30,
+          "y": 1180,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000072",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 96,
+          "y": 1290,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000073",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna4",
+          "x": 0,
+          "y": 1210,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000074",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "ColumnaCaverna",
+          "x": 590,
+          "y": 1430,
+          "angle": 0,
+          "zOrder": -1,
+          "layer": "",
+          "customSize": true,
+          "width": 160,
+          "height": 190,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000075",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 660,
+          "y": 1540,
+          "angle": 0,
+          "zOrder": 3,
+          "layer": "",
+          "customSize": true,
+          "width": 90,
+          "height": 72,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000076",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna0",
+          "x": 850,
+          "y": 1460,
+          "angle": 0,
+          "zOrder": -3,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 210,
+          "height": 180,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000077",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 96,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000078",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna0",
+          "x": 36,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000079",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 476,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000080",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna1",
+          "x": 416,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000081",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 856,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000082",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna2",
+          "x": 796,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000083",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 1236,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000084",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna3",
+          "x": 1176,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000085",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 1616,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000086",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna4",
+          "x": 1556,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000087",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 1996,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000088",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna0",
+          "x": 1936,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000089",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "CristalesCaverna",
+          "x": 2376,
+          "y": 1908,
+          "angle": 0,
+          "zOrder": 6,
+          "layer": "",
+          "customSize": true,
+          "width": 96,
+          "height": 76,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000090",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna1",
+          "x": 2316,
+          "y": 2050,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 260,
+          "height": 120,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000091",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna0",
+          "x": 0,
+          "y": 220,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 190,
+          "height": 135,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000092",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna1",
+          "x": 1030,
+          "y": 560,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 190,
+          "height": 135,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000093",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna2",
+          "x": 0,
+          "y": 900,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 190,
+          "height": 135,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000094",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna3",
+          "x": 1030,
+          "y": 1240,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 190,
+          "height": 135,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000095",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "SiluetaCaverna4",
+          "x": 0,
+          "y": 1580,
+          "angle": 0,
+          "zOrder": 1,
+          "layer": "PrimerPlano",
+          "customSize": true,
+          "width": 190,
+          "height": 135,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "ca4e0000-0000-4000-8000-000000000096",
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -24010,7 +25742,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/top_left.webp",
+                      "image": "assets/caverna-cristal/top_left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24078,7 +25810,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/top.webp",
+                      "image": "assets/caverna-cristal/top.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24146,7 +25878,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/top_right.webp",
+                      "image": "assets/caverna-cristal/top_right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24214,7 +25946,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24282,7 +26014,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/center.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24350,7 +26082,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24418,7 +26150,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/bottom_left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24486,7 +26218,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/bottom.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24554,7 +26286,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/center.webp",
+                      "image": "assets/caverna-cristal/bottom_right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24622,7 +26354,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/repisa_left.webp",
+                      "image": "assets/caverna-cristal/repisa_left.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24690,7 +26422,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/repisa_middle.webp",
+                      "image": "assets/caverna-cristal/repisa_middle.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24758,7 +26490,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/caverna-atlas/repisa_right.webp",
+                      "image": "assets/caverna-cristal/repisa_right.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24818,7 +26550,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/caverna-atlas/fondo-lejano.png",
+                      "image": "assets/caverna-cristal/far.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24859,7 +26591,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/caverna-atlas/fondo-mediano.png",
+                      "image": "assets/caverna-cristal/mid.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24886,7 +26618,7 @@
           "type": "TiledSpriteObject::TiledSprite",
           "width": 64,
           "height": 64,
-          "texture": "assets/kenney/tiles/ladder_middle.png",
+          "texture": "assets/caverna-cristal/ladder.webp",
           "variables": [],
           "effects": [],
           "behaviors": [
@@ -24919,7 +26651,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/kenney/tiles/ladder_top.png",
+                      "image": "assets/caverna-cristal/ladder_top.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24960,24 +26692,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/kenney/tiles/torch_on_a.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origin",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "center",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": []
-                    },
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "assets/kenney/tiles/torch_on_b.png",
+                      "image": "assets/caverna-cristal/torch.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -25236,7 +26951,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "4/5 · CAVERNA · ESCALERA Y LLAVE",
+          "string": "4/5 · CAVERNA DE CRISTALES",
           "font": "",
           "textAlignment": "left",
           "characterSize": 23,
@@ -25259,7 +26974,7 @@
             "shadowOpacity": 0,
             "smoothed": true,
             "underlined": false,
-            "text": "4/5 · CAVERNA · ESCALERA Y LLAVE",
+            "text": "4/5 · CAVERNA DE CRISTALES",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -25279,7 +26994,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Sube por la escalera, recoge la llave y llega a la bandera.",
+          "string": "Caída hacia la caverna. Después busca la escalera y la llave.",
           "font": "",
           "textAlignment": "left",
           "characterSize": 17,
@@ -25302,7 +27017,7 @@
             "shadowOpacity": 0,
             "smoothed": true,
             "underlined": false,
-            "text": "Sube por la escalera, recoge la llave y llega a la bandera.",
+            "text": "Caída hacia la caverna. Después busca la escalera y la llave.",
             "font": "",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -25804,7 +27519,294 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/caverna-atlas/fondo-cercano.png",
+                      "image": "assets/caverna-cristal/near.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "CristalesCaverna",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/crystal.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "ColumnaCaverna",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/column.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "SiluetaCaverna0",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/silhouette_0.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "SiluetaCaverna1",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/silhouette_1.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "SiluetaCaverna2",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/silhouette_2.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "SiluetaCaverna3",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/silhouette_3.webp",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "SiluetaCaverna4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-cristal/silhouette_4.webp",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -25907,6 +27909,27 @@
               },
               {
                 "objectName": "FondoCercanoCaverna"
+              },
+              {
+                "objectName": "CristalesCaverna"
+              },
+              {
+                "objectName": "ColumnaCaverna"
+              },
+              {
+                "objectName": "SiluetaCaverna0"
+              },
+              {
+                "objectName": "SiluetaCaverna1"
+              },
+              {
+                "objectName": "SiluetaCaverna2"
+              },
+              {
+                "objectName": "SiluetaCaverna3"
+              },
+              {
+                "objectName": "SiluetaCaverna4"
               }
             ]
           },
@@ -26403,26 +28426,62 @@
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
-          "actions": [
+          "conditions": [
             {
               "type": {
-                "value": "TiledSpriteObject::SetColor",
+                "value": "PlatformBehavior::IsOnFloor",
                 "inverted": false
               },
               "parameters": [
-                "ParedInterior",
-                "\"70;83;110\""
+                "Sofia",
+                "PlatformerObject"
               ]
             },
             {
               "type": {
-                "value": "ChangeColor",
+                "value": "BuiltinCommonInstructions::CompareNumbers",
                 "inverted": false
               },
               "parameters": [
-                "Cielo",
-                "\"45;55;78\""
+                "Sofia.Y()",
+                ">",
+                "1700"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable",
+                "inverted": false
+              },
+              "parameters": [
+                "CaidaInicial",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable",
+                "inverted": false
+              },
+              "parameters": [
+                "CaidaInicial",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue",
+                "inverted": false
+              },
+              "parameters": [
+                "Mensaje",
+                "Text",
+                "=",
+                "\"Has llegado al fondo. Sube por la escalera, recoge la llave y alcanza la bandera.\""
               ]
             }
           ],
@@ -26659,7 +28718,7 @@
               "parameters": [
                 "Sofia.Y()",
                 ">",
-                "1188"
+                "2212"
               ]
             }
           ],
@@ -26672,7 +28731,7 @@
               "parameters": [
                 "Sofia",
                 "=",
-                "128"
+                "320"
               ]
             },
             {
@@ -26683,7 +28742,7 @@
               "parameters": [
                 "Sofia",
                 "=",
-                "960"
+                "1860"
               ]
             }
           ],
@@ -26875,6 +28934,39 @@
                 "=",
                 "min(Variable(AltoMundo)-360,max(360,Sofia.Y()))",
                 "\"\"",
+                ""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*1.08",
+                "\"PrimerPlano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*1.02",
+                "\"PrimerPlano\"",
                 ""
               ]
             }
