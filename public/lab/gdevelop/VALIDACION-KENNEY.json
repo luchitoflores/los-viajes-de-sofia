@@ -1,0 +1,82 @@
+{
+  "keyboard_routes": 5,
+  "emulated_touch_jump_and_navigation": 5,
+  "physical_phone_tested": false,
+  "results": [
+    {
+      "level": "Kenney_01_Bosque",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_02_Rio",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_03_Desierto",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_04_Caverna",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_05_Lava",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_01_Bosque",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_02_Rio",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_03_Desierto",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_04_Caverna",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_05_Lava",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "errors": [],
+      "real_controls_to_goal": false
+    }
+  ]
+}

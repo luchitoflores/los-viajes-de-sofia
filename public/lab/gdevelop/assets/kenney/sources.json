@@ -1,0 +1,602 @@
+[
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_top_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_top_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_top_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_top_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_center.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_center.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_bottom_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_bottom_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_bottom.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_bottom.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_block_bottom_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_block_bottom_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_horizontal_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_horizontal_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_horizontal_middle.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_horizontal_middle.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_grass_horizontal_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_grass_horizontal_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_solid_sky.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_solid_sky.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_clouds.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_clouds.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_fade_hills.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_fade_hills.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_color_trees.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_color_trees.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/bridge.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/bridge.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/grass.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/grass.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/elements/treeSmall_green1.png",
+    "source": "../backgrounds/kenney_background-elements-remastered/PNG/Retina/treeSmall_green1.png",
+    "size": [
+      40,
+      86
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/coin_gold.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/coin_gold.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/coin_gold_side.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/coin_gold_side.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/flag_off.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/flag_off.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/flag_green_a.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/flag_green_a.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/flag_green_b.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/flag_green_b.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_solid_cloud.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_solid_cloud.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_top_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_top_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_top_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_top_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_center.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_center.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_bottom_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_bottom_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_bottom.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_bottom.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_block_bottom_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_block_bottom_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_horizontal_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_horizontal_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_horizontal_middle.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_horizontal_middle.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_stone_horizontal_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_stone_horizontal_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_color_hills.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_color_hills.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/water_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/water_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/water.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/water.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_top_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_top_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_top_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_top_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_center.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_center.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_bottom_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_bottom_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_bottom.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_bottom.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_block_bottom_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_block_bottom_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_horizontal_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_horizontal_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_horizontal_middle.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_horizontal_middle.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_horizontal_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_horizontal_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_fade_desert.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_fade_desert.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/bg/background_color_desert.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Backgrounds/Double/background_color_desert.png",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_sand_ramp_short_b.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_sand_ramp_short_b.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/cactus.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/cactus.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/ladder_middle.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/ladder_middle.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/ladder_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/ladder_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/torch_on_a.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/torch_on_a.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/torch_on_b.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/torch_on_b.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/key_yellow.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/key_yellow.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_top_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_top_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_top_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_top_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_center.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_center.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_bottom_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_bottom_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_bottom.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_bottom.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_block_bottom_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_block_bottom_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_horizontal_left.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_horizontal_left.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_horizontal_middle.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_horizontal_middle.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/terrain_dirt_horizontal_right.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/terrain_dirt_horizontal_right.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/lava_top.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/lava_top.png",
+    "size": [
+      64,
+      64
+    ]
+  },
+  {
+    "file": "assets/kenney/tiles/lava.png",
+    "source": "../tile/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/lava.png",
+    "size": [
+      64,
+      64
+    ]
+  }
+]

@@ -45,3 +45,20 @@ test('All supplied material variants are reusable native global tiles and the th
  const sphere=project.layouts.find(s=>s.name==='Laboratorio_Planeta_Texturas').objects.find(o=>o.name==='Planeta');assert.equal(sphere.animations.length,4);
  const gallery=project.layouts.find(s=>s.name==='Catalogo_Texturas');assert.equal(gallery.instances.filter(i=>i.name.startsWith('Vista_Textura_')).length,458);
 });
+
+
+test('Five Kenney levels use their own new environment assets, tile geometry and native goals',()=>{
+ const names=['Kenney_01_Bosque','Kenney_02_Rio','Kenney_03_Desierto','Kenney_04_Caverna','Kenney_05_Lava'];const paths=[];
+ for(const name of names){const s=project.layouts.find(s=>s.name===name);assert.ok(s,name);assert.ok(s.instances.filter(i=>i.name.startsWith('Terreno_')).length>40);assert.ok(s.objects.find(o=>o.name==='MetaKenney'));for(const o of s.objects){if(o.name==='Sofia')continue;for(const a of o.animations??[])for(const d of a.directions)for(const f of d.sprites)assert.ok(f.image.startsWith('assets/kenney/'),name+'/'+o.name);if(o.texture)assert.ok(o.texture.startsWith('assets/kenney/'),name+'/'+o.name)}paths.push(JSON.stringify(s.instances.filter(i=>i.name.startsWith('Terreno_')).map(i=>[i.x,i.y])))}
+ assert.equal(new Set(paths).size,5,'Each level needs a different layout');
+ const cave=project.layouts.find(s=>s.name===names[3]);assert.ok(cave.objects.find(o=>o.name==='EscaleraKenney').behaviors.some(b=>b.platformType==='Ladder'));assert.ok(cave.objects.find(o=>o.name==='LlaveKenney'));
+ const desert=project.layouts.find(s=>s.name===names[2]);assert.ok(desert.objects.find(o=>o.name==='RampaSubida').animations[0].directions[0].sprites[0].customCollisionMask[0].length===3);
+ assert.ok(fs.existsSync(path.join(base,'assets/kenney/LICENSE-platformer.txt')));assert.ok(fs.existsSync(path.join(base,'assets/kenney/LICENSE-background-elements.txt')));
+});
+
+
+test('The standalone Kenney project opens only the five new levels with a compact resource set',()=>{
+ const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));assert.equal(compact.layouts.length,5);assert.equal(compact.objects.length,0);assert.ok(compact.resources.resources.length<100);const names=new Set(compact.layouts.map(s=>s.name));
+ for(const s of compact.layouts){assert.ok(s.name.startsWith('Kenney_'));for(const e of events(s.events))for(const a of e.actions??[])if(a.type.value==='Scene')assert.ok(names.has(JSON.parse(a.parameters[1])),a.parameters[1])}
+ for(const r of compact.resources.resources)assert.ok(fs.existsSync(path.join(base,r.file)),r.file);
+});
