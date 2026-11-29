@@ -814,6 +814,30 @@
         "name": "assets/caverna-atlas/wall.webp",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/fondo-lejano.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/fondo-lejano.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/fondo-mediano.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/fondo-mediano.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/caverna-atlas/fondo-cercano.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/caverna-atlas/fondo-cercano.png",
+        "smoothed": true,
+        "userAdded": true
       }
     ]
   },
@@ -20762,8 +20786,8 @@
           "zOrder": -100,
           "layer": "FondoLejano",
           "customSize": true,
-          "width": 1800,
-          "height": 1100,
+          "width": 1920,
+          "height": 1080,
           "depth": 1,
           "locked": false,
           "persistentUuid": "46b7b754-1498-48a6-8dd6-403966bd26a9",
@@ -22921,8 +22945,8 @@
           "zOrder": -50,
           "layer": "FondoMedio",
           "customSize": true,
-          "width": 3000,
-          "height": 1400,
+          "width": 1920,
+          "height": 1080,
           "depth": 1,
           "locked": false,
           "persistentUuid": "4fe45ef3-b2e5-4413-a2f0-1cae3692284e",
@@ -23453,6 +23477,40 @@
           "depth": 1,
           "locked": false,
           "persistentUuid": "a33b7ed2-5e6d-48fb-baa3-62397bf4d6a5",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "FondoCercanoCaverna",
+          "x": 0,
+          "y": 0,
+          "angle": 0,
+          "zOrder": -10,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 1920,
+          "height": 1080,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "bbd4c161-8aae-4a0b-9e8d-8ce6e843ed11",
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "name": "FondoCercanoCaverna",
+          "x": 1920,
+          "y": 0,
+          "angle": 0,
+          "zOrder": -10,
+          "layer": "Ambiente",
+          "customSize": true,
+          "width": 1920,
+          "height": 1080,
+          "depth": 1,
+          "locked": false,
+          "persistentUuid": "bbd4c161-8aae-4a0b-9e8d-8ce6e843ed12",
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -24760,7 +24818,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": false,
-                      "image": "assets/kenney/bg/background_solid_sky.png",
+                      "image": "assets/caverna-atlas/fondo-lejano.png",
                       "points": [],
                       "originPoint": {
                         "name": "origin",
@@ -24782,15 +24840,45 @@
           ]
         },
         {
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "ParedInterior",
-          "type": "TiledSpriteObject::TiledSprite",
-          "width": 64,
-          "height": 64,
-          "texture": "assets/caverna-atlas/wall.webp",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
           "variables": [],
           "effects": [],
-          "behaviors": []
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-atlas/fondo-mediano.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "assetStoreId": "",
@@ -25695,6 +25783,47 @@
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "FondoCercanoCaverna",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Default",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.18,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/caverna-atlas/fondo-cercano.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origin",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "center",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -25775,6 +25904,9 @@
               },
               {
                 "objectName": "MetaKenney"
+              },
+              {
+                "objectName": "FondoCercanoCaverna"
               }
             ]
           },
@@ -26642,7 +26774,7 @@
               "parameters": [
                 "",
                 "=",
-                "360",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*.04",
                 "\"FondoLejano\"",
                 ""
               ]
@@ -26675,8 +26807,41 @@
               "parameters": [
                 "",
                 "=",
-                "360",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*.12",
                 "\"FondoMedio\"",
+                ""
+              ]
+            }
+          ],
+          "events": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetCameraCenterX",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "640+(min(Variable(AnchoMundo)-640,max(640,Sofia.X()))-640)*.65",
+                "\"Ambiente\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY",
+                "inverted": false
+              },
+              "parameters": [
+                "",
+                "=",
+                "360+(min(Variable(AltoMundo)-360,max(360,Sofia.Y()))-360)*.30",
+                "\"Ambiente\"",
                 ""
               ]
             }
