@@ -17,3 +17,5 @@ __pycache__/
 
 .sofia-project-backups/
 .project-backups/
+
+.sofia-auditoria/
