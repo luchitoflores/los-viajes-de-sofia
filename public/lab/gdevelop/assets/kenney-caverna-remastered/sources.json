@@ -1,0 +1,72 @@
+[
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneLeft.png",
+    "file": "stoneLeft.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneMid.png",
+    "file": "stoneMid.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneRight.png",
+    "file": "stoneRight.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneCenter.png",
+    "file": "stoneCenter.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneHalf_left.png",
+    "file": "stoneHalf_left.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneHalf_mid.png",
+    "file": "stoneHalf_mid.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneHalf_right.png",
+    "file": "stoneHalf_right.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/ladderMid.png",
+    "file": "ladderMid.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/ladderTop.png",
+    "file": "ladderTop.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/torch1.png",
+    "file": "torch1.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Items/gemBlue.png",
+    "file": "gemBlue.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/chain.png",
+    "file": "chain.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/rock.png",
+    "file": "rock.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  },
+  {
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/torch2.png",
+    "file": "torch2.png",
+    "adaptation": "normalized to 64x64; existing collision geometry preserved"
+  }
+]

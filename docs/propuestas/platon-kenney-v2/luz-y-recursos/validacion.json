@@ -1,0 +1,17 @@
+{
+  "flashlight_keyboard_and_click": true,
+  "near_light_far_dark": true,
+  "light_follows_and_survives_room_change": true,
+  "fire_frames_seen": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fire_light_opacity_range": [
+    55.55081313683462,
+    83.04279967442075
+  ],
+  "screen_foot_baseline": 559.9999999999998,
+  "runtime_errors": []
+}

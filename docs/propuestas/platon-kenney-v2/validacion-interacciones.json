@@ -1,0 +1,7 @@
+{
+  "enter_pickup": true,
+  "walk_from_A_to_B": true,
+  "pickup_survives_room_change_and_return": true,
+  "foreground_removed": true,
+  "runtime_errors": []
+}

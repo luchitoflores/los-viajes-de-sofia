@@ -1,0 +1,127 @@
+[
+  {
+    "file": "cueva-capa-1.png",
+    "source": "..\\backgrounds\\Parallax_Backgrounds_Cave\\1.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "cueva-capa-3.png",
+    "source": "..\\backgrounds\\Parallax_Backgrounds_Cave\\3.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "cueva-capa-5.png",
+    "source": "..\\backgrounds\\Parallax_Backgrounds_Cave\\5.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "cueva-capa-6.png",
+    "source": "..\\backgrounds\\Parallax_Backgrounds_Cave\\6.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "cueva-capa-7.png",
+    "source": "..\\backgrounds\\Parallax_Backgrounds_Cave\\7.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "stoneCaveTop.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveTop.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveBL.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveBL.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveBR.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveBR.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveUL.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveUL.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveUR.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveUR.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveSpikeTop.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveSpikeTop.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveSpikeBottom.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveSpikeBottom.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveRockLarge.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveRockLarge.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "stoneCaveRockSmall.png",
+    "source": "..\\tile\\kenney-main\\2d\\Platformer Assets Requests\\stoneCaveRockSmall.png",
+    "adaptation": "normalized to (64, 64)"
+  },
+  {
+    "file": "cristal.png",
+    "source": "..\\tile\\kenney-main\\2d\\New Platformer Pack\\Sprites\\Tiles\\gem_blue.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "pinchos.png",
+    "source": "..\\tile\\kenney-main\\2d\\New Platformer Pack\\Sprites\\Tiles\\spikes.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "piedra.png",
+    "source": "..\\tile\\kenney-main\\2d\\New Platformer Pack\\Sprites\\Tiles\\rock.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "halo.png",
+    "source": "..\\tile\\kenney-main\\2d\\Particle Pack\\PNG (Transparent)\\light_01.png",
+    "adaptation": "original layer preserved"
+  },
+  {
+    "file": "figura-caballo.png",
+    "source": "Kenney Block Pack: horse",
+    "adaptation": "recorte de transparencia para figura del teatro"
+  },
+  {
+    "file": "figura-vasija.png",
+    "source": "Kenney Generic Items: pot",
+    "adaptation": "recorte de transparencia para figura del teatro"
+  },
+  {
+    "file": "boca-luz.png",
+    "source": "fondo de cielo Kenney ya presente en el laboratorio",
+    "adaptation": "máscara de arco transparente; no imagen generada con IA"
+  },
+  {
+    "file": "assets/imported/polis-temple.png",
+    "source": "recurso existente del laboratorio de Sofia",
+    "adaptation": "reutilizado sin modificar la imagen; instancia anclada al terreno"
+  },
+  {
+    "file": "assets/plantilla-color-columna.png",
+    "source": "recurso existente del laboratorio de Sofia",
+    "adaptation": "reutilizado sin modificar la imagen; instancia anclada al terreno"
+  },
+  {
+    "file": "pointy_mountains.png",
+    "source": "tile/kenney-main/2d/Background Elements/Flat/pointy_mountains.png",
+    "adaptation": "original reused unchanged for author hand-mockup composition"
+  },
+  {
+    "file": "treePine.png",
+    "source": "tile/kenney-main/2d/Background Elements Remastered/treePine.png",
+    "adaptation": "original reused unchanged for author hand-mockup composition"
+  }
+]

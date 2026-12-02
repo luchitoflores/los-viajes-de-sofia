@@ -1,0 +1,3 @@
+# Recursos de la aventura de Platón
+
+Pendiente: tile New Platformer Pack de Kenney, adaptado a 128x64 para la máscara continua. Custodio: Soldier/Poses/soldier_idle.png de Platformer Characters 1 (Kenney, CC0), normalizado a 280x314. Proyectiles: derivados pequeños de gemBlue de Kenney. Máscara de oscuridad: gradiente alfa procedural de uso técnico. Compañero libre: imágenes existentes del proyecto public/assets/companion-idle.png, companion-step-a.png, companion-step-b.png, normalizadas a 280x314 con altura visible 240 y pies Y304. Estas imágenes del autor no se atribuyen a Kenney. Se mantienen Sofía, Platón y prisionero encadenado existentes. Ningún recurso nuevo se ha generado con IA.

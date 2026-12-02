@@ -1,0 +1,27 @@
+{
+  "desktop_routes": [
+    {
+      "route": "linterna, custodio, llave, liberacion, primer ascenso, regreso, decision, segundo ascenso, pergamino",
+      "decision": 1,
+      "real_controls": true,
+      "physical_phone": false,
+      "errors": []
+    },
+    {
+      "route": "linterna, custodio, llave, liberacion, primer ascenso, regreso, decision, segundo ascenso, pergamino",
+      "decision": 2,
+      "real_controls": true,
+      "physical_phone": false,
+      "errors": []
+    }
+  ],
+  "mobile_emulation": {
+    "touch_to_walk_and_interact": true,
+    "lamp": true,
+    "dialogue": true,
+    "natural_room_crossing": true,
+    "full_route": false,
+    "physical_phone": false
+  },
+  "main_game_changed": false
+}

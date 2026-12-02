@@ -1,0 +1,10 @@
+{
+  "native_export": "passed",
+  "three_D_E_round_trips_before_ceiling_cleanup": "passed",
+  "matching_floor_Y": 448,
+  "old_exterior_ceiling": "removed_after_walk_test_found_it_blocking_the_terrace",
+  "final_browser_attempt": "resource_loading_timeout_before_scene_started",
+  "final_full_walk_to_temple": "not_verified",
+  "finished_temple_asset": "assets/propuesta-platon-v2/templo-atenea-marmol-v2.png",
+  "approved_crystal_asset": "assets/propuesta-platon-v2/cristales-grupo-v1.png"
+}

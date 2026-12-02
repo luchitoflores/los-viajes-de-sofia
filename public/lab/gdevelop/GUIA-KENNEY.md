@@ -1,6 +1,6 @@
-# Cinco niveles construidos con Kenney
+# Laboratorio Kenney: nueve pruebas y aventura de Platón
 
-Para probar solo estas cinco versiones, abre **kenney-5-niveles.json** en GDevelop. En **Kenney · 5 niveles**, abre **Kenney_01_Bosque** y pulsa Vista previa. Siguiente y Anterior cambian de nivel. Esta copia carga únicamente 86 recursos utilizados y no la biblioteca de texturas anterior.
+Abre **kenney-5-niveles.json** en GDevelop. Contiene nueve pruebas visuales en **Kenney - 9 pruebas** y cinco habitaciones en **Aventura completa - Mito de la caverna**. Para jugar la aventura, abre **Platon_Kenney_A_Entrada** y pulsa Vista previa. Desde el bosque también puedes tocar **Aventura de Platón**. Los controles Anterior/Siguiente recorren solo las nueve pruebas independientes.
 
 Las mismas versiones iniciales también están en plantilla-plataformas.json, carpeta 02 Laboratorios de diseño → Kenney · 5 niveles nuevos. Es una copia para comparar con las pruebas anteriores; las ediciones posteriores de uno de los dos archivos no se sincronizan automáticamente. Recomendación: edita kenney-5-niveles.json para esta prueba.
 
@@ -27,3 +27,28 @@ Los eventos son nativos de GDevelop, sin JavaScript personalizado. Usa A/D o fle
 ## Recursos
 
 `assets/kenney/sources.json` registra los archivos utilizados. Los tiles de terreno se conservan a 64 × 64. Los fondos usan la variante Double y los árboles Retina para conservar bordes nítidos. En las capas de color/fondo se vuelve transparente únicamente el cielo blanco vacío para componer el parallax sin franjas blancas; los originales permanecen intactos. Los dos archivos de licencia CC0 de Kenney están incluidos en la misma carpeta. La plantilla conserva las rutas relativas para funcionar al copiarla con assets/.
+
+
+## Material de caverna: Kenney Remastered
+
+El nivel 04 utiliza ahora piedra, repisas, escalera, antorcha de dos fotogramas, gemas, cadenas y rocas de `tile/kenney-main/2d/Platformer Pack Remastered`. Recursos importados en `assets/kenney-caverna-remastered/`, con licencia y procedencia. Fondos compuestos a partir de esos tiles; los decorados son independientes y editables. Se conservan las mascaras, la entrada vertical, las posiciones jugables, la llave, las monedas, la meta y los eventos. Los otros cuatro niveles permanecen iguales. Proyecto ligero: `kenney-5-niveles.json`; la plantilla general y Phaser no se modifican. No importar el autosave antiguo sobre esta version si se quiere probar el nuevo material.
+
+
+## Nueve pruebas y sombras móviles
+
+El archivo conserva su nombre `kenney-5-niveles.json` pero ahora contiene nueve escenas. Las nuevas son 06 Medieval Sartre (prueba estética), 07 Industrial Marx (prueba estética), 08 Nieve y 09 Volcán subterráneo. La caverna 04 incluye proyecciones móviles y pinchos. Ver `docs/GDEVELOP-AMBIENTES-Y-SOMBRAS.md` para autoría, controles y límites.
+
+
+## Aventura completa de Platón
+
+Dentro del mismo proyecto hay una carpeta **Aventura completa - Mito de la caverna** con cinco habitaciones A–E. Abrir `Platon_Kenney_A_Entrada` y pulsar Vista previa. También se accede desde Aventura de Platón en el bosque. Incluye caída, linterna, sombras, custodio, llave, liberación, dos ascensos, regreso, decisión y pergamino. Guía detallada: `docs/GDEVELOP-AVENTURA-PLATON-KENNEY.md`. El progreso de esta prueba se conserva entre salas durante la sesión de vista previa.
+
+
+## Controles actualizados
+
+↑ o Espacio: saltar. ↓ o S: agacharse. F: disparar, también manteniendo la tecla. Enter: conversar. Hay botones táctiles de Disparar y Agacharse. Flecha arriba conserva Subir cuando se toca una escalera. El disparo de práctica no daña a los prisioneros. Reabrir el proyecto en GDevelop para cargar los cambios. Detalles: `docs/GDEVELOP-CONTROLES-Y-DISPAROS.md`.
+
+
+## Barras de vida reutilizables
+
+Sofía y el custodio tienen barras ligadas a su vida real. El evento externo `Componente_Barras_Vida` se comparte entre escenas; las variables del personaje permiten ajustar vida, máximo, ancho, alto, color y posición. Añadir futuros enemigos al grupo `ActoresConVida`. Guía: `docs/GDEVELOP-BARRAS-DE-VIDA.md`.

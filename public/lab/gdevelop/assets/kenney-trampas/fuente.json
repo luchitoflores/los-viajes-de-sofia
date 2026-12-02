@@ -1,0 +1,12 @@
+{
+  "source": "tile\\kenney-main\\2d\\Platformer Pack Remastered\\Tiles\\spikes.png",
+  "asset": "assets/kenney-trampas/pinchos-metal-puntiagudos.png",
+  "original_image_unmodified": true,
+  "native_source_dimensions": [
+    128,
+    128
+  ],
+  "visible_spike_height": 64,
+  "collision": "three inset triangles inside the visible blades",
+  "instances_updated": 5
+}

@@ -1,0 +1,9 @@
+{
+  "A_path_and_enter_pickup": true,
+  "D_seven_platform_jumps": true,
+  "D_E_round_trip": true,
+  "E_slope_walk_without_jump": true,
+  "approved_art_preserved": true,
+  "native_browser_captures": true,
+  "runtime_errors": []
+}

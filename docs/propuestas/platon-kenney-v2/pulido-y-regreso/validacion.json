@@ -1,0 +1,10 @@
+{
+  "walked_A_to_E_and_back_to_start_of_A": true,
+  "reverse_D_platform_route_without_reset": true,
+  "return_to_A_skips_initial_fall": true,
+  "both_pickups_bob_and_sparkle": true,
+  "glow_hides_after_pickup": true,
+  "ambient_luminance": 20.658358333333332,
+  "no_white_exit_backdrop": true,
+  "runtime_errors": []
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "title": "B_Encuentro",
+    "tags": "",
+    "body": "Prisionero: Solo conocemos esas sombras. Para nosotros, eso es todo lo que existe.\nSofía: Voy a buscar qué las produce. Volveré para contártelo.",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Llave",
+    "tags": "decision",
+    "body": "Sofía: Encontré las figuras y el fuego. Tengo una llave, pero tú decides si quieres salir.\n[[Quiero comprobarlo por mí mismo|B_Liberar]]\n[[Todavía no estoy preparado|B_Esperar]]",
+    "position": {
+      "x": 240,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Liberar",
+    "tags": "",
+    "body": "<<set $rescate = 1>>\nPrisionero: Abre mis cadenas. Quiero mirar lo que hay fuera.",
+    "position": {
+      "x": 480,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Esperar",
+    "tags": "",
+    "body": "Prisionero: Necesito pensarlo. Puedes volver a hablar conmigo.",
+    "position": {
+      "x": 720,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Regreso",
+    "tags": "decision",
+    "body": "Prisionero: He visto la luz, pero aquí están los que conozco. No quieren escucharme.\n[[Quiero quedarme con ellos|B_Quedarse]]\n[[Quiero volver a salir contigo|B_Salir]]",
+    "position": {
+      "x": 960,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Quedarse",
+    "tags": "",
+    "body": "<<set $decision = 1>>\nPrisionero: Me quedaré. No puedo obligarlos a mirar, pero puedo seguir conversando.",
+    "position": {
+      "x": 1200,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Salir",
+    "tags": "",
+    "body": "<<set $decision = 2>>\nPrisionero: Salgamos otra vez. Ahora sé que puedo elegir.",
+    "position": {
+      "x": 1440,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Generico",
+    "tags": "",
+    "body": "Prisionero: No es fácil abandonar lo que siempre hemos tomado por verdadero.",
+    "position": {
+      "x": 1680,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "C_Custodio",
+    "tags": "",
+    "body": "Custodio: El fuego ilumina estas figuras y proyecta sus sombras. Los prisioneros creen que esa pared es el mundo.\nSofía: Entonces pueden estar confundiendo una representación con lo que representa.\nCustodio: Prefiero que sigan mirando la pared. No te entregaré la llave.\n<<set $combate = 1>>",
+    "position": {
+      "x": 1920,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "C_Vencido",
+    "tags": "",
+    "body": "Sofía: Tengo la llave. Ahora puedo volver y ofrecer al prisionero la oportunidad de salir.",
+    "position": {
+      "x": 2160,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "E_PrimerAscenso",
+    "tags": "",
+    "body": "Platón: Sus ojos necesitan tiempo para acostumbrarse. Aprender también puede resultar incómodo.\nSofía: No basta con haber salido una vez. Volveremos para escuchar a los demás.",
+    "position": {
+      "x": 2400,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "E_Cierre",
+    "tags": "",
+    "body": "Platón: Has distinguido las sombras de aquello que las produce y has regresado a dialogar.\nSofía: Y he comprendido que no puedo decidir por otra persona.\nPlatón: Conserva este aprendizaje: examina lo que parece evidente y ayuda sin imponer.",
+    "position": {
+      "x": 2640,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "E_Generico",
+    "tags": "",
+    "body": "Platón: Puedes regresar a la caverna o utilizar el portal para volver a mi planeta.",
+    "position": {
+      "x": 2880,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "B_Otros",
+    "tags": "",
+    "body": "Prisionero: Toda nuestra vida hemos mirado estas sombras. ¿Por qué deberíamos creer que existe algo más?\nSofía: Voy a buscar de dónde vienen. Después podremos hablar de lo que encuentre.",
+    "position": {
+      "x": 3600,
+      "y": 0
+    },
+    "colorID": 0
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "fuente": "sofia_gdevelop\\mapas\\habitacion-3pisos\\originales\\Habitación_3Pisos.tmx",
+  "rejilla": [
+    60,
+    48
+  ],
+  "pixeles": [
+    3840,
+    3072
+  ],
+  "gids_y_giros_conservados": true,
+  "tiles": [
+    {
+      "gid_original": 1,
+      "gid_empaquetado": 1,
+      "tileset": "terrain_stone_block_top",
+      "tile_local": 0,
+      "clase": "suelo",
+      "poligonos": []
+    },
+    {
+      "gid_original": 2,
+      "gid_empaquetado": 2,
+      "tileset": "terrain_stone_block_center",
+      "tile_local": 0,
+      "clase": "suelo",
+      "poligonos": []
+    },
+    {
+      "gid_original": 3,
+      "gid_empaquetado": 3,
+      "tileset": "terrain_stone_block",
+      "tile_local": 0,
+      "clase": "plataforma",
+      "poligonos": []
+    },
+    {
+      "gid_original": 4,
+      "gid_empaquetado": 4,
+      "tileset": "terrain_stone_cloud_left",
+      "tile_local": 0,
+      "clase": "plataforma",
+      "poligonos": []
+    },
+    {
+      "gid_original": 5,
+      "gid_empaquetado": 5,
+      "tileset": "terrain_stone_cloud_middle",
+      "tile_local": 0,
+      "clase": "plataforma",
+      "poligonos": []
+    },
+    {
+      "gid_original": 6,
+      "gid_empaquetado": 6,
+      "tileset": "terrain_stone_cloud_right",
+      "tile_local": 0,
+      "clase": "plataforma",
+      "poligonos": []
+    },
+    {
+      "gid_original": 7,
+      "gid_empaquetado": 7,
+      "tileset": "spikes",
+      "tile_local": 0,
+      "clase": "peligro",
+      "poligonos": [
+        [
+          [
+            0,
+            64
+          ],
+          [
+            16,
+            32
+          ],
+          [
+            32,
+            64
+          ]
+        ],
+        [
+          [
+            32,
+            64
+          ],
+          [
+            48,
+            32
+          ],
+          [
+            64,
+            64
+          ]
+        ]
+      ]
+    },
+    {
+      "gid_original": 183,
+      "gid_empaquetado": 8,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 170,
+      "clase": "suelo",
+      "poligonos": []
+    },
+    {
+      "gid_original": 186,
+      "gid_empaquetado": 9,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 173,
+      "clase": "suelo",
+      "poligonos": []
+    },
+    {
+      "gid_original": 295,
+      "gid_empaquetado": 10,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 282,
+      "clase": "suelo",
+      "poligonos": []
+    },
+    {
+      "gid_original": 311,
+      "gid_empaquetado": 11,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 298,
+      "clase": "suelo",
+      "poligonos": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            64,
+            32
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            0,
+            64
+          ]
+        ]
+      ]
+    },
+    {
+      "gid_original": 312,
+      "gid_empaquetado": 12,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 299,
+      "clase": "suelo",
+      "poligonos": [
+        [
+          [
+            0,
+            32
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            0,
+            64
+          ]
+        ]
+      ]
+    },
+    {
+      "gid_original": 313,
+      "gid_empaquetado": 13,
+      "tileset": "spritesheet-tiles-default",
+      "tile_local": 300,
+      "clase": "suelo",
+      "poligonos": []
+    }
+  ]
+}

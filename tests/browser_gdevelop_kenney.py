@@ -4,13 +4,13 @@ Export kenney-5-niveles.json, then set GDEVELOP_EXPORT_DIR.
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import os,json,http.server,threading
-ROOT=Path(__file__).resolve().parents[1];EXPORT=Path(os.environ.get('GDEVELOP_EXPORT_DIR',ROOT.parent/'engine-comparison/build-kenney-lean'));CAP=ROOT/'artifacts/gdevelop-kenney';CAP.mkdir(parents=True,exist_ok=True)
+ROOT=Path(__file__).resolve().parents[1];EXPORT=Path(os.environ.get('GDEVELOP_EXPORT_DIR',ROOT.parent/'sofia_gdevelop/pruebas/exportaciones/build-kenney-lean'));CAP=ROOT/'artifacts/gdevelop-kenney';CAP.mkdir(parents=True,exist_ok=True)
 if not (EXPORT/'index.html').exists():raise SystemExit('Define GDEVELOP_EXPORT_DIR con la exportación nativa de kenney-5-niveles.json.')
 class Quiet(http.server.SimpleHTTPRequestHandler):
  def __init__(self,*a,**kw):super().__init__(*a,directory=str(EXPORT),**kw)
  def log_message(self,*a):pass
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),Quiet);threading.Thread(target=server.serve_forever,daemon=True).start();results=[]
-names=['Kenney_01_Bosque','Kenney_02_Rio','Kenney_03_Desierto','Kenney_04_Caverna','Kenney_05_Lava']
+names=['Kenney_01_Bosque','Kenney_02_Rio','Kenney_03_Desierto','Kenney_04_Caverna','Kenney_05_Lava','Kenney_06_Medieval_Sartre','Kenney_07_Industrial_Marx','Kenney_08_Nieve','Kenney_09_Volcan_Subterraneo']
 start_at=int(os.environ.get('KENNEY_START_AT','0'))
 if start_at and (CAP/'validation.json').exists():results=json.loads((CAP/'validation.json').read_text(encoding='utf8'))
 with sync_playwright() as p:
@@ -48,12 +48,13 @@ with sync_playwright() as p:
     if not touch and idx<start_at:tap('SiguienteNivel');continue
     if touch:
      floor=ev('h.getY()');tap('Saltar',380);wait('h.getY()<'+str(floor-20));wait('h.getBehavior("PlatformerObject").isOnFloor()');results.append({'level':name,'touch_emulated':True,'physical_phone':False,'touch_jump_and_level_navigation':True,'full_route_tested_with_keyboard':False,'errors':list(errors)});print('PASS mobile jump/navigation',name,flush=True);(CAP/'mobile-validation.json').write_text(json.dumps(results,indent=2),encoding='utf8');tap('SiguienteNivel');continue
-    if idx==0:
+    route=[0,1,2,3,4,0,0,1,4][idx]
+    if route==0:
      hop(1210,1470);hop(1660,1920)
-    elif idx==1:
+    elif route==1:
      hop(450,710);hop(960,1220);hop(1470,1735);hop(1980,2250)
-    elif idx==2:walk(2440)
-    elif idx==3:
+    elif route==2:walk(2440)
+    elif route==3:
      walk(700)
      for _ in range(25):
       x=ev('h.getX()')

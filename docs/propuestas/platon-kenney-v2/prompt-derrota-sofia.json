@@ -1,0 +1,6 @@
+{
+  "tool": "image_gen built-in",
+  "reference": "public/lab/gdevelop/assets/sofia-0.png",
+  "transparent_background": true,
+  "prompt": "Create a production animation sprite sheet with EXACTLY SIX sequential full-body frames in a 3 columns by 2 rows equal-cell grid, for the SAME girl astronaut Sofia from the reference. Preserve her face, brown hair, cream astronaut suit, teal-green helmet trim and gloves, gold fittings, small brown backpack, boots, detailed illustrated cartoon style, proportions and right-facing profile. A gentle non-graphic DEFEAT / COLLAPSE animation, no injuries or blood: frame1 upright startled with arms raised slightly; frame2 knees buckle torso leans; frame3 kneeling slumped; frame4 falling sideways; frame5 lying on her side; frame6 lying still exhausted with eyes closed. Real pose changes, not a rotated or squashed still image. Consistent character size across all cells, same camera and lighting. Each pose fully contained in its own equal cell with transparent gutters. Every pose rests on the SAME foot/ground baseline within its cell, lying poses wider and lower naturally. Genuinely transparent background, no numbers, no labels, no grid lines, no floor or shadows, no extra objects, no halo. This is one coherent SIX-frame animation of the reference character, not a new character or a redesign."
+}

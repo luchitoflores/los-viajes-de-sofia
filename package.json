@@ -44,7 +44,8 @@
     "test:gameplay": "python tests/browser_gameplay_framework.py",
     "test:stairs": "python tests/browser_steep_stairs.py",
     "test:combat": "python tests/browser_combat.py",
-    "test:plato-search": "python tests/browser_plato_search.py"
+    "test:plato-search": "python tests/browser_plato_search.py",
+    "prebuild": "node scripts/prepare-gdevelop-publication.cjs"
   },
   "devDependencies": {
     "typescript": "^5.9.3",

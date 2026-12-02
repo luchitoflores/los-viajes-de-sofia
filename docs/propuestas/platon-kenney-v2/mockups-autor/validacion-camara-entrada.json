@@ -1,0 +1,630 @@
+{
+  "entries_checked": 6,
+  "no_vertical_entry_sweep": true,
+  "rooms": [
+    {
+      "name": "Propuesta_Platon_A_Pozo",
+      "frames": [
+        {
+          "x": 320,
+          "y": 79.72777900000007,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 83.58329275000007,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 87.63801100000002,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 91.82046400000011,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 96.15447499999998,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 100.74999999999997,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 105.33396400000012,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 110.12447499999996,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 115.06654400000008,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 120.19131475000003,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 125.46947499999997,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        },
+        {
+          "x": 320,
+          "y": 130.86804400000008,
+          "camera": 360,
+          "target": 360,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_B_Prisioneros",
+      "frames": [
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_C_Proyecciones",
+      "frames": [
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 832,
+          "camera": 632,
+          "target": 632,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_D_Escalada",
+      "frames": [
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        },
+        {
+          "x": 128,
+          "y": 1344,
+          "camera": 1144,
+          "target": 1144,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_E_Exterior",
+      "frames": [
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_D_Escalada",
+      "frames": [
+        {
+          "x": 2464,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2463.7629435,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2463.051774,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.3735415,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 2462.161201,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        }
+      ]
+    },
+    {
+      "name": "Propuesta_Platon_E_Exterior",
+      "frames": [
+        {
+          "x": 96,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 96.94255649999995,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 98.125,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 99.27955449999995,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 99.904218,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        },
+        {
+          "x": 100.081923,
+          "y": 448,
+          "camera": 248,
+          "target": 248,
+          "ready": 1
+        }
+      ]
+    }
+  ],
+  "runtime_errors": []
+}

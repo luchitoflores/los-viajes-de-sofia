@@ -1,0 +1,28 @@
+{
+  "component": "Componente_Barras_Vida",
+  "global_visual_objects": [
+    "VidaFondo",
+    "VidaRelleno",
+    "VidaNumero"
+  ],
+  "native_events": true,
+  "real_damage_and_respawn": {
+    "up_jump": true,
+    "space_jump": true,
+    "crouch_stable_feet": true,
+    "practice_fire": true,
+    "enemy_damage_standing": true,
+    "crouch_dodges": true,
+    "hold_fire_wins_key": true,
+    "errors": []
+  },
+  "independent_instances": {
+    "multiple_instances": true,
+    "different_maxima": true,
+    "configurable_width": true,
+    "zero_hides_own_bar": true,
+    "healing": true,
+    "orphan_cleanup": true,
+    "errors": []
+  }
+}

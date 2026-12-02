@@ -1,0 +1,14 @@
+{
+  "tool": "image_gen built-in",
+  "transparent_background": true,
+  "prompts": [
+    {
+      "key": "soldado_v2",
+      "prompt": "Edit only the attachment of the wooden control pole. Keep the exact same Greek soldier cutout, shield, spear, colors, flat cartoon style and transparent background. The pole currently stops BELOW the soldier and is detached. Extend its TOP UPWARDS so it visibly joins and OVERLAPS the soldier's body at the waist, behind the skirt/legs. Make it one physically connected shadow-theater puppet silhouette with no gap at all. Preserve the pole's bottom endpoint, the overall canvas and all other art. No added background, no external glow."
+    },
+    {
+      "key": "linterna_v2",
+      "prompt": "Create ONE finished standalone collectible HANDHELD FLASHLIGHT / portable camping searchlight for Sofia's astronaut game. Clean simple Kenney-inspired 2D cartoon vector style, cool cream-white body with teal-blue trim and warm yellow lens. Short squat horizontal cylindrical body, very wide circular reflector pointing right, a clear curved carry handle ARCHING OVER THE TOP attached at BOTH ends, one small round on/off button on top. Must instantly read as a camping lantern/searchlight, NOT A PISTOL: absolutely NO grip below, NO trigger, NO gun barrel, NO stock, no weapon silhouette. Flat base. Modest chunky proportions, dark smooth outlines, two-tone shading. Full object centered, genuinely transparent background, NO cast shadow, NO glow halo, no scenery, no text."
+    }
+  ]
+}

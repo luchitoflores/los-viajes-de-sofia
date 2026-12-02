@@ -295,3 +295,20 @@ Esta lista es una **dirección de mejora pendiente de validar visualmente**, no 
 El 24 de noviembre se implementaron bloques con texto editable, selección y destinos visibles, referencia del escenario, accesos por interlocutor y momento, paleta de textos/decisiones/bifurcaciones, duplicación de bloque, arrastre de secuencias lineales, botones accesibles de orden, deshacer/rehacer local y prueba contextual desde el turno sin guardar. Guía y límites actuales: [Estudio de historias](ESTUDIO-DE-HISTORIAS.md#guion-visual--actualización-del-24-de-noviembre-de-2026).
 
 También se implementaron duplicación completa de conversaciones desde el índice y edición de condiciones/prioridad de momentos dentro del guion. Sigue pendiente el grafo de conexiones con cables arrastrables; los destinos actuales son botones y selectores explícitos. Las plantillas de juegos, duplicación de escenarios y parallax de la sección 14 no se implementan en esta entrega.
+
+
+## Consolidación GDevelop — 30 de noviembre de 2026
+
+El autor aprueba la propuesta de cinco habitaciones Kenney con parallax como base visual. La versión de trabajo es `public/lab/gdevelop/plantilla-sofia.json`. Reúne la caverna aprobada, los mundos/vuelos, Yarn, combate y escalada existentes, más nueve muestras Kenney. Las escenas de laboratorio antiguas se aíslan en Archivo; los JSON fuente se conservan temporalmente por sus dependencias técnicas. No borrar recursos ni autosaves sin comprobar referencias. Las nuevas ediciones se hacen sobre el proyecto principal; no regenerarlo desde fuentes anteriores.
+
+La cámara no sigue hacia abajo las caídas al vacío. La caída inicial intencional de A sí mantiene seguimiento; aterrizar actualiza el piso de referencia. Las mecánicas conservadas en laboratorios no implican que toda la narrativa esté conectada a las nuevas habitaciones. Guía: `public/lab/gdevelop/PLANTILLA-PRINCIPAL.md`.
+
+
+### Ubicación y versión elegida — aclaración del autor
+
+Todo proyecto de GDevelop reside en `../sofia_gdevelop/`. La base visual elegida es `propuesta-platon-parallax.json` (cinco habitaciones Kenney con parallax), no la central consolidada. `plantilla-sofia.json` se conserva como apoyo de mundos y mecánicas. Autonomía se trasladó a `archivo/autonomia`; las exportaciones a `pruebas/exportaciones`. La ruta pública anterior es un enlace local de compatibilidad, sin duplicar los archivos. No regenerar ni reemplazar el JSON elegido desde las fuentes históricas.
+
+
+### Integración jugable de la base elegida
+
+El mismo `sofia_gdevelop/propuesta-platon-parallax.json` reúne ahora superficies y viajes, la entrada de Platón hacia la caverna aprobada y cinco habitaciones con conversaciones Yarn, combate del custodio y llave para el rescate. O ya no abre una vista general de los interiores. Mantener la geometría y el arte aprobados; editar los textos en `dialogues/caverna-kenney.yarn.json`. El catálogo de Kenney está en `sofia_gdevelop/biblioteca-kenney/catalogo.html`, con índices por tipo/temática y rutas originales estables. Ver `sofia_gdevelop/AVENTURA-INTEGRADA.md`.

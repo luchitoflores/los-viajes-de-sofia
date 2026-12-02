@@ -1,0 +1,30 @@
+[
+  {
+    "touch_emulated": false,
+    "physical_phone": false,
+    "central_navigation": true,
+    "first_descent_follows": true,
+    "void_camera_fixed": true,
+    "death_respawn": true,
+    "yarn_running": true,
+    "climb_animation_available": true,
+    "native_ladder_climb": true,
+    "worlds_open": true,
+    "nine_samples_open": true,
+    "errors": []
+  },
+  {
+    "touch_emulated": true,
+    "physical_phone": false,
+    "central_navigation": true,
+    "first_descent_follows": true,
+    "void_camera_fixed": true,
+    "death_respawn": true,
+    "yarn_running": true,
+    "climb_animation_available": true,
+    "native_ladder_climb": true,
+    "worlds_open": true,
+    "nine_samples_open": true,
+    "errors": []
+  }
+]

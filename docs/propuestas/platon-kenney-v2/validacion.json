@@ -1,0 +1,15 @@
+{
+  "three_background_planes": [
+    0.1,
+    0.26,
+    0.52
+  ],
+  "playable_layer": true,
+  "foreground_layer": false,
+  "parallax_measured": true,
+  "ascent_completed_with_real_controls": true,
+  "D_starts_close": true,
+  "return_from_E_to_D_near_exit": true,
+  "images_are_native_gdevelop_captures": true,
+  "errors": []
+}

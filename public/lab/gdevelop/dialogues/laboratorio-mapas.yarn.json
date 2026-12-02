@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Guia_Mapa",
+    "tags": "",
+    "body": "Guía: Este laboratorio reúne las piezas de un mapa jugable. Puedes duplicar suelos, peligros, recogibles, checkpoints y personajes desde GDevelop.\nSofía: Cada pieza conserva su comportamiento al duplicarla.\nGuía: Recoge objetos y compara sus mensajes. La bandera cambia el lugar donde reapareces. Con F2 puedes ver las colisiones reales.",
+    "position": {
+      "x": 0,
+      "y": 0
+    },
+    "colorID": 0
+  },
+  {
+    "title": "Investigador_Mapa",
+    "tags": "",
+    "body": "Investigador: Has llegado a una plataforma más alta. Compara el encuadre de la cámara con el del suelo.\nSofía: Puedo editar tu nombre y la conversación que utilizas en las variables de esta aparición.",
+    "position": {
+      "x": 300,
+      "y": 0
+    },
+    "colorID": 0
+  }
+]

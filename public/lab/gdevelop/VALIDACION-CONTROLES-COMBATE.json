@@ -1,0 +1,19 @@
+{
+  "up_jump": true,
+  "space_jump": true,
+  "crouch_stable_feet": true,
+  "practice_fire": true,
+  "enemy_damage_standing": true,
+  "crouch_dodges": true,
+  "hold_fire_wins_key": true,
+  "errors": [],
+  "touch_and_ladder": {
+    "touch_emulated": true,
+    "physical_phone": false,
+    "crouch_button": true,
+    "fire_button": true,
+    "no_unwanted_walk": true,
+    "up_climbs_ladder": true,
+    "errors": []
+  }
+}
