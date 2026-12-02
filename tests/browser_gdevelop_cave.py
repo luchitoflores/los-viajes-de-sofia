@@ -4,7 +4,7 @@ Export plantilla-plataformas.json with the cave as starting scene, then set GDEV
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 import os,json,http.server,threading
-ROOT=Path(__file__).resolve().parents[1];EXPORT=Path(os.environ.get('GDEVELOP_EXPORT_DIR',ROOT.parent/'engine-comparison/build-painted-cave'));CAP=ROOT/'artifacts/gdevelop-cave';CAP.mkdir(parents=True,exist_ok=True)
+ROOT=Path(__file__).resolve().parents[1];EXPORT=Path(os.environ.get('GDEVELOP_EXPORT_DIR',ROOT.parent/'sofia_gdevelop/pruebas/exportaciones/build-painted-cave'));CAP=ROOT/'artifacts/gdevelop-cave';CAP.mkdir(parents=True,exist_ok=True)
 if not (EXPORT/'index.html').exists():raise SystemExit('Define GDEVELOP_EXPORT_DIR con la exportación nativa de Laboratorio_Mundo_Sombras.')
 class Quiet(http.server.SimpleHTTPRequestHandler):
  def __init__(self,*a,**kw):super().__init__(*a,directory=str(EXPORT),**kw)

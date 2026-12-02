@@ -1,0 +1,30 @@
+{
+  "tool": "image_gen built-in",
+  "transparent_background": true,
+  "assets": [
+    {
+      "asset": "caballo",
+      "prompt": "One finished decorative SHADOW-THEATER PUPPET game prop: clearly recognizable HORSE in side profile, four distinct legs, neck, pointed ears and tail; a flat warm ochre wooden cutout mounted on one long thin straight vertical wooden control pole extending from its belly all the way to a flat bottom end. Single complete prop, no scenery. Friendly clean simple Kenney-style 2D vector game art, chunky shapes, minimal two-tone shading, consistent dark warm outline, readable silhouette. Transparent background, centered full object visible, no floor, no cast shadow, no halo, no text, no base stand. Horse silhouette must remain unmistakable when filled black."
+    },
+    {
+      "asset": "cantaro",
+      "prompt": "One finished decorative SHADOW-THEATER PUPPET game prop: ancient Greek AMPHORA with an elegant narrow neck, flared lip, rounded body, TWO clearly separated curved handles and pointed foot; flat terracotta wooden theater cutout on one long thin straight wooden control pole extending down to a flat bottom end. Single complete prop, no scenery. Friendly clean simple Kenney-style 2D vector game art, chunky shapes, minimal two-tone shading, consistent dark warm outline. Transparent background, full object centered visible, no cast shadow, no halo, no floor, no text, no base stand. The two handles and vase neck must remain recognizable in a pure black silhouette."
+    },
+    {
+      "asset": "soldado",
+      "prompt": "One finished decorative SHADOW-THEATER PUPPET game prop: clearly recognizable ancient Greek SOLDIER in side profile, helmet with crest, one round shield, one upright spear and two distinct legs, a flat muted bronze-and-ochre wooden cutout, mounted on one long thin straight wooden control pole extending down from the figure to a flat bottom end. Single complete object, NOT a living NPC. Friendly clean simple Kenney-style 2D vector game art, chunky shapes, minimal two-tone shading, consistent dark warm outline, readable silhouette. Transparent background, full object centered visible, no scenery, no cast shadow, no halo, no floor, no text, no base stand. Helmet, shield and spear must be recognizable when silhouette is black."
+    },
+    {
+      "asset": "pergamino",
+      "prompt": "ONE finished collectible parchment scroll game prop in the polished simple flat cartoon vector style of Kenney platformer items. Warm cream parchment unrolled vertically with rolled upper and lower edges, small terracotta wax seal and blue Greek meander decorative band, three tiny gold decorative strokes (no readable lettering). Chunky rounded silhouette, warm brown outlines, simple two-tone shading, readable at 48px. Single complete object centered on genuinely transparent background, no scenery, no halo, no cast shadow, no floor, no labels. NOT photorealistic, NOT painterly."
+    },
+    {
+      "asset": "fuego",
+      "prompt": "SQUARE 2 by 2 sprite animation sheet containing EXACTLY FOUR frames of the SAME lively cartoon campfire. Each quadrant is an equal-size cell, flame and logs fully contained within its cell with generous transparent gutters. Four genuinely different flame silhouettes to loop: flame curls left, rises upright, curls right, settles lower. A static small crossed-log base MUST stay in the identical position and size in every cell, all frame baselines and centers exactly aligned. Bright orange outer flames, golden yellow middle, cream hot center. Clean flat Kenney-like vector platformer style with simple chunky shapes, no photorealistic smoke. Genuine transparent background everywhere outside flames and logs. No cell borders, no numbers, no text, no floor, NO external glow/halo. This is a production animation sheet, not four unrelated fires."
+    },
+    {
+      "asset": "encapuchado",
+      "prompt": "ONE finished game NPC: mysterious hooded keeper of a shadow theater, full-body side-facing three-quarter pose looking left, face hidden in a dark hood except small warm eyes, simple muted plum and charcoal cloak with a tan belt and small bronze clasp, two visible feet planted on a single baseline. Friendly stylized clean flat cartoon vector look matching Kenney platformer artwork, chunky shapes, minimal two-tone shading, dark outlines. Adult proportions appropriate to a small cartoon platformer character. No weapon, no props, no scenery, no halo, no cast shadow, no text, transparent background. Full character centered and completely visible. NOT a barbarian, NOT an astronaut, NOT realistic."
+    }
+  ]
+}

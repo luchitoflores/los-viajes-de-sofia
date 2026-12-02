@@ -1,0 +1,86 @@
+{
+  "principal": "propuesta-platon-parallax.json",
+  "muestras": "carpeta 04 del proyecto principal: nueve escenas Kenney",
+  "fuentes_compatibilidad": [
+    "game.json",
+    "plantilla-plataformas.json",
+    "kenney-5-niveles.json",
+    "propuesta-platon-parallax.json"
+  ],
+  "nota": "Fuentes históricas conservadas para scripts, pruebas y recuperación. No abrirlas como plantilla de trabajo. Ningún recurso eliminado.",
+  "escenas": {
+    "01 · Aventura aprobada": [
+      "Propuesta_Platon_A_Pozo",
+      "Propuesta_Platon_B_Prisioneros",
+      "Propuesta_Platon_C_Proyecciones",
+      "Propuesta_Platon_D_Escalada",
+      "Propuesta_Platon_E_Exterior"
+    ],
+    "02 · Mundos y vuelos conservados": [
+      "inicio",
+      "galeria",
+      "arena",
+      "salida",
+      "Plantilla",
+      "earth",
+      "plato",
+      "plato__entrada",
+      "plato__prisioneros",
+      "plato__fuego",
+      "plato__ascenso",
+      "plato__salida",
+      "plato__agora",
+      "sartre",
+      "sartre__cafe",
+      "sartre__choice-room",
+      "camus",
+      "camus__mountain",
+      "hegel",
+      "hegel__transformation",
+      "kant",
+      "kant__study",
+      "kant__morality-room",
+      "heidegger",
+      "heidegger__path",
+      "heidegger__time-room"
+    ],
+    "03 · Mecánicas reutilizables (Yarn, combate, escaleras)": [
+      "Plantilla_Plataformas_Nativas",
+      "Plantilla_Fin_Demo",
+      "Plantilla_Planeta_Circular",
+      "Plantilla_ERCA",
+      "Plantilla_Miniguegos",
+      "Laboratorio_Mundo_Sombras",
+      "Platon_Kenney_C_Sombras"
+    ],
+    "04 · Nueve muestras Kenney": [
+      "Kenney_01_Bosque",
+      "Kenney_02_Rio",
+      "Kenney_03_Desierto",
+      "Kenney_04_Caverna",
+      "Kenney_05_Lava",
+      "Kenney_06_Medieval_Sartre",
+      "Kenney_07_Industrial_Marx",
+      "Kenney_08_Nieve",
+      "Kenney_09_Volcan_Subterraneo"
+    ],
+    "Archivo · Laboratorios anteriores (compatibilidad)": [
+      "Laboratorio_Rio_Heraclito",
+      "Catalogo_Caverna_Pintada",
+      "Laboratorio_Caverna_Vertical",
+      "Laboratorio_Texturas_Caverna",
+      "Laboratorio_Texturas_Exterior",
+      "Laboratorio_Texturas_Rio",
+      "Laboratorio_Texturas_Sombras",
+      "Laboratorio_Texturas_Fuego",
+      "Laboratorio_Planeta_Texturas",
+      "Catalogo_Texturas"
+    ]
+  },
+  "apoyo_mundos_y_mecanicas": "plantilla-sofia.json",
+  "ubicacion": "sofia_gdevelop",
+  "archivo_autonomia": "archivo/autonomia/game.json",
+  "estado": "Mundos, vuelos, superficie y caverna Kenney integrada con Yarn y combate",
+  "guia": "AVENTURA-INTEGRADA.md",
+  "biblioteca": "biblioteca-kenney/catalogo.html"
+}

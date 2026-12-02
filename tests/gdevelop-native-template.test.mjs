@@ -57,20 +57,55 @@ test('Five Kenney levels use their own new environment assets, tile geometry and
 });
 
 
-test('The standalone Kenney project opens only the five new levels with a compact resource set',()=>{
- const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));assert.equal(compact.layouts.length,5);assert.equal(compact.objects.length,0);assert.ok(compact.resources.resources.length<125);const names=new Set(compact.layouts.map(s=>s.name));
- for(const s of compact.layouts){assert.ok(s.name.startsWith('Kenney_'));for(const e of events(s.events))for(const a of e.actions??[])if(a.type.value==='Scene')assert.ok(names.has(JSON.parse(a.parameters[1])),a.parameters[1])}
+test('The standalone Kenney project opens nine visual labs plus five story rooms with a compact resource set',()=>{
+ const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));assert.equal(compact.layouts.length,14);assert.equal(compact.objects.length,3);assert.ok(compact.resources.resources.length<200);const names=new Set(compact.layouts.map(s=>s.name));
+ for(const s of compact.layouts){assert.ok(s.name.startsWith('Kenney_')||s.name.startsWith('Platon_Kenney_'));for(const e of events(s.events))for(const a of e.actions??[])if(a.type.value==='Scene')assert.ok(names.has(JSON.parse(a.parameters[1])),a.parameters[1])}
  for(const r of compact.resources.resources)assert.ok(fs.existsSync(path.join(base,r.file)),r.file);
 });
 
 
-test('Crystal cave has a genuine vertical entry, independent parallax and unchanged native route',()=>{
+test('Kenney stone cave has a genuine vertical entry, independent parallax and unchanged native route',()=>{
  const compact=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));
  const c=compact.layouts.find(s=>s.name==='Kenney_04_Caverna'); const hero=c.instances.find(i=>i.name==='Sofia');
  assert.equal(hero.y,32); assert.equal(c.variables.find(v=>v.name==='AltoMundo').value,2112);
  assert.ok(c.instances.filter(i=>i.name==='Terreno_center'&&i.y<1536).length>=40);
  assert.ok(c.instances.some(i=>i.layer==='PrimerPlano'&&i.name.startsWith('SiluetaCaverna')));
- for(const n of ['Cielo','ParedInterior','FondoCercanoCaverna'])assert.ok(c.objects.find(o=>o.name===n).animations[0].directions[0].sprites[0].image.startsWith('assets/caverna-cristal/'));
+ for(const n of ['Cielo','ParedInterior','FondoCercanoCaverna'])assert.ok(c.objects.find(o=>o.name===n).animations[0].directions[0].sprites[0].image.startsWith('assets/kenney-caverna-remastered/'));
  assert.ok(c.instances.some(i=>i.name==='EscaleraKenney'&&i.y===1376));
  assert.ok(c.instances.some(i=>i.name==='LlaveKenney'&&i.y===1456));
+});
+
+
+test('Nine labs expose editable native shadow, trap and themed objects',()=>{
+ const p=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));
+ for(const s of p.layouts){const names=new Set();const scan=n=>{for(const c of n.children??[]){if(c.objectName)names.add(c.objectName);scan(c)}};scan(s.objectsFolderStructure);for(const o of s.objects)assert.ok(names.has(o.name),s.name+'/'+o.name);for(const e of events(s.events))assert.notEqual(e.type,'BuiltinCommonInstructions::JsCode');}
+ const c=p.layouts.find(s=>s.name==='Kenney_04_Caverna');
+ for(const n of ['SombraCaballo','SombraSoldado','SombraJarron']){const o=c.objects.find(o=>o.name===n);assert.ok(o);assert.equal(o.behaviors.length,0);assert.ok(c.events.some(e=>(e.actions??[]).some(a=>a.parameters[0]===n&&a.type.value==='SetX')));}
+ assert.equal(c.objects.find(o=>o.name==='SombraSoldado').animations[0].directions[0].sprites.length,2);
+ for(const n of ['PinchosSuelo','PinchosTecho'])assert.ok(c.events.some(e=>(e.conditions??[]).some(a=>a.type.value==='CollisionNP'&&a.parameters[1]===n)));
+ for(const name of ['Kenney_06_Medieval_Sartre','Kenney_07_Industrial_Marx','Kenney_08_Nieve','Kenney_09_Volcan_Subterraneo'])assert.ok(p.layouts.some(s=>s.name===name));
+});
+
+
+test('Plato adventure has five native connected rooms and causal rewards',()=>{
+ const p=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));const rooms=p.layouts.filter(s=>s.name.startsWith('Platon_Kenney_'));assert.equal(rooms.length,5);
+ for(const s of rooms){for(const e of events(s.events))assert.notEqual(e.type,'BuiltinCommonInstructions::JsCode');assert.ok(s.objects.some(o=>o.name==='TextoDialogo'));assert.ok(s.objects.some(o=>o.name==='ObjetivoAventura'));}
+ const acts=s=>[...events(s.events)].flatMap(e=>e.actions??[]);
+ assert.ok(acts(rooms[2]).some(a=>a.type.value==='SetNumberVariable'&&a.parameters[0]==='PlatonLlave'&&a.parameters[2]==='1'));
+ const release=[...events(rooms[1].events)].filter(e=>(e.actions??[]).some(a=>a.parameters[0]==='PlatonLiberado'&&a.parameters[2]==='1'));assert.ok(release.length>0);
+ assert.ok(acts(rooms[4]).some(a=>a.type.value==='SetNumberVariable'&&a.parameters[0]==='PlatonCompletado'&&a.parameters[2]==='1'));
+ assert.ok(rooms[0].objects.some(o=>o.name==='ReiniciarAventura'));
+ assert.ok(acts(rooms[1]).some(a=>a.parameters[0]==='PlatonDecision'&&a.parameters[2]==='1'));assert.ok(acts(rooms[1]).some(a=>a.parameters[0]==='PlatonDecision'&&a.parameters[2]==='2'));
+});
+
+
+test('Shared controls support up-jump, a real crouch mask and responsive shots',()=>{
+ const p=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));
+ for(const s of p.layouts){const hero=s.objects.find(o=>o.name==='Sofia');const crouch=hero.animations.find(a=>a.name==='Crouch');assert.ok(crouch,s.name);assert.equal(crouch.directions[0].sprites[0].originPoint.y,304);assert.ok(crouch.directions[0].sprites[0].customCollisionMask[0][0].y>hero.animations[0].directions[0].sprites[0].customCollisionMask[0][0].y);assert.ok(s.objects.some(o=>o.name==='SensorCabeza'));assert.ok(s.objects.some(o=>o.name==='AgacharControl'));assert.ok(s.objects.some(o=>o.name==='ImpactoLuz'));const group=s.events.find(e=>e.name?.startsWith('CONTROLES -'));assert.ok(group);assert.ok([...events(group.events)].some(e=>(e.conditions??[]).some(c=>c.type.value==='KeyPressed'&&c.parameters[1]==='Up')));assert.ok([...events(group.events)].some(e=>(e.conditions??[]).some(c=>c.type.value==='KeyPressed'&&c.parameters[1]==='f')));}
+});
+
+
+test('Health bars share one actor-owned native component with independent links',()=>{
+ const p=JSON.parse(fs.readFileSync(path.join(base,'kenney-5-niveles.json'),'utf8'));const renderers=p.externalEvents.filter(e=>e.name==='Componente_Barras_Vida');assert.equal(renderers.length,1);const renderer=renderers[0];assert.deepEqual(p.objects.map(o=>o.name).sort(),['VidaFondo','VidaNumero','VidaRelleno']);assert.ok(renderer.events.some(e=>e.type==='BuiltinCommonInstructions::ForEach'&&e.object==='ActoresConVida'));const data=JSON.stringify(renderer.events);assert.ok(data.includes('LinkedObjects::LinkObjects'));assert.ok(data.includes('VidaMaxima'));assert.ok(!data.includes('VidaCustodio'));assert.ok(!data.includes('"Sofia"'));
+ for(const s of p.layouts){assert.equal(s.events.filter(e=>e.type==='BuiltinCommonInstructions::Link'&&e.target===renderer.name).length,1);const group=s.objectsGroups.find(g=>g.name==='ActoresConVida');assert.ok(group.objects.some(o=>o.name==='Sofia'));for(const entry of group.objects){const actor=s.objects.find(o=>o.name===entry.name);for(const n of ['Vida','VidaMaxima','BarraVisible','BarraAncho','BarraAlto','BarraColor','BarraDesplazamientoY'])assert.ok(actor.variables.some(v=>v.name===n),s.name+'/'+entry.name+'/'+n)}assert.ok(s.layers.find(l=>l.name==='BarrasVida').followBaseLayerCamera);}
 });

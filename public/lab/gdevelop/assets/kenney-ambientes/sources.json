@@ -1,0 +1,122 @@
+[
+  {
+    "file": "sombra-caballo.png",
+    "source": "tile/kenney-main/2d/Block Pack/character_horse.png",
+    "adaptation": "alpha silhouette"
+  },
+  {
+    "file": "sombra-soldado-1.png",
+    "source": "tile/kenney-main/2d/Platformer Characters 1/Soldier/Poses/soldier_walk1.png",
+    "adaptation": "alpha silhouette"
+  },
+  {
+    "file": "sombra-soldado-2.png",
+    "source": "tile/kenney-main/2d/Platformer Characters 1/Soldier/Poses/soldier_walk2.png",
+    "adaptation": "alpha silhouette"
+  },
+  {
+    "file": "sombra-jarron.png",
+    "source": "tile/kenney-main/2d/Generic Items\\Colored\\genericItem_color_114.png",
+    "adaptation": "alpha silhouette"
+  },
+  {
+    "file": "pinchos.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Tiles/spikes.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "medieval-borde.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_159.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "medieval-piedra.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_064.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "medieval-puente.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_205.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "ArcoMedieval.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_055.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "VentanaMedieval.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_083.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "BanderaMedieval.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Medieval\\medievalTile_071.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "industrial-acero.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_037.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "industrial-panel.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_031.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "MaquinaIndustrial.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_045.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "EngranajeIndustrial.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_067.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "SenalIndustrial.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_062.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "TuboIndustrial.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Industrial\\platformIndustrial_085.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "nieve-borde.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Snow/snowMid.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "nieve-roca.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Snow/snowCenter.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "nieve-repisa.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Snow/snowHalf_mid.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "pino-nieve.png",
+    "source": "tile/kenney-main/2d/Platformer Assets Ice/treeTopSnow.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "volcan-borde.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneMid.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "volcan-roca.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneCenter.png",
+    "adaptation": "normalized to 64x64"
+  },
+  {
+    "file": "volcan-repisa.png",
+    "source": "tile/kenney-main/2d/Platformer Pack Remastered/Ground/Stone/stoneHalf_mid.png",
+    "adaptation": "normalized to 64x64"
+  }
+]

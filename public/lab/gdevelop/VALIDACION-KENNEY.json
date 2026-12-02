@@ -1,8 +1,6 @@
 {
-  "keyboard_routes": 5,
-  "emulated_touch_jump_and_navigation": 5,
-  "physical_phone_tested": false,
-  "results": [
+  "scope": "nine native GDevelop visual labs",
+  "checks": [
     {
       "level": "Kenney_01_Bosque",
       "touch_emulated": false,
@@ -39,10 +37,39 @@
       "errors": []
     },
     {
+      "level": "Kenney_06_Medieval_Sartre",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_07_Industrial_Marx",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_08_Nieve",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
+      "level": "Kenney_09_Volcan_Subterraneo",
+      "touch_emulated": false,
+      "physical_phone": false,
+      "real_controls_to_goal": true,
+      "errors": []
+    },
+    {
       "level": "Kenney_01_Bosque",
       "touch_emulated": true,
       "physical_phone": false,
       "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
       "errors": [],
       "real_controls_to_goal": false
     },
@@ -51,6 +78,7 @@
       "touch_emulated": true,
       "physical_phone": false,
       "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
       "errors": [],
       "real_controls_to_goal": false
     },
@@ -59,6 +87,7 @@
       "touch_emulated": true,
       "physical_phone": false,
       "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
       "errors": [],
       "real_controls_to_goal": false
     },
@@ -67,6 +96,7 @@
       "touch_emulated": true,
       "physical_phone": false,
       "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
       "errors": [],
       "real_controls_to_goal": false
     },
@@ -75,8 +105,46 @@
       "touch_emulated": true,
       "physical_phone": false,
       "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_06_Medieval_Sartre",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_07_Industrial_Marx",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_08_Nieve",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
+      "errors": [],
+      "real_controls_to_goal": false
+    },
+    {
+      "level": "Kenney_09_Volcan_Subterraneo",
+      "touch_emulated": true,
+      "physical_phone": false,
+      "touch_jump_and_level_navigation": true,
+      "full_route_tested_with_keyboard": false,
       "errors": [],
       "real_controls_to_goal": false
     }
-  ]
+  ],
+  "notes": "Desktop routes to goal. Mobile emulation checks jump and level navigation only; no physical phone."
 }

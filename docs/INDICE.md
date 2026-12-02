@@ -18,6 +18,15 @@ GDevelop es el entorno principal de trabajo a partir de esta reorganización. Ph
 | Nube y PC | [Sincronización](../public/lab/gdevelop/NUBE-Y-REGRESO.md) |
 | Recursos, seguridad y migración | [Plan de reorganización](REORGANIZACION.md) |
 
+## Referencias GDevelop actualizadas
+
+- [Proyecto principal y guía](../public/lab/gdevelop/LEEME.md)
+- [Instrucciones vigentes](../public/lab/gdevelop/AGENTS.md)
+- [Aventura integrada](../public/lab/gdevelop/AVENTURA-INTEGRADA.md)
+- [Laboratorio Tiled](../public/lab/gdevelop/LABORATORIO-MAPAS-TILED.md)
+- [Física de Sofía](../public/lab/gdevelop/FISICA-SOFIA.md)
+- [Catálogo de proyectos](../public/lab/gdevelop/CATALOGO-PROYECTOS.json)
+
 ## Inventario documental anterior
 
 Estos archivos se mantienen en sus rutas originales para no romper referencias. La clasificación es de navegación preliminar, no una certificación de obsolescencia ni autorización de borrado. Las solicitudes, pruebas, auditorías, notas y documentos de Phaser se consultan únicamente cuando la tarea requiere ese contexto. Se consolidarán después de revisar contradicciones y enlaces.
@@ -95,6 +104,33 @@ Estos archivos se mantienen en sus rutas originales para no romper referencias. 
 - [public/lab/gdevelop/assets/caverna-cristal/README.md](../public/lab/gdevelop/assets/caverna-cristal/README.md) — manual o registro técnico GDevelop (revisar vigencia)
 - [public/lab/gdevelop/assets/rio-v2/README.md](../public/lab/gdevelop/assets/rio-v2/README.md) — manual o registro técnico GDevelop (revisar vigencia)
 - [public/lab/gdevelop/assets/sofia-climb/README.md](../public/lab/gdevelop/assets/sofia-climb/README.md) — manual o registro técnico GDevelop (revisar vigencia)
+
+## Documentos incorporados en la actualización de main
+
+- [docs/GDEVELOP-AMBIENTES-Y-SOMBRAS.md](../docs/GDEVELOP-AMBIENTES-Y-SOMBRAS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/GDEVELOP-AVENTURA-PLATON-KENNEY.md](../docs/GDEVELOP-AVENTURA-PLATON-KENNEY.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/GDEVELOP-BARRAS-DE-VIDA.md](../docs/GDEVELOP-BARRAS-DE-VIDA.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/GDEVELOP-CONTROLES-Y-DISPAROS.md](../docs/GDEVELOP-CONTROLES-Y-DISPAROS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/DERROTA-SOFIA.md](../docs/propuestas/platon-kenney-v2/DERROTA-SOFIA.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/DISTRIBUCION-MOCKUPS.md](../docs/propuestas/platon-kenney-v2/DISTRIBUCION-MOCKUPS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/LUZ-RECURSOS-Y-ENCUADRE.md](../docs/propuestas/platon-kenney-v2/LUZ-RECURSOS-Y-ENCUADRE.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/PINCHOS-AFILADOS.md](../docs/propuestas/platon-kenney-v2/PINCHOS-AFILADOS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/PULIDO-Y-REGRESO.md](../docs/propuestas/platon-kenney-v2/PULIDO-Y-REGRESO.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/README.md](../docs/propuestas/platon-kenney-v2/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney-v2/RECURSOS-TERMINADOS-Y-PASO-NATURAL.md](../docs/propuestas/platon-kenney-v2/RECURSOS-TERMINADOS-Y-PASO-NATURAL.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [docs/propuestas/platon-kenney/README.md](../docs/propuestas/platon-kenney/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/AGENTS.md](../public/lab/gdevelop/AGENTS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/AVENTURA-INTEGRADA.md](../public/lab/gdevelop/AVENTURA-INTEGRADA.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/COMO-CREAR-OBJETOS-Y-PUERTAS.md](../public/lab/gdevelop/COMO-CREAR-OBJETOS-Y-PUERTAS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/FISICA-SOFIA.md](../public/lab/gdevelop/FISICA-SOFIA.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/LABORATORIO-MAPAS-TILED.md](../public/lab/gdevelop/LABORATORIO-MAPAS-TILED.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/PLANTILLA-POR-PISOS.md](../public/lab/gdevelop/PLANTILLA-POR-PISOS.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/PLANTILLA-PRINCIPAL.md](../public/lab/gdevelop/PLANTILLA-PRINCIPAL.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/assets/barras-vida/README.md](../public/lab/gdevelop/assets/barras-vida/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/assets/combate-sofia/README.md](../public/lab/gdevelop/assets/combate-sofia/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/assets/kenney-caverna-remastered/README.md](../public/lab/gdevelop/assets/kenney-caverna-remastered/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/assets/platon-kenney/README.md](../public/lab/gdevelop/assets/platon-kenney/README.md) — referencia técnica o registro de diseño; verificar vigencia.
+- [public/lab/gdevelop/mapas/habitacion-3pisos/LEEME.md](../public/lab/gdevelop/mapas/habitacion-3pisos/LEEME.md) — referencia técnica o registro de diseño; verificar vigencia.
 
 ## Regla de mantenimiento
 

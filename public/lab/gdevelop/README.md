@@ -1,53 +1,42 @@
-# Sofía: mundos editables en GDevelop
+# Sofía · Versión integrada
 
-Abre **game.json** desde «Abrir proyecto» de GDevelop. También puedes ejecutar `Abrir-GDevelop.cmd`.
-Este es el mismo proyecto de la plantilla autónoma, ampliado con contenido de Phaser. No se ha creado otra carpeta de demo ni se ha reemplazado Phaser.
+**Base para nuevos escenarios:** escena `Plantilla_Caverna_Por_Pisos`, carpeta 03 del mismo proyecto. [Guía para configurar 1–4 pisos](PLANTILLA-POR-PISOS.md).
 
-## Dónde empezar
+[Cómo añadir recogibles, mensajes y puertas bloqueadas](COMO-CREAR-OBJETOS-Y-PUERTAS.md). Superficies distribuidas con apoyo de pies corregido.
 
-- `earth`: superficie circular de Tierra y nave. Toca la nave para elegir destino.
-- `plato`: superficie circular, Platón, caverna y ágora.
-- `plato__entrada`, `plato__prisioneros`, `plato__fuego`, `plato__ascenso`, `plato__salida`, `plato__agora`: habitaciones importadas de los JSON publicados.
-- `sartre` y sus interiores: contenido y arte provisional que ya estaban en Phaser.
-- Camus, Hegel, Kant y Heidegger conservan su condición de pruebas con arte provisional.
-- `arena`: prueba aislada del combate. Selecciónala y usa la vista previa de esa escena.
-- `inicio`, `galeria`, `salida` y `Plantilla`: anteriores ejercicios de autoría, conservados.
+**Abrir `propuesta-platon-parallax.json`**, o ejecutar `Abrir-editor-GDevelop.cmd`. Conserva la caverna de cinco habitaciones Kenney aprobada y ahora incluye los mundos/vuelos, el acceso desde la superficie, los diálogos Yarn y el combate con el custodio. Empieza en la Tierra. O ya no aleja la cámara de las habitaciones.
 
-## Editar sin Codex
+[Guía del recorrido y edición](AVENTURA-INTEGRADA.md) · [Biblioteca visual Kenney](biblioteca-kenney/catalogo.html)
 
-**Duplicar un planeta:** duplica una escena de superficie. Ponle otro nombre. En las variables de escena conserva `Modo=superficie`, modifica `Titulo`, `Orden` y `Superficie` (nombre de la nueva escena). Cambia la imagen del objeto `Planeta`. La selección de destinos descubre las superficies por esa variable; no hay una lista de nombres en JavaScript. `Orden` determina el sentido del viaje y los mundos intermedios. Al añadir un mundo, duplica/configura también su objeto `Sobrevuelo_…` en las superficies desde las que deba verse durante el vuelo: `Tipo=sobrevuelo`, `Mundo=nombre de escena`, imagen del nuevo planeta.
+---
 
-**Poner un NPC en la superficie:** duplica un NPC de esa escena, cambia la imagen y sitúa sus pies sobre el borde del planeta. Su posición determina el ángulo; no necesitas calcular grados. Cambia `Nombre`, `Id` y `Dialogo`. Elimina `Acciones` si quieres usar únicamente el nodo Yarn elegido en `Dialogo`: las cadenas importadas de Phaser tienen prioridad sobre ese campo.
+# Sofía · GDevelop
 
-**Añadir una habitación:** duplica una habitación existente, cambia el nombre y su variable `Superficie`. En el objeto `Background`, edita la animación y selecciona tu imagen local. GDevelop incorpora el recurso: conserva la carpeta de imágenes junto al proyecto o usa sus herramientas de proyecto en la nube.
+## Abre esta versión
 
-**Suelo, escaleras, obstáculos:** duplica `Suelo`, una `Zona_…` del ascenso o `Obstaculo`. En sus variables el campo `Tipo` vale `suelo`, `escalera` u `obstaculo`. Mueve y redimensiona el rectángulo en el editor. Una escalera es una pendiente que sube de abajo a la izquierda hacia arriba a la derecha. El rectángulo de suelo usa su borde superior. Estas zonas se ven al editar y desaparecen al jugar. Una imagen pintada no crea colisiones automáticamente.
+**`propuesta-platon-parallax.json`** — cinco habitaciones de Platón con Kenney y parallax. Es la versión visual aprobada y la base para seguir trabajando. No se han sustituido sus habitaciones ni materiales. Conserva la cámara corregida al caer al vacío.
 
-**Conectar caminando:** duplica una zona con `Tipo=paso`; configura `Destino` (nombre exacto de escena), `LlegadaX`, `Direccion` (-1 izquierda, 1 derecha), `Requiere` y `Bloqueo`. Sitúa el rectángulo en el borde de la habitación. No hace falta pulsar una puerta.
+Doble clic en **`Abrir-editor-GDevelop.cmd`** abre ese archivo. **`Probar-GDevelop.cmd`** abre la exportación local comprobada; después de editar debes volver a exportar desde GDevelop para actualizar esa prueba.
 
-**Entradas y portales importados:** cambia `Destino`, `LlegadaX` y `DestinoSuperficie` en sus variables. Las entradas guardan el punto desde el que llegaste. `Acciones` conserva además la cadena avanzada importada, por ejemplo `[{"type":"enter","target":"plato__entrada"}]`; `return` vuelve al acceso registrado y `surface` vuelve al planeta indicado por `Superficie`. Un `Destino` explícito tiene prioridad sobre esa cadena. Para una conexión caminando utiliza los campos sencillos del párrafo anterior.
+## Qué conservar
 
-**Diálogos:** en los eventos de la escena, abre la acción de cargar JSON y el lápiz del recurso `dialogues/mundos.yarn.json`. Cada turno importado tiene un identificador `W_mundo_conversacion_turno`; las ramas auxiliares conservan recompensas y enlaces. Se puede añadir texto y nodos desde Yarn. Los ejercicios antiguos usan `historias.yarn.json`. Los resultados se comparten con la estructura global nativa `Historia`.
+| Archivo o carpeta | Para qué sirve |
+| --- | --- |
+| `propuesta-platon-parallax.json` | **Proyecto principal: seguir diseñando aquí.** A entrada, B prisioneros, C fuego, D ascenso y E exterior. |
+| `assets/` y `dialogues/` | Imágenes, animaciones y textos compartidos. No borrar. |
+| `plantilla-sofia.json` | Apoyo: mundos, vuelos, Yarn, combate y escaleras existentes, accesibles desde una central. No sustituye el diseño aprobado. |
+| `muestras-kenney.json` | Solo las nueve muestras de ambientes Kenney. |
+| `archivo/autonomia/` | Todo lo que antes estaba en la carpeta separada `sofia_gdevelop_autonomia`, incluyendo sus backups y pruebas. |
+| `archivo/prototipo-inicial/` | El contenido anterior de esta carpeta, guardado antes de reunir los proyectos. |
+| `documentacion/propuestas/` | Mockups, capturas, decisiones e informes de la caverna. |
+| `pruebas/exportaciones/` | Exportaciones HTML5 locales, incluidas las pruebas antiguas. Son resultados generados, no el proyecto que debes editar. |
 
-**Requisitos:** `Requiere` es una lista separada por comas; todos deben cumplirse. `!marca` exige que no esté cumplida. `OcultarSi` oculta al cumplirse una regla y `VisibleSi` exige una regla para mostrar. Cambia `Id` al duplicar un objeto persistente para que no comparta su recogida o derrota con el original.
+`game.json`, `plantilla-plataformas.json`, `kenney-5-niveles.json` y su autosave se conservan como fuentes de compatibilidad para scripts/pruebas. No son alternativas recomendadas ni se sincronizan con la versión principal. No se borraron partidas, imágenes, diálogos ni el trabajo de autonomía.
 
-## Combate
+Todo el material de proyecto de GDevelop está físicamente dentro de esta carpeta. La antigua ruta `sofia_phaser_v1/public/lab/gdevelop` apunta a `publicacion/`, una preparación automática para web; no es un proyecto para editar. `assets/` y los otros recursos se enlazan a los originales, sin duplicar imágenes. La compilación prepara los JSON vigentes antes de publicar. La documentación antigua de propuestas también apunta aquí. Los adaptadores compartidos de comparación y las pruebas de integración con Phaser conservan su ubicación técnica, pero leen estos archivos.
 
-En `arena`, A/D o toque mueve; S/flecha abajo mantiene a Sofía agachada; el control táctil permite alternarlo. F o «Pulso» ataca. Espacio permite un salto manual en interiores, nunca en planetas. Las balas altas pueden evitarse agachándose. Un impacto cambia temporalmente el color y muestra daño y vida; la salud usa el comportamiento oficial `Salud`. Al perder toda la vida se puede reintentar.
+No hay sincronización automática con GDevelop Cloud ni se ha publicado esta reorganización. Guarda y edita el JSON principal desde esta ubicación.
 
-Duplica `Enemigo`, cambia su imagen, identificador, vida en `Salud` y las variables de daño, intervalo, alcance, velocidad y patrulla. `Otorga` marca el resultado al vencerlo. Un NPC de conversación no se convierte automáticamente en enemigo.
+## Mapas creados en Tiled
 
-## Alcance real
-
-Esto adapta recursos, escenas y conversaciones: **no es todavía una equivalencia completa de Phaser**. No migra sus partidas ni sus borradores locales, su editor, los minijuegos HTML, el atlas, los modos Historia/Libre o las colecciones. Las actividades no soportadas se anuncian como pendientes, nunca como completadas. La secuencia narrativa íntegra de Platón necesita una prueba de extremo a extremo; no se declara equivalente solo por importar los textos.
-
-El vuelo está adaptado al runtime de GDevelop: usa el arte de la nave y los planetas existentes, con despegue, sobrevuelo ordenado y descenso. No ejecuta el código Phaser ni reproduce todavía todos sus detalles de cámara/cabina. El emisor y los proyectiles reutilizan arte existente como representación provisional; no hay una nueva animación dibujada de Sofía disparando. Agacharse sí utiliza fotogramas del autor.
-
-El guardado es independiente (`sofia-gdevelop-autonomia-v1`). Reiniciar esta plantilla no borra las partidas de Phaser. Antes de esta importación se guardó una copia de `game.json` en `backups/`. No ejecutes los generadores sobre tus cambios de autor: trabaja desde GDevelop y guarda el proyecto.
-
-
-## Vista previa y nube
-
-En una vista previa del editor aparece «↑ Planeta · prueba» para volver al planeta desde un interior, sin completar misiones artificialmente. No aparece en el juego publicado. Los ejercicios también tienen un portal azul a Platón. El regreso de la entrada de la caverna funciona aunque no hayas llegado desde otra escena.
-
-Consulta [PC, nube y regreso desde pruebas](NUBE-Y-REGRESO.md). Tras una actualización externa, conserva tus ediciones abiertas con Guardar como y reabre el archivo corregido.
+Abrir la escena **Laboratorio_Mapas_Universal**, carpeta **04 · Laboratorio de mapas**, dentro del mismo `propuesta-platon-parallax.json`. Guía: [LABORATORIO-MAPAS-TILED.md](LABORATORIO-MAPAS-TILED.md). El ejemplo editable de Tiled está en `mapas/laboratorio.json`. No sustituir el proyecto de GDevelop por el JSON del mapa.

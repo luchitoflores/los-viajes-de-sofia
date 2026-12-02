@@ -1,0 +1,21 @@
+{
+  "trap_defeat": true,
+  "out_of_world_fall_defeat": true,
+  "zero_health_defeat": true,
+  "death_frames_observed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "movement_blocked_during_defeat": true,
+  "movement_restored_after_respawn": true,
+  "size_restored": [
+    104,
+    116.99999999999999
+  ],
+  "collected_flashlight_preserved": true,
+  "runtime_errors": []
+}

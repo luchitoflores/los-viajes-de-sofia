@@ -4,7 +4,7 @@ Videojuego educativo de filosofía. **Entorno principal de autoría: GDevelop.**
 
 ## Empezar
 
-- [Proyecto principal GDevelop](public/lab/gdevelop/game.json): abrir en GDevelop de escritorio desde la carpeta local completa.
+- [Proyecto principal GDevelop](public/lab/gdevelop/propuesta-platon-parallax.json): abrir en GDevelop de escritorio desde la carpeta local completa.
 - [Manual de autor](public/lab/gdevelop/LEEME.md) y [trabajo en la nube](public/lab/gdevelop/NUBE-Y-REGRESO.md).
 - [Índice documental](docs/INDICE.md): punto de entrada a decisiones, currículo, arte y aventuras.
 - [Diseño general vigente](docs/DISENO-GENERAL.md).
@@ -14,11 +14,15 @@ Videojuego educativo de filosofía. **Entorno principal de autoría: GDevelop.**
 
 | Proyecto | Ruta | Estado |
 |---|---|---|
-| GDevelop | public/lab/gdevelop/game.json | Principal de autoría; no equivale a migración completa de Phaser |
+| GDevelop | public/lab/gdevelop/propuesta-platon-parallax.json | Principal de autoría; aventura Kenney integrada |
+| GDevelop | public/lab/gdevelop/plantilla-sofia.json | Apoyo; no sustituye el proyecto principal |
+| GDevelop | public/lab/gdevelop/game.json | Compatibilidad histórica |
 | Kenney | public/lab/gdevelop/kenney-5-niveles.json | Laboratorio |
 | Plantillas GDevelop | public/lab/gdevelop/plantilla-plataformas.json | Laboratorio |
 | Phaser | package.json, src/, public/ | Implementación anterior conservada |
 | Godot | public/lab/godot/project.godot | Experimental |
+
+El [catálogo de proyectos](public/lab/gdevelop/CATALOGO-PROYECTOS.json) y las [instrucciones de GDevelop](public/lab/gdevelop/AGENTS.md) determinan la versión vigente. Para editar mapas, consultar [laboratorio Tiled](public/lab/gdevelop/LABORATORIO-MAPAS-TILED.md) y [física compartida](public/lab/gdevelop/FISICA-SOFIA.md).
 
 ## Herramientas de mantenimiento
 
