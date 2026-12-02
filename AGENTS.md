@@ -1,3 +1,9 @@
+# Prioridad de trabajo — 1 de diciembre de 2026
+
+Consultar primero [docs/DISENO-GENERAL.md](docs/DISENO-GENERAL.md), [docs/INDICE.md](docs/INDICE.md) y [docs/REORGANIZACION.md](docs/REORGANIZACION.md). GDevelop es el motor principal para nueva autoría; abrir `public/lab/gdevelop/propuesta-platon-parallax.json` y respetar `public/lab/gdevelop/AGENTS.md`, que define el proyecto vigente y la física compartida; no reescribir Phaser ni Godot sin petición. No sobrescribir cambios locales/Cloud del autor. Actualizar documentos existentes, no acumular nuevas notas por cada cambio. Las instrucciones anteriores conservadas abajo son contexto histórico/técnico: aplicar solo si son compatibles con las decisiones posteriores y el motor solicitado. No inventar implementación ni declarar pruebas no realizadas.
+
+---
+
 # Decisiones del videojuego
 
 
