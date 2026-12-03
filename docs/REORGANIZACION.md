@@ -99,3 +99,10 @@ La auditoría corrigió offsets y visibilidad de grupos al importar, posición d
 
 
 Validación del taller: 168 pruebas automatizadas pasan y TypeScript/Vite compilan. Navegador: subida completa de la copia con rampas caminando hasta Y=210; generación de los tres materiales; ZIP descargado y abierto/exportado con Tiled instalado; TMX e imágenes reimportados al probador; mapa de 3 módulos verticales; saltos con teclado y toque emulado a 932×430; sin errores JavaScript ni claves de guardado. Tiled nativo conserva capas visibles, objetos y polígonos de las rampas. Evidencia reproducible en `tests/browser_tiled_workshop.py`; capturas locales en `captures/taller/`. No se ha probado un teléfono físico. El importador de integración bloquea mapas más pequeños que dejen objetos narrativos fuera y enumera sus IDs; no se aplicó un preset sobre la partida ni sobre la historia de Platón.
+
+
+### Corrección del autor: un atlas compartido y mapas TMX
+
+La plantilla vigente usa las hojas originales `spritesheet-tiles-default.png` (64×64, separación 1) y `spritesheet-tiles-double.png` (128×128, separación 1) con TSX externos. `public/maps/taller/atlas/rampas-*.tmx` son cinco adaptaciones a la cuadrícula, pintables por tiles; ya no son recortes gráficos grandes. Los respaldos previos se conservan. El taller ofrece estas plantillas y el generador exporta TMX/TSX con una imagen de terreno compartida. El importador y renderizador conservan el atlas entero y sus fotogramas, sin generar imágenes por bloque/tile.
+
+Validación: 171 pruebas automatizadas; compilación; Tiled nativo abre/exporta la plantilla y el paquete generado; el probador vuelve a importar TMX, TSX y PNG; rampas caminables, tres temas, tres pisos, teclado y toque emulado. La prueba aislada del importador conservó exactamente 1 atlas de terreno y 3 fondos. No se modificaron los mundos activos ni los diálogos. La alternativa double no cambia automáticamente la escala lógica de los mapas de 64.

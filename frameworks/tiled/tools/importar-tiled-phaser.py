@@ -36,19 +36,26 @@ while queue:
  for frame in t.get('animation',[]):
   ref=s['firstgid']+frame['tileid']
   if ref not in used:used.add(ref);queue.append(ref)
-newtiles=[];mapping={gid:i+1 for i,gid in enumerate(sorted(used))};pending={};assetids=set()
-for gid in sorted(used):
- s,t=definition(gid)
- if t.get('image'):img=Image.open(t['image']).convert('RGBA')
+mapping={gid:gid for gid in used};pending={};assetids=set();normalized=[]
+def resource(file,label):
+ file=Path(file);data=file.read_bytes();sha=hashlib.sha256(data).hexdigest();id='map-'+sha[:20];dest=public/'assets/maps'/a.world/(sha[:20]+file.suffix.lower());pending[dest]=data
+ with Image.open(file) as im:iw,ih=im.size
+ w['assets'][id]={'src':dest.relative_to(public).as_posix(),'width':min(2048,iw),'height':min(2048,ih),'kind':'rock','label':label};assetids.add(id)
+ return id,'../../'+dest.relative_to(public).as_posix(),iw,ih
+for source in sets:
+ selected=[gid for gid in used if definition(gid)[0] is source]
+ if not selected:continue
+ ts=copy.deepcopy(source)
+ if source.get('image'):
+  asset,image,iw,ih=resource(source['image'],source.get('name','Atlas'));ts.update(image=image,imagewidth=iw,imageheight=ih);ts['properties']=[p for p in ts.get('properties',[]) if p['name']!='asset']+[{'name':'asset','type':'string','value':asset}]
+  for gid in selected:
+   _,t=definition(gid);originals[gid]={**t,'imagewidth':source['tilewidth'],'imageheight':source['tileheight']}
  else:
-  atlas=Image.open(s['image']).convert('RGBA');columns=s.get('columns') or atlas.width//tw;local=gid-s['firstgid'];tilew=s.get('tilewidth',tw);tileh=s.get('tileheight',th);margin=s.get('margin',0);spacing=s.get('spacing',0);x=margin+local%columns*(tilew+spacing);y=margin+local//columns*(tileh+spacing);img=atlas.crop((x,y,x+tilew,y+tileh))
- buffer=io.BytesIO();img.save(buffer,'PNG');data=buffer.getvalue();sha=hashlib.sha256(data).hexdigest();id='map-'+sha[:20];dest=public/'assets/maps'/a.world/(sha[:20]+'.png');pending[dest]=data
- asset={'src':dest.relative_to(public).as_posix(),'width':min(2048,img.width),'height':min(2048,img.height),'kind':'rock','label':t.get('class') or s.get('name','Tile')}
- w['assets'][id]=asset;assetids.add(id)
- tile=copy.deepcopy(t);tile.update(id=mapping[gid]-1,image='../../'+asset['src'],imagewidth=img.width,imageheight=img.height)
- tile['properties']=[p for p in tile.get('properties',[]) if p['name']!='asset']+[{'name':'asset','type':'string','value':id}]
- if tile.get('animation'):tile['animation']=[{**f,'tileid':mapping[s['firstgid']+f['tileid']]-1} for f in tile['animation']]
- newtiles.append(tile);originals[mapping[gid]]=tile
+  ts['tiles']=[]
+  for gid in sorted(selected):
+   _,t=definition(gid);asset,image,iw,ih=resource(t['image'],source.get('name','Tile'));tile=copy.deepcopy(t);tile.update(image=image,imagewidth=iw,imageheight=ih);tile['properties']=[p for p in tile.get('properties',[]) if p['name']!='asset']+[{'name':'asset','type':'string','value':asset}];ts['tiles'].append(tile);originals[gid]=tile
+ normalized.append(ts)
+
 def remap(gid):return (gid&0xe0000000)|mapping[gid&0x1fffffff] if gid else 0
 regions=[];bindings=[];coinobjects=[];spawn=None
 def collision(tile,x,y,ww,hh,flags=0,kind=None):
@@ -101,10 +108,10 @@ for o,op,cls,ox,oy in bindings:
  item=next((i for i in room['items'] if i['id']==o.get('name')),None)
  if item:item.update(x=o['x']+ox+(o.get('width',0)/2 if o.get('gid') else 0),y=o['y']+oy);item.pop('hotspot',None)
  elif cls in ['moneda','coin']:
-  id=o.get('name') or 'coin-'+a.scene+'-'+str(o['id']);asset=props(originals[o['gid']&0x1fffffff])['asset'] if o.get('gid') else 'kenney-coin'
+  id=o.get('name') or 'coin-'+a.scene+'-'+str(o['id']);asset='kenney-coin' if 'kenney-coin' in w['assets'] else props(originals[o['gid']&0x1fffffff]).get('asset')
   item={'id':id,'type':'scroll','label':'Moneda de exploración','asset':asset,'x':o['x']+ox+(o.get('width',32)/2 if o.get('gid') else 0),'y':o['y']+oy,'collectOnTouch':True,'behavior':id};room['items'].append(item);w['interactions'][id]={'actions':[{'type':'collect','text':'Moneda recogida.'}]}
  elif cls in ['npc','puerta','objeto']:raise ValueError('Vincula el objeto '+str(o.get('name'))+' a un ID existente del editor. El importador no inventa sus diálogos ni acciones.')
-m['tilesets']=[{'firstgid':1,'name':'Recursos importados','tilewidth':tw,'tileheight':th,'columns':0,'tilecount':len(newtiles),'tiles':newtiles}]
+m['tilesets']=normalized
 data=(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf-8');revision=hashlib.sha256(data).hexdigest()[:20]
 room.update(width=width,height=height,floor=mp.get('floor',max(r['y'] for r in regions if r['type'] in ['solid','floor','stairs'])),spawn=spawn,regions=regions,tilemap={'src':'maps/'+a.world+'/'+a.scene+'.tmj','assets':sorted(assetids),'actorHeight':118,'jumpHeight':300,'airTime':.8,'maxFall':1800,'speed':280,'revision':revision,'cameraMinY':mp.get('cameraMinY',-560)})
 room.pop('backgroundGround',None)

@@ -25,7 +25,8 @@ export function stepPlatforms(s:PlatformBody,axis:number,pressed:boolean,delta:n
    if(axis<0&&previous-half>=r.x+r.w-.5&&x-half<r.x+r.w)x=Math.max(x,r.x+r.w+half);
   }
   s.x=x;
-  const rampSupport=!s.airborne?regions.find(r=>r.type==='stairs'&&s.x>=r.x-half&&s.x<=r.x+r.w+half&&Math.abs(s.y-top(r,previous))<1.5):undefined;
+  const rampCandidates=!s.airborne?regions.filter(r=>r.type==='stairs'&&s.x>=r.x-half&&s.x<=r.x+r.w+half&&Math.abs(s.y-top(r,previous))<1.5):[];
+  const rampSupport=rampCandidates.find(r=>s.x>=r.x&&s.x<=r.x+r.w)??rampCandidates[0];
   const standing=rampSupport??regions.find(r=>supports(r)&&s.x+half>r.x+.1&&s.x-half<r.x+r.w-.1&&Math.abs(s.y-top(r,s.x))<1.5);
   if(!s.airborne&&standing){s.y=top(standing,s.x);s.velocity=0;continue}
   s.airborne=true;const before=s.y;s.velocity=Math.min(c.maxFall,s.velocity+8*c.jumpHeight/(c.airTime*c.airTime)*dt);s.y+=s.velocity*dt;

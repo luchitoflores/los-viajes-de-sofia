@@ -6,7 +6,7 @@ export interface MapGeometry {width:number;height:number;floor:number;spawn:{x:n
 export function mapGeometry(map:TiledMap):MapGeometry{
  const width=map.width*map.tilewidth,height=map.height*map.tileheight;
  if(map.type!=='map'||map.infinite||width<1||height<1||width>10000||height>10000)throw Error('Utiliza un mapa finito de hasta 10000 × 10000 px.');
- const defs=new Map<number,any>();for(const s of map.tilesets)for(const t of s.tiles??[])defs.set(s.firstgid+t.id,t);
+ const defs=new Map<number,any>();for(const s of map.tilesets)for(const t of s.tiles??[])defs.set(s.firstgid+t.id,{...t,imagewidth:t.imagewidth??s.tilewidth,imageheight:t.imageheight??s.tileheight});
  const regions:MapRegion[]=[],coins:MapGeometry['coins']=[];let spawn:{x:number;y:number}|undefined;
  function collision(cls:string,x:number,y:number,w:number,h:number,t:any={},flags=0){
   if(['escalera','stairs'].includes(cls)){

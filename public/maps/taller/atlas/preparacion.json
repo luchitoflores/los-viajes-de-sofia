@@ -1,0 +1,17 @@
+{
+  "catalogo.json": "4c723b386f07b6e32b37e92483a0d7c782449bae562bb80d4ed3410985ac3211",
+  "fondos-caverna.tsx": "97a4ad3dbd67280e2e68fdd8874e54c96b05252b1d602a6e53216f051d873800",
+  "kenney-default.tsx": "b12d9e385ce334ed15fa05f016637e440a96cbce5ba3b240996a862ffad1fd36",
+  "kenney-double.tsx": "a1e4f3acf8ba1d3383398e8d32f59a7e83e1104ab1357c4281a4e016fd25c8d4",
+  "LICENSE-KENNEY.txt": "f0bc5a99a4710f75a2d507e2ab153025af203d9a6b5a698df737a47684316077",
+  "rampas-ascenso.tmx": "f1e1e09dd49a31b2ad3bfd98defb6d0fa6b648a883a6f8d25fb52f12cc73f460",
+  "rampas-entrada.tmx": "c658aa5ab9eb89d85ddcbfb70482e59858ba5c3f67e01254745fbbf0a9c3a20f",
+  "rampas-fuego.tmx": "bec190a6ceab3c336f821d6b025ff4480a696a03f8207ecdf937fa0627ef6048",
+  "rampas-prisioneros.tmx": "6eee420811bc02949bae318c460b0b706a7307e9ca49b6fc03af4bec53b86837",
+  "rampas-salida.tmx": "1f015de8862d607401b3393d3a23663f4ef0b1086fe76f0ac998e6db87eb6c66",
+  "spritesheet-tiles-default.png": "877e68a345fc8e668c913bb5798e98ecf0bc2784aa899bfb409769bf1feb50d7",
+  "spritesheet-tiles-default.xml": "8b662821c3c06c108f0fbe751b11b889bcb43e1e01b1efd1a7d7f17954a63ebd",
+  "spritesheet-tiles-double.png": "f715e892019294ff762aad4366ea49e2e606fff75c743f4c0c0e59451b15180b",
+  "spritesheet-tiles-double.xml": "04dd7af35b887d2808151f3e73150fbffc82b3ac1662597569944ebc16b31e27",
+  "../kenney-atlas.json": "06216f7e6a4d0c8472aab56f97cc989897eb6add128f9d09a5144f4e6886cae8"
+}

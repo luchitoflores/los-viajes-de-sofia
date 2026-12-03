@@ -1,5 +1,12 @@
 # Mapas y plantillas
 
+## Formato vigente solicitado por el autor
+
+**TMX + TSX + atlas PNG original.** Abrir `public/maps/taller/atlas/rampas-ascenso.tmx` para pintar con los tiles de Kenney. La misma carpeta contiene las otras cuatro habitaciones, `kenney-default.tsx` (64×64, separación 1) y la alternativa `kenney-double.tsx` (128×128, separación 1). El generador y el probador web usan ahora este formato y conservan una sola imagen para todo el terreno. Los fondos son capas separadas.
+
+Paquete portable: `public/maps/taller/platon-atlas-tiled.zip`; abrir `atlas/rampas-ascenso.tmx` tras descomprimir. Las rampas se adaptaron a la rejilla de 64, mantienen suelo inicial Y=560 y se construyen con las piezas inclinadas del atlas. Los recortes grandes y TMJ descritos abajo son respaldo histórico, no la plantilla vigente. La aventura publicada de Platón no se reemplaza automáticamente.
+
+
 ## Taller independiente y generación
 
 Abrir `/mapas.html` o «Mapas y Tiled» desde el motor. El probador utiliza el framework `frameworks/tiled/`, sin cargar ni guardar partidas. Permite abrir mapas publicados, seleccionar TMX/TMJ y sus recursos locales, comprobar colisiones, caminar/saltar y descargar un ZIP portátil. La misma física y animaciones se reutilizan en Phaser. No simula la historia ni el combate.

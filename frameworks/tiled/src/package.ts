@@ -1,3 +1,4 @@
+import {toTSX,toTMX} from './xml.ts';
 import {tiledDefaults} from './defaults.ts';
 import type {TiledMap} from './tiled.ts';
 // ZIP STORE keeps the portable Tiled package dependency-free; PNGs are already compressed.
@@ -10,7 +11,12 @@ export function zipFiles(files:{name:string;data:Uint8Array}[]):Blob{
  }
  const size=central.reduce((n,e)=>n+e.length,0),end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,size,true);e.setUint32(16,offset,true);return new Blob([...parts,...central,end].map(part=>new Uint8Array(part).buffer),{type:'application/zip'});
 }
-export async function tiledPackage(source:TiledMap){const map=tiledDefaults(structuredClone(source)),files:{name:string;data:Uint8Array}[]=[];const seen=new Map<string,string>();
- for(const set of map.tilesets)for(const tile of set.tiles??[]){if(!tile.image)continue;let name=seen.get(tile.image);if(!name){name='imagenes/tile-'+seen.size+'.png';seen.set(tile.image,name);const r=await fetch(tile.image);if(!r.ok)throw Error('No se pudo empaquetar '+tile.image);files.push({name,data:new Uint8Array(await r.arrayBuffer())})}tile.image=name}
- files.push({name:'escenario.tmj',data:new TextEncoder().encode(JSON.stringify(map,null,2))},{name:'LEEME.txt',data:new TextEncoder().encode('Abrir escenario.tmj en Tiled. Mantener la carpeta imagenes. Los materiales Kenney son CC0; los personajes y fondos propios de Sofia conservan su autoria. Este paquete es una prueba de terreno, no modifica la aventura ni sus dialogos.\n')});return zipFiles(files);
+export async function tiledPackage(source:TiledMap){const map=tiledDefaults(structuredClone(source)),files:{name:string;data:Uint8Array}[]=[],seen=new Map<string,string>();
+ const saveImage=async(src:string,preferred:string)=>{if(seen.has(src))return seen.get(src)!;const name='imagenes/'+preferred;const r=await fetch(src);if(!r.ok)throw Error('No se pudo empaquetar '+src);files.push({name,data:new Uint8Array(await r.arrayBuffer())});seen.set(src,name);return name};
+ const refs=[];for(const [i,set] of map.tilesets.entries()){
+  if(set.image)set.image='../'+await saveImage(set.image,set.name?.includes('double')?'spritesheet-tiles-double.png':'spritesheet-tiles-default.png');
+  for(const tile of set.tiles??[])if(tile.image)tile.image='../'+await saveImage(tile.image,'recurso-'+seen.size+'.png');
+  const name='tilesets/tileset-'+i+'.tsx';files.push({name,data:new TextEncoder().encode(toTSX(set))});refs.push({firstgid:set.firstgid,source:name});
+ }
+ files.push({name:'escenario.tmx',data:new TextEncoder().encode(toTMX(map,refs))},{name:'LEEME.txt',data:new TextEncoder().encode('Abrir escenario.tmx en Tiled. Mantener tilesets e imagenes. El terreno utiliza el atlas Kenney original sin recortes. Los fondos permanecen separados. Kenney CC0; los recursos propios de Sofia conservan su autoria.\n')});return zipFiles(files);
 }

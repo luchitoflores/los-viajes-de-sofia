@@ -1,5 +1,14 @@
 # Framework de mapas Tiled
 
+## Flujo vigente: atlas original + TSX + TMX
+
+El terreno usa `public/maps/taller/atlas/spritesheet-tiles-default.png` completo: tiles de 64×64, margen 0 y separación 1. `kenney-default.tsx` contiene nombres y colisiones; `kenney-double.tsx` corresponde a la hoja de 128×128 (separación 1), como alternativa, no se mezcla automáticamente con mapas de 64. Los PNG son copias exactas de los originales Kenney.
+
+Abrir `public/maps/taller/atlas/rampas-ascenso.tmx` en Tiled. Hay cinco plantillas, con terreno pintable por celdas y fondos separados. Son adaptaciones a la cuadrícula de 64, no los recortes del respaldo anterior ni sustituciones de la aventura. El generador y su descarga usan el mismo atlas; las rampas emplean las piezas Kenney inclinadas con volteo horizontal. El paquete contiene `escenario.tmx`, TSX e imágenes compartidas. El renderizador usa fotogramas de una textura y el importador conserva el atlas completo: no exporta un PNG por tile.
+
+Preparación explícita: `npm run tiled:preparar`, con protección frente a ediciones posteriores. Generar: `npm run tiled:generar -- --theme bosque --layout ramps --seed 25` crea TMX con TSX externo. El probador sigue aceptando los mapas TMJ históricos. Copias con recortes grandes, formato anterior y comandos de respaldo permanecen como compatibilidad; no son el flujo recomendado.
+
+
 Entrada web: [`mapas.html`](../../mapas.html). Código independiente de Phaser en `src/`; adaptador de renderizado existente en `src/gameplay/phaser/tiled-scene.ts`. No es un motor nuevo ni escribe partidas. La aventura sigue consumiendo el lector mediante la reexportación compatible `src/maps/tiled.ts`.
 
 - `tiled.ts`: colocaciones, capas, parallax, animaciones y volteos.

@@ -1,0 +1,8412 @@
+{
+  "default": {
+    "firstgid": 1,
+    "name": "Kenney tiles default",
+    "tilewidth": 64,
+    "tileheight": 64,
+    "spacing": 1,
+    "margin": 0,
+    "columns": 18,
+    "tilecount": 324,
+    "image": "spritesheet-tiles-default.png",
+    "imagewidth": 1169,
+    "imageheight": 1169,
+    "properties": [
+      {
+        "name": "asset",
+        "type": "string",
+        "value": "kenney-atlas-default"
+      }
+    ],
+    "tiles": [
+      {
+        "id": 0,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_blue"
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_coin"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_coin_active"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_empty"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_empty_warning"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_exclamation"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_exclamation_active"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_green"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_plank"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_planks"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_red"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_spikes"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_coin"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_coin_active"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_danger"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_danger_active"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_empty"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_empty_active"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_exclamation"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_exclamation_active"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_yellow"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bomb"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bomb_active"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_brown"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_brown_diagonal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_grey"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_grey_diagonal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bricks_brown"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bricks_grey"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bridge"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bridge_logs"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bush"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "cactus"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "chain"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_bronze"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_bronze_side"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_gold_side"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_silver"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_silver_side"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "conveyor"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_closed"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_closed_top"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_open"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_open_top"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fence"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fence_broken"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fireball"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_blue_a"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_blue_b"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_green_a"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_green_b"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_off"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_red_a"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_red_b"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_yellow_a"
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_yellow_b"
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_blue"
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_green"
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_red"
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_yellow"
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "grass"
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "grass_purple"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "heart"
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill"
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill_top"
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill_top_smile"
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_0"
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_1"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_2"
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_3"
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_4"
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_5"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_6"
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_7"
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_8"
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_9"
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_multiply"
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_percent"
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_coin"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart_empty"
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart_half"
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_blue"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_green"
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_red"
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_yellow"
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_beige"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_green"
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_beige"
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_green"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_pink"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_purple"
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_yellow"
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_pink"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_purple"
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_yellow"
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_blue"
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_green"
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_red"
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_yellow"
+          }
+        ]
+      },
+      {
+        "id": 101,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_bottom"
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_middle"
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_top"
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava"
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava_top"
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava_top_low"
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever"
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever_left"
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever_right"
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_blue"
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_green"
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_red"
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_yellow"
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "mushroom_brown"
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "mushroom_red"
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ramp"
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rock"
+          }
+        ]
+      },
+      {
+        "id": 118,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rop_attached"
+          }
+        ]
+      },
+      {
+        "id": 119,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rope"
+          }
+        ]
+      },
+      {
+        "id": 120,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "saw"
+          }
+        ]
+      },
+      {
+        "id": 121,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign"
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_exit"
+          }
+        ]
+      },
+      {
+        "id": 123,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_left"
+          }
+        ]
+      },
+      {
+        "id": 124,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_right"
+          }
+        ]
+      },
+      {
+        "id": 125,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "snow"
+          }
+        ]
+      },
+      {
+        "id": 126,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spikes"
+          }
+        ],
+        "class": "peligro"
+      },
+      {
+        "id": 127,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spring"
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spring_out"
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "star"
+          }
+        ]
+      },
+      {
+        "id": 130,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_blue"
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_blue_pressed"
+          }
+        ]
+      },
+      {
+        "id": 132,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_green"
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_green_pressed"
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_red"
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_red_pressed"
+          }
+        ]
+      },
+      {
+        "id": 136,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_yellow"
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_yellow_pressed"
+          }
+        ]
+      },
+      {
+        "id": 138,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 139,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 140,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 141,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 142,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 143,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 144,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 145,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 146,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 147,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 148,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 149,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 150,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 151,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 152,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 153,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 154,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 155,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 156,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 157,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 158,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 159,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 160,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 161,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 162,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 163,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 164,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 165,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 166,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 167,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 168,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 169,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 170,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 171,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 172,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 173,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 174,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 175,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 176,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 177,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 178,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 179,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 180,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 181,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 182,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 183,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 184,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 185,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 186,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 187,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 188,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 189,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 190,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 191,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 192,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 193,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 194,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 195,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 196,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 197,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 198,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 199,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 200,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 201,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 202,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 203,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 204,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 205,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 206,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 207,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 208,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 209,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 210,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 211,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 212,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 213,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 214,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 215,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 216,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 217,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 218,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 219,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 220,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 221,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 222,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 223,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 224,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 225,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 226,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 227,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 228,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 229,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 230,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 231,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 232,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 233,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 234,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 235,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 236,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 237,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 238,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 239,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 240,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 241,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 242,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 243,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 244,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 245,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 246,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 247,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 248,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 249,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 250,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 251,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 252,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 253,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 254,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 255,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 256,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 257,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 258,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 259,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 260,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 261,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 262,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 263,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 264,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 265,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 266,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 267,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 268,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 269,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 270,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 271,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 272,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 273,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 274,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 275,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 276,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 277,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 278,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 279,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 280,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 281,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 282,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 283,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 284,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 285,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 286,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 287,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 288,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 289,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 290,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 291,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 292,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 293,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 294,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 295,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 296,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 297,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 298,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 299,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 32.0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 300,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 301,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 302,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 64,
+                  "y": 64
+                },
+                {
+                  "x": 0,
+                  "y": 64
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 303,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 304,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 305,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 306,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_off"
+          }
+        ]
+      },
+      {
+        "id": 307,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_on_a"
+          }
+        ]
+      },
+      {
+        "id": 308,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_on_b"
+          }
+        ]
+      },
+      {
+        "id": 309,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water"
+          }
+        ]
+      },
+      {
+        "id": 310,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water_top"
+          }
+        ]
+      },
+      {
+        "id": 311,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water_top_low"
+          }
+        ]
+      },
+      {
+        "id": 312,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "weight"
+          }
+        ]
+      },
+      {
+        "id": 313,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "window"
+          }
+        ]
+      }
+    ],
+    "lookup": {
+      "block_blue": 0,
+      "block_coin": 1,
+      "block_coin_active": 2,
+      "block_empty": 3,
+      "block_empty_warning": 4,
+      "block_exclamation": 5,
+      "block_exclamation_active": 6,
+      "block_green": 7,
+      "block_plank": 8,
+      "block_planks": 9,
+      "block_red": 10,
+      "block_spikes": 11,
+      "block_strong_coin": 12,
+      "block_strong_coin_active": 13,
+      "block_strong_danger": 14,
+      "block_strong_danger_active": 15,
+      "block_strong_empty": 16,
+      "block_strong_empty_active": 17,
+      "block_strong_exclamation": 18,
+      "block_strong_exclamation_active": 19,
+      "block_yellow": 20,
+      "bomb": 21,
+      "bomb_active": 22,
+      "brick_brown": 23,
+      "brick_brown_diagonal": 24,
+      "brick_grey": 25,
+      "brick_grey_diagonal": 26,
+      "bricks_brown": 27,
+      "bricks_grey": 28,
+      "bridge": 29,
+      "bridge_logs": 30,
+      "bush": 31,
+      "cactus": 32,
+      "chain": 33,
+      "coin_bronze": 34,
+      "coin_bronze_side": 35,
+      "coin_gold": 36,
+      "coin_gold_side": 37,
+      "coin_silver": 38,
+      "coin_silver_side": 39,
+      "conveyor": 40,
+      "door_closed": 41,
+      "door_closed_top": 42,
+      "door_open": 43,
+      "door_open_top": 44,
+      "fence": 45,
+      "fence_broken": 46,
+      "fireball": 47,
+      "flag_blue_a": 48,
+      "flag_blue_b": 49,
+      "flag_green_a": 50,
+      "flag_green_b": 51,
+      "flag_off": 52,
+      "flag_red_a": 53,
+      "flag_red_b": 54,
+      "flag_yellow_a": 55,
+      "flag_yellow_b": 56,
+      "gem_blue": 57,
+      "gem_green": 58,
+      "gem_red": 59,
+      "gem_yellow": 60,
+      "grass": 61,
+      "grass_purple": 62,
+      "heart": 63,
+      "hill": 64,
+      "hill_top": 65,
+      "hill_top_smile": 66,
+      "hud_character_0": 67,
+      "hud_character_1": 68,
+      "hud_character_2": 69,
+      "hud_character_3": 70,
+      "hud_character_4": 71,
+      "hud_character_5": 72,
+      "hud_character_6": 73,
+      "hud_character_7": 74,
+      "hud_character_8": 75,
+      "hud_character_9": 76,
+      "hud_character_multiply": 77,
+      "hud_character_percent": 78,
+      "hud_coin": 79,
+      "hud_heart": 80,
+      "hud_heart_empty": 81,
+      "hud_heart_half": 82,
+      "hud_key_blue": 83,
+      "hud_key_green": 84,
+      "hud_key_red": 85,
+      "hud_key_yellow": 86,
+      "hud_player_beige": 87,
+      "hud_player_green": 88,
+      "hud_player_helmet_beige": 89,
+      "hud_player_helmet_green": 90,
+      "hud_player_helmet_pink": 91,
+      "hud_player_helmet_purple": 92,
+      "hud_player_helmet_yellow": 93,
+      "hud_player_pink": 94,
+      "hud_player_purple": 95,
+      "hud_player_yellow": 96,
+      "key_blue": 97,
+      "key_green": 98,
+      "key_red": 99,
+      "key_yellow": 100,
+      "ladder_bottom": 101,
+      "ladder_middle": 102,
+      "ladder_top": 103,
+      "lava": 104,
+      "lava_top": 105,
+      "lava_top_low": 106,
+      "lever": 107,
+      "lever_left": 108,
+      "lever_right": 109,
+      "lock_blue": 110,
+      "lock_green": 111,
+      "lock_red": 112,
+      "lock_yellow": 113,
+      "mushroom_brown": 114,
+      "mushroom_red": 115,
+      "ramp": 116,
+      "rock": 117,
+      "rop_attached": 118,
+      "rope": 119,
+      "saw": 120,
+      "sign": 121,
+      "sign_exit": 122,
+      "sign_left": 123,
+      "sign_right": 124,
+      "snow": 125,
+      "spikes": 126,
+      "spring": 127,
+      "spring_out": 128,
+      "star": 129,
+      "switch_blue": 130,
+      "switch_blue_pressed": 131,
+      "switch_green": 132,
+      "switch_green_pressed": 133,
+      "switch_red": 134,
+      "switch_red_pressed": 135,
+      "switch_yellow": 136,
+      "switch_yellow_pressed": 137,
+      "terrain_dirt_block": 138,
+      "terrain_dirt_block_bottom": 139,
+      "terrain_dirt_block_bottom_left": 140,
+      "terrain_dirt_block_bottom_right": 141,
+      "terrain_dirt_block_center": 142,
+      "terrain_dirt_block_left": 143,
+      "terrain_dirt_block_right": 144,
+      "terrain_dirt_block_top": 145,
+      "terrain_dirt_block_top_left": 146,
+      "terrain_dirt_block_top_right": 147,
+      "terrain_dirt_cloud": 148,
+      "terrain_dirt_cloud_background": 149,
+      "terrain_dirt_cloud_left": 150,
+      "terrain_dirt_cloud_middle": 151,
+      "terrain_dirt_cloud_right": 152,
+      "terrain_dirt_horizontal_left": 153,
+      "terrain_dirt_horizontal_middle": 154,
+      "terrain_dirt_horizontal_overhang_left": 155,
+      "terrain_dirt_horizontal_overhang_right": 156,
+      "terrain_dirt_horizontal_right": 157,
+      "terrain_dirt_ramp_long_a": 158,
+      "terrain_dirt_ramp_long_b": 159,
+      "terrain_dirt_ramp_long_c": 160,
+      "terrain_dirt_ramp_short_a": 161,
+      "terrain_dirt_ramp_short_b": 162,
+      "terrain_dirt_vertical_bottom": 163,
+      "terrain_dirt_vertical_middle": 164,
+      "terrain_dirt_vertical_top": 165,
+      "terrain_grass_block": 166,
+      "terrain_grass_block_bottom": 167,
+      "terrain_grass_block_bottom_left": 168,
+      "terrain_grass_block_bottom_right": 169,
+      "terrain_grass_block_center": 170,
+      "terrain_grass_block_left": 171,
+      "terrain_grass_block_right": 172,
+      "terrain_grass_block_top": 173,
+      "terrain_grass_block_top_left": 174,
+      "terrain_grass_block_top_right": 175,
+      "terrain_grass_cloud": 176,
+      "terrain_grass_cloud_background": 177,
+      "terrain_grass_cloud_left": 178,
+      "terrain_grass_cloud_middle": 179,
+      "terrain_grass_cloud_right": 180,
+      "terrain_grass_horizontal_left": 181,
+      "terrain_grass_horizontal_middle": 182,
+      "terrain_grass_horizontal_overhang_left": 183,
+      "terrain_grass_horizontal_overhang_right": 184,
+      "terrain_grass_horizontal_right": 185,
+      "terrain_grass_ramp_long_a": 186,
+      "terrain_grass_ramp_long_b": 187,
+      "terrain_grass_ramp_long_c": 188,
+      "terrain_grass_ramp_short_a": 189,
+      "terrain_grass_ramp_short_b": 190,
+      "terrain_grass_vertical_bottom": 191,
+      "terrain_grass_vertical_middle": 192,
+      "terrain_grass_vertical_top": 193,
+      "terrain_purple_block": 194,
+      "terrain_purple_block_bottom": 195,
+      "terrain_purple_block_bottom_left": 196,
+      "terrain_purple_block_bottom_right": 197,
+      "terrain_purple_block_center": 198,
+      "terrain_purple_block_left": 199,
+      "terrain_purple_block_right": 200,
+      "terrain_purple_block_top": 201,
+      "terrain_purple_block_top_left": 202,
+      "terrain_purple_block_top_right": 203,
+      "terrain_purple_cloud": 204,
+      "terrain_purple_cloud_background": 205,
+      "terrain_purple_cloud_left": 206,
+      "terrain_purple_cloud_middle": 207,
+      "terrain_purple_cloud_right": 208,
+      "terrain_purple_horizontal_left": 209,
+      "terrain_purple_horizontal_middle": 210,
+      "terrain_purple_horizontal_overhang_left": 211,
+      "terrain_purple_horizontal_overhang_right": 212,
+      "terrain_purple_horizontal_right": 213,
+      "terrain_purple_ramp_long_a": 214,
+      "terrain_purple_ramp_long_b": 215,
+      "terrain_purple_ramp_long_c": 216,
+      "terrain_purple_ramp_short_a": 217,
+      "terrain_purple_ramp_short_b": 218,
+      "terrain_purple_vertical_bottom": 219,
+      "terrain_purple_vertical_middle": 220,
+      "terrain_purple_vertical_top": 221,
+      "terrain_sand_block": 222,
+      "terrain_sand_block_bottom": 223,
+      "terrain_sand_block_bottom_left": 224,
+      "terrain_sand_block_bottom_right": 225,
+      "terrain_sand_block_center": 226,
+      "terrain_sand_block_left": 227,
+      "terrain_sand_block_right": 228,
+      "terrain_sand_block_top": 229,
+      "terrain_sand_block_top_left": 230,
+      "terrain_sand_block_top_right": 231,
+      "terrain_sand_cloud": 232,
+      "terrain_sand_cloud_background": 233,
+      "terrain_sand_cloud_left": 234,
+      "terrain_sand_cloud_middle": 235,
+      "terrain_sand_cloud_right": 236,
+      "terrain_sand_horizontal_left": 237,
+      "terrain_sand_horizontal_middle": 238,
+      "terrain_sand_horizontal_overhang_left": 239,
+      "terrain_sand_horizontal_overhang_right": 240,
+      "terrain_sand_horizontal_right": 241,
+      "terrain_sand_ramp_long_a": 242,
+      "terrain_sand_ramp_long_b": 243,
+      "terrain_sand_ramp_long_c": 244,
+      "terrain_sand_ramp_short_a": 245,
+      "terrain_sand_ramp_short_b": 246,
+      "terrain_sand_vertical_bottom": 247,
+      "terrain_sand_vertical_middle": 248,
+      "terrain_sand_vertical_top": 249,
+      "terrain_snow_block": 250,
+      "terrain_snow_block_bottom": 251,
+      "terrain_snow_block_bottom_left": 252,
+      "terrain_snow_block_bottom_right": 253,
+      "terrain_snow_block_center": 254,
+      "terrain_snow_block_left": 255,
+      "terrain_snow_block_right": 256,
+      "terrain_snow_block_top": 257,
+      "terrain_snow_block_top_left": 258,
+      "terrain_snow_block_top_right": 259,
+      "terrain_snow_cloud": 260,
+      "terrain_snow_cloud_background": 261,
+      "terrain_snow_cloud_left": 262,
+      "terrain_snow_cloud_middle": 263,
+      "terrain_snow_cloud_right": 264,
+      "terrain_snow_horizontal_left": 265,
+      "terrain_snow_horizontal_middle": 266,
+      "terrain_snow_horizontal_overhang_left": 267,
+      "terrain_snow_horizontal_overhang_right": 268,
+      "terrain_snow_horizontal_right": 269,
+      "terrain_snow_ramp_long_a": 270,
+      "terrain_snow_ramp_long_b": 271,
+      "terrain_snow_ramp_long_c": 272,
+      "terrain_snow_ramp_short_a": 273,
+      "terrain_snow_ramp_short_b": 274,
+      "terrain_snow_vertical_bottom": 275,
+      "terrain_snow_vertical_middle": 276,
+      "terrain_snow_vertical_top": 277,
+      "terrain_stone_block": 278,
+      "terrain_stone_block_bottom": 279,
+      "terrain_stone_block_bottom_left": 280,
+      "terrain_stone_block_bottom_right": 281,
+      "terrain_stone_block_center": 282,
+      "terrain_stone_block_left": 283,
+      "terrain_stone_block_right": 284,
+      "terrain_stone_block_top": 285,
+      "terrain_stone_block_top_left": 286,
+      "terrain_stone_block_top_right": 287,
+      "terrain_stone_cloud": 288,
+      "terrain_stone_cloud_background": 289,
+      "terrain_stone_cloud_left": 290,
+      "terrain_stone_cloud_middle": 291,
+      "terrain_stone_cloud_right": 292,
+      "terrain_stone_horizontal_left": 293,
+      "terrain_stone_horizontal_middle": 294,
+      "terrain_stone_horizontal_overhang_left": 295,
+      "terrain_stone_horizontal_overhang_right": 296,
+      "terrain_stone_horizontal_right": 297,
+      "terrain_stone_ramp_long_a": 298,
+      "terrain_stone_ramp_long_b": 299,
+      "terrain_stone_ramp_long_c": 300,
+      "terrain_stone_ramp_short_a": 301,
+      "terrain_stone_ramp_short_b": 302,
+      "terrain_stone_vertical_bottom": 303,
+      "terrain_stone_vertical_middle": 304,
+      "terrain_stone_vertical_top": 305,
+      "torch_off": 306,
+      "torch_on_a": 307,
+      "torch_on_b": 308,
+      "water": 309,
+      "water_top": 310,
+      "water_top_low": 311,
+      "weight": 312,
+      "window": 313
+    }
+  },
+  "double": {
+    "firstgid": 1,
+    "name": "Kenney tiles double",
+    "tilewidth": 128,
+    "tileheight": 128,
+    "spacing": 1,
+    "margin": 0,
+    "columns": 18,
+    "tilecount": 324,
+    "image": "spritesheet-tiles-double.png",
+    "imagewidth": 2321,
+    "imageheight": 2321,
+    "properties": [
+      {
+        "name": "asset",
+        "type": "string",
+        "value": "kenney-atlas-double"
+      }
+    ],
+    "tiles": [
+      {
+        "id": 0,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_blue"
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_coin"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_coin_active"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_empty"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_empty_warning"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_exclamation"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_exclamation_active"
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_green"
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_plank"
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_planks"
+          }
+        ]
+      },
+      {
+        "id": 10,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_red"
+          }
+        ]
+      },
+      {
+        "id": 11,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_spikes"
+          }
+        ]
+      },
+      {
+        "id": 12,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_coin"
+          }
+        ]
+      },
+      {
+        "id": 13,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_coin_active"
+          }
+        ]
+      },
+      {
+        "id": 14,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_danger"
+          }
+        ]
+      },
+      {
+        "id": 15,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_danger_active"
+          }
+        ]
+      },
+      {
+        "id": 16,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_empty"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_empty_active"
+          }
+        ]
+      },
+      {
+        "id": 18,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_exclamation"
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_strong_exclamation_active"
+          }
+        ]
+      },
+      {
+        "id": 20,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "block_yellow"
+          }
+        ]
+      },
+      {
+        "id": 21,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bomb"
+          }
+        ]
+      },
+      {
+        "id": 22,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bomb_active"
+          }
+        ]
+      },
+      {
+        "id": 23,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_brown"
+          }
+        ]
+      },
+      {
+        "id": 24,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_brown_diagonal"
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_grey"
+          }
+        ]
+      },
+      {
+        "id": 26,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "brick_grey_diagonal"
+          }
+        ]
+      },
+      {
+        "id": 27,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bricks_brown"
+          }
+        ]
+      },
+      {
+        "id": 28,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bricks_grey"
+          }
+        ]
+      },
+      {
+        "id": 29,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bridge"
+          }
+        ]
+      },
+      {
+        "id": 30,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bridge_logs"
+          }
+        ]
+      },
+      {
+        "id": 31,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "bush"
+          }
+        ]
+      },
+      {
+        "id": 32,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "cactus"
+          }
+        ]
+      },
+      {
+        "id": 33,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "chain"
+          }
+        ]
+      },
+      {
+        "id": 34,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_bronze"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_bronze_side"
+          }
+        ]
+      },
+      {
+        "id": 36,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_gold"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_gold_side"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_silver"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "coin_silver_side"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "conveyor"
+          }
+        ]
+      },
+      {
+        "id": 41,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_closed"
+          }
+        ]
+      },
+      {
+        "id": 42,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_closed_top"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_open"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "door_open_top"
+          }
+        ]
+      },
+      {
+        "id": 45,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fence"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fence_broken"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "fireball"
+          }
+        ]
+      },
+      {
+        "id": 48,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_blue_a"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_blue_b"
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_green_a"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_green_b"
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_off"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_red_a"
+          }
+        ]
+      },
+      {
+        "id": 54,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_red_b"
+          }
+        ]
+      },
+      {
+        "id": 55,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_yellow_a"
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "flag_yellow_b"
+          }
+        ]
+      },
+      {
+        "id": 57,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_blue"
+          }
+        ]
+      },
+      {
+        "id": 58,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_green"
+          }
+        ]
+      },
+      {
+        "id": 59,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_red"
+          }
+        ]
+      },
+      {
+        "id": 60,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "gem_yellow"
+          }
+        ]
+      },
+      {
+        "id": 61,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "grass"
+          }
+        ]
+      },
+      {
+        "id": 62,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "grass_purple"
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "heart"
+          }
+        ]
+      },
+      {
+        "id": 64,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill"
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill_top"
+          }
+        ]
+      },
+      {
+        "id": 66,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hill_top_smile"
+          }
+        ]
+      },
+      {
+        "id": 67,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_0"
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_1"
+          }
+        ]
+      },
+      {
+        "id": 69,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_2"
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_3"
+          }
+        ]
+      },
+      {
+        "id": 71,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_4"
+          }
+        ]
+      },
+      {
+        "id": 72,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_5"
+          }
+        ]
+      },
+      {
+        "id": 73,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_6"
+          }
+        ]
+      },
+      {
+        "id": 74,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_7"
+          }
+        ]
+      },
+      {
+        "id": 75,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_8"
+          }
+        ]
+      },
+      {
+        "id": 76,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_9"
+          }
+        ]
+      },
+      {
+        "id": 77,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_multiply"
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_character_percent"
+          }
+        ]
+      },
+      {
+        "id": 79,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_coin"
+          }
+        ]
+      },
+      {
+        "id": 80,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart"
+          }
+        ]
+      },
+      {
+        "id": 81,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart_empty"
+          }
+        ]
+      },
+      {
+        "id": 82,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_heart_half"
+          }
+        ]
+      },
+      {
+        "id": 83,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_blue"
+          }
+        ]
+      },
+      {
+        "id": 84,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_green"
+          }
+        ]
+      },
+      {
+        "id": 85,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_red"
+          }
+        ]
+      },
+      {
+        "id": 86,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_key_yellow"
+          }
+        ]
+      },
+      {
+        "id": 87,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_beige"
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_green"
+          }
+        ]
+      },
+      {
+        "id": 89,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_beige"
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_green"
+          }
+        ]
+      },
+      {
+        "id": 91,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_pink"
+          }
+        ]
+      },
+      {
+        "id": 92,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_purple"
+          }
+        ]
+      },
+      {
+        "id": 93,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_helmet_yellow"
+          }
+        ]
+      },
+      {
+        "id": 94,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_pink"
+          }
+        ]
+      },
+      {
+        "id": 95,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_purple"
+          }
+        ]
+      },
+      {
+        "id": 96,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "hud_player_yellow"
+          }
+        ]
+      },
+      {
+        "id": 97,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_blue"
+          }
+        ]
+      },
+      {
+        "id": 98,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_green"
+          }
+        ]
+      },
+      {
+        "id": 99,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_red"
+          }
+        ]
+      },
+      {
+        "id": 100,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "key_yellow"
+          }
+        ]
+      },
+      {
+        "id": 101,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_bottom"
+          }
+        ]
+      },
+      {
+        "id": 102,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_middle"
+          }
+        ]
+      },
+      {
+        "id": 103,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ladder_top"
+          }
+        ]
+      },
+      {
+        "id": 104,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava"
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava_top"
+          }
+        ]
+      },
+      {
+        "id": 106,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lava_top_low"
+          }
+        ]
+      },
+      {
+        "id": 107,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever"
+          }
+        ]
+      },
+      {
+        "id": 108,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever_left"
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lever_right"
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_blue"
+          }
+        ]
+      },
+      {
+        "id": 111,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_green"
+          }
+        ]
+      },
+      {
+        "id": 112,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_red"
+          }
+        ]
+      },
+      {
+        "id": 113,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "lock_yellow"
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "mushroom_brown"
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "mushroom_red"
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "ramp"
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rock"
+          }
+        ]
+      },
+      {
+        "id": 118,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rop_attached"
+          }
+        ]
+      },
+      {
+        "id": 119,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "rope"
+          }
+        ]
+      },
+      {
+        "id": 120,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "saw"
+          }
+        ]
+      },
+      {
+        "id": 121,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign"
+          }
+        ]
+      },
+      {
+        "id": 122,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_exit"
+          }
+        ]
+      },
+      {
+        "id": 123,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_left"
+          }
+        ]
+      },
+      {
+        "id": 124,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "sign_right"
+          }
+        ]
+      },
+      {
+        "id": 125,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "snow"
+          }
+        ]
+      },
+      {
+        "id": 126,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spikes"
+          }
+        ],
+        "class": "peligro"
+      },
+      {
+        "id": 127,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spring"
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "spring_out"
+          }
+        ]
+      },
+      {
+        "id": 129,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "star"
+          }
+        ]
+      },
+      {
+        "id": 130,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_blue"
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_blue_pressed"
+          }
+        ]
+      },
+      {
+        "id": 132,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_green"
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_green_pressed"
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_red"
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_red_pressed"
+          }
+        ]
+      },
+      {
+        "id": 136,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_yellow"
+          }
+        ]
+      },
+      {
+        "id": 137,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "switch_yellow_pressed"
+          }
+        ]
+      },
+      {
+        "id": 138,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 139,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 140,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 141,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 142,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 143,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 144,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 145,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 146,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 147,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 148,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 149,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 150,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 151,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 152,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 153,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 154,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 155,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 156,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 157,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 158,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 159,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 160,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 161,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 162,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 163,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 164,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 165,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_dirt_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 166,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 167,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 168,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 169,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 170,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 171,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 172,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 173,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 174,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 175,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 176,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 177,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 178,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 179,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 180,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 181,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 182,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 183,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 184,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 185,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 186,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 187,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 188,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 189,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 190,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 191,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 192,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 193,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_grass_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 194,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 195,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 196,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 197,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 198,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 199,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 200,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 201,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 202,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 203,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 204,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 205,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 206,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 207,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 208,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 209,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 210,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 211,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 212,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 213,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 214,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 215,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 216,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 217,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 218,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 219,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 220,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 221,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_purple_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 222,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 223,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 224,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 225,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 226,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 227,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 228,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 229,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 230,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 231,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 232,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 233,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 234,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 235,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 236,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 237,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 238,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 239,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 240,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 241,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 242,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 243,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 244,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 245,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 246,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 247,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 248,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 249,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_sand_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 250,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 251,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 252,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 253,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 254,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 255,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 256,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 257,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 258,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 259,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 260,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 261,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 262,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 263,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 264,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 265,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 266,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 267,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 268,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 269,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 270,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 271,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 272,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 273,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 274,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 275,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 276,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 277,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_snow_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 278,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 279,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 280,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 281,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_bottom_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 282,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_center"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 283,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 284,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 285,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 286,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 287,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_block_top_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 288,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 289,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_background"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 290,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_left"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 291,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 292,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_cloud_right"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 293,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 294,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_middle"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 295,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_overhang_left"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 296,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_overhang_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 297,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_horizontal_right"
+          }
+        ],
+        "class": "plataforma"
+      },
+      {
+        "id": 298,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_a"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 299,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 64.0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 300,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_long_c"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 301,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_short_a"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 302,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_ramp_short_b"
+          }
+        ],
+        "objectgroup": {
+          "objects": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "visible": true,
+              "rotation": 0,
+              "polygon": [
+                {
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 128,
+                  "y": 128
+                },
+                {
+                  "x": 0,
+                  "y": 128
+                }
+              ]
+            }
+          ]
+        },
+        "class": "escalera"
+      },
+      {
+        "id": 303,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_bottom"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 304,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_middle"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 305,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "terrain_stone_vertical_top"
+          }
+        ],
+        "class": "suelo"
+      },
+      {
+        "id": 306,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_off"
+          }
+        ]
+      },
+      {
+        "id": 307,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_on_a"
+          }
+        ]
+      },
+      {
+        "id": 308,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "torch_on_b"
+          }
+        ]
+      },
+      {
+        "id": 309,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water"
+          }
+        ]
+      },
+      {
+        "id": 310,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water_top"
+          }
+        ]
+      },
+      {
+        "id": 311,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "water_top_low"
+          }
+        ]
+      },
+      {
+        "id": 312,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "weight"
+          }
+        ]
+      },
+      {
+        "id": 313,
+        "properties": [
+          {
+            "name": "nombre",
+            "type": "string",
+            "value": "window"
+          }
+        ]
+      }
+    ],
+    "lookup": {
+      "block_blue": 0,
+      "block_coin": 1,
+      "block_coin_active": 2,
+      "block_empty": 3,
+      "block_empty_warning": 4,
+      "block_exclamation": 5,
+      "block_exclamation_active": 6,
+      "block_green": 7,
+      "block_plank": 8,
+      "block_planks": 9,
+      "block_red": 10,
+      "block_spikes": 11,
+      "block_strong_coin": 12,
+      "block_strong_coin_active": 13,
+      "block_strong_danger": 14,
+      "block_strong_danger_active": 15,
+      "block_strong_empty": 16,
+      "block_strong_empty_active": 17,
+      "block_strong_exclamation": 18,
+      "block_strong_exclamation_active": 19,
+      "block_yellow": 20,
+      "bomb": 21,
+      "bomb_active": 22,
+      "brick_brown": 23,
+      "brick_brown_diagonal": 24,
+      "brick_grey": 25,
+      "brick_grey_diagonal": 26,
+      "bricks_brown": 27,
+      "bricks_grey": 28,
+      "bridge": 29,
+      "bridge_logs": 30,
+      "bush": 31,
+      "cactus": 32,
+      "chain": 33,
+      "coin_bronze": 34,
+      "coin_bronze_side": 35,
+      "coin_gold": 36,
+      "coin_gold_side": 37,
+      "coin_silver": 38,
+      "coin_silver_side": 39,
+      "conveyor": 40,
+      "door_closed": 41,
+      "door_closed_top": 42,
+      "door_open": 43,
+      "door_open_top": 44,
+      "fence": 45,
+      "fence_broken": 46,
+      "fireball": 47,
+      "flag_blue_a": 48,
+      "flag_blue_b": 49,
+      "flag_green_a": 50,
+      "flag_green_b": 51,
+      "flag_off": 52,
+      "flag_red_a": 53,
+      "flag_red_b": 54,
+      "flag_yellow_a": 55,
+      "flag_yellow_b": 56,
+      "gem_blue": 57,
+      "gem_green": 58,
+      "gem_red": 59,
+      "gem_yellow": 60,
+      "grass": 61,
+      "grass_purple": 62,
+      "heart": 63,
+      "hill": 64,
+      "hill_top": 65,
+      "hill_top_smile": 66,
+      "hud_character_0": 67,
+      "hud_character_1": 68,
+      "hud_character_2": 69,
+      "hud_character_3": 70,
+      "hud_character_4": 71,
+      "hud_character_5": 72,
+      "hud_character_6": 73,
+      "hud_character_7": 74,
+      "hud_character_8": 75,
+      "hud_character_9": 76,
+      "hud_character_multiply": 77,
+      "hud_character_percent": 78,
+      "hud_coin": 79,
+      "hud_heart": 80,
+      "hud_heart_empty": 81,
+      "hud_heart_half": 82,
+      "hud_key_blue": 83,
+      "hud_key_green": 84,
+      "hud_key_red": 85,
+      "hud_key_yellow": 86,
+      "hud_player_beige": 87,
+      "hud_player_green": 88,
+      "hud_player_helmet_beige": 89,
+      "hud_player_helmet_green": 90,
+      "hud_player_helmet_pink": 91,
+      "hud_player_helmet_purple": 92,
+      "hud_player_helmet_yellow": 93,
+      "hud_player_pink": 94,
+      "hud_player_purple": 95,
+      "hud_player_yellow": 96,
+      "key_blue": 97,
+      "key_green": 98,
+      "key_red": 99,
+      "key_yellow": 100,
+      "ladder_bottom": 101,
+      "ladder_middle": 102,
+      "ladder_top": 103,
+      "lava": 104,
+      "lava_top": 105,
+      "lava_top_low": 106,
+      "lever": 107,
+      "lever_left": 108,
+      "lever_right": 109,
+      "lock_blue": 110,
+      "lock_green": 111,
+      "lock_red": 112,
+      "lock_yellow": 113,
+      "mushroom_brown": 114,
+      "mushroom_red": 115,
+      "ramp": 116,
+      "rock": 117,
+      "rop_attached": 118,
+      "rope": 119,
+      "saw": 120,
+      "sign": 121,
+      "sign_exit": 122,
+      "sign_left": 123,
+      "sign_right": 124,
+      "snow": 125,
+      "spikes": 126,
+      "spring": 127,
+      "spring_out": 128,
+      "star": 129,
+      "switch_blue": 130,
+      "switch_blue_pressed": 131,
+      "switch_green": 132,
+      "switch_green_pressed": 133,
+      "switch_red": 134,
+      "switch_red_pressed": 135,
+      "switch_yellow": 136,
+      "switch_yellow_pressed": 137,
+      "terrain_dirt_block": 138,
+      "terrain_dirt_block_bottom": 139,
+      "terrain_dirt_block_bottom_left": 140,
+      "terrain_dirt_block_bottom_right": 141,
+      "terrain_dirt_block_center": 142,
+      "terrain_dirt_block_left": 143,
+      "terrain_dirt_block_right": 144,
+      "terrain_dirt_block_top": 145,
+      "terrain_dirt_block_top_left": 146,
+      "terrain_dirt_block_top_right": 147,
+      "terrain_dirt_cloud": 148,
+      "terrain_dirt_cloud_background": 149,
+      "terrain_dirt_cloud_left": 150,
+      "terrain_dirt_cloud_middle": 151,
+      "terrain_dirt_cloud_right": 152,
+      "terrain_dirt_horizontal_left": 153,
+      "terrain_dirt_horizontal_middle": 154,
+      "terrain_dirt_horizontal_overhang_left": 155,
+      "terrain_dirt_horizontal_overhang_right": 156,
+      "terrain_dirt_horizontal_right": 157,
+      "terrain_dirt_ramp_long_a": 158,
+      "terrain_dirt_ramp_long_b": 159,
+      "terrain_dirt_ramp_long_c": 160,
+      "terrain_dirt_ramp_short_a": 161,
+      "terrain_dirt_ramp_short_b": 162,
+      "terrain_dirt_vertical_bottom": 163,
+      "terrain_dirt_vertical_middle": 164,
+      "terrain_dirt_vertical_top": 165,
+      "terrain_grass_block": 166,
+      "terrain_grass_block_bottom": 167,
+      "terrain_grass_block_bottom_left": 168,
+      "terrain_grass_block_bottom_right": 169,
+      "terrain_grass_block_center": 170,
+      "terrain_grass_block_left": 171,
+      "terrain_grass_block_right": 172,
+      "terrain_grass_block_top": 173,
+      "terrain_grass_block_top_left": 174,
+      "terrain_grass_block_top_right": 175,
+      "terrain_grass_cloud": 176,
+      "terrain_grass_cloud_background": 177,
+      "terrain_grass_cloud_left": 178,
+      "terrain_grass_cloud_middle": 179,
+      "terrain_grass_cloud_right": 180,
+      "terrain_grass_horizontal_left": 181,
+      "terrain_grass_horizontal_middle": 182,
+      "terrain_grass_horizontal_overhang_left": 183,
+      "terrain_grass_horizontal_overhang_right": 184,
+      "terrain_grass_horizontal_right": 185,
+      "terrain_grass_ramp_long_a": 186,
+      "terrain_grass_ramp_long_b": 187,
+      "terrain_grass_ramp_long_c": 188,
+      "terrain_grass_ramp_short_a": 189,
+      "terrain_grass_ramp_short_b": 190,
+      "terrain_grass_vertical_bottom": 191,
+      "terrain_grass_vertical_middle": 192,
+      "terrain_grass_vertical_top": 193,
+      "terrain_purple_block": 194,
+      "terrain_purple_block_bottom": 195,
+      "terrain_purple_block_bottom_left": 196,
+      "terrain_purple_block_bottom_right": 197,
+      "terrain_purple_block_center": 198,
+      "terrain_purple_block_left": 199,
+      "terrain_purple_block_right": 200,
+      "terrain_purple_block_top": 201,
+      "terrain_purple_block_top_left": 202,
+      "terrain_purple_block_top_right": 203,
+      "terrain_purple_cloud": 204,
+      "terrain_purple_cloud_background": 205,
+      "terrain_purple_cloud_left": 206,
+      "terrain_purple_cloud_middle": 207,
+      "terrain_purple_cloud_right": 208,
+      "terrain_purple_horizontal_left": 209,
+      "terrain_purple_horizontal_middle": 210,
+      "terrain_purple_horizontal_overhang_left": 211,
+      "terrain_purple_horizontal_overhang_right": 212,
+      "terrain_purple_horizontal_right": 213,
+      "terrain_purple_ramp_long_a": 214,
+      "terrain_purple_ramp_long_b": 215,
+      "terrain_purple_ramp_long_c": 216,
+      "terrain_purple_ramp_short_a": 217,
+      "terrain_purple_ramp_short_b": 218,
+      "terrain_purple_vertical_bottom": 219,
+      "terrain_purple_vertical_middle": 220,
+      "terrain_purple_vertical_top": 221,
+      "terrain_sand_block": 222,
+      "terrain_sand_block_bottom": 223,
+      "terrain_sand_block_bottom_left": 224,
+      "terrain_sand_block_bottom_right": 225,
+      "terrain_sand_block_center": 226,
+      "terrain_sand_block_left": 227,
+      "terrain_sand_block_right": 228,
+      "terrain_sand_block_top": 229,
+      "terrain_sand_block_top_left": 230,
+      "terrain_sand_block_top_right": 231,
+      "terrain_sand_cloud": 232,
+      "terrain_sand_cloud_background": 233,
+      "terrain_sand_cloud_left": 234,
+      "terrain_sand_cloud_middle": 235,
+      "terrain_sand_cloud_right": 236,
+      "terrain_sand_horizontal_left": 237,
+      "terrain_sand_horizontal_middle": 238,
+      "terrain_sand_horizontal_overhang_left": 239,
+      "terrain_sand_horizontal_overhang_right": 240,
+      "terrain_sand_horizontal_right": 241,
+      "terrain_sand_ramp_long_a": 242,
+      "terrain_sand_ramp_long_b": 243,
+      "terrain_sand_ramp_long_c": 244,
+      "terrain_sand_ramp_short_a": 245,
+      "terrain_sand_ramp_short_b": 246,
+      "terrain_sand_vertical_bottom": 247,
+      "terrain_sand_vertical_middle": 248,
+      "terrain_sand_vertical_top": 249,
+      "terrain_snow_block": 250,
+      "terrain_snow_block_bottom": 251,
+      "terrain_snow_block_bottom_left": 252,
+      "terrain_snow_block_bottom_right": 253,
+      "terrain_snow_block_center": 254,
+      "terrain_snow_block_left": 255,
+      "terrain_snow_block_right": 256,
+      "terrain_snow_block_top": 257,
+      "terrain_snow_block_top_left": 258,
+      "terrain_snow_block_top_right": 259,
+      "terrain_snow_cloud": 260,
+      "terrain_snow_cloud_background": 261,
+      "terrain_snow_cloud_left": 262,
+      "terrain_snow_cloud_middle": 263,
+      "terrain_snow_cloud_right": 264,
+      "terrain_snow_horizontal_left": 265,
+      "terrain_snow_horizontal_middle": 266,
+      "terrain_snow_horizontal_overhang_left": 267,
+      "terrain_snow_horizontal_overhang_right": 268,
+      "terrain_snow_horizontal_right": 269,
+      "terrain_snow_ramp_long_a": 270,
+      "terrain_snow_ramp_long_b": 271,
+      "terrain_snow_ramp_long_c": 272,
+      "terrain_snow_ramp_short_a": 273,
+      "terrain_snow_ramp_short_b": 274,
+      "terrain_snow_vertical_bottom": 275,
+      "terrain_snow_vertical_middle": 276,
+      "terrain_snow_vertical_top": 277,
+      "terrain_stone_block": 278,
+      "terrain_stone_block_bottom": 279,
+      "terrain_stone_block_bottom_left": 280,
+      "terrain_stone_block_bottom_right": 281,
+      "terrain_stone_block_center": 282,
+      "terrain_stone_block_left": 283,
+      "terrain_stone_block_right": 284,
+      "terrain_stone_block_top": 285,
+      "terrain_stone_block_top_left": 286,
+      "terrain_stone_block_top_right": 287,
+      "terrain_stone_cloud": 288,
+      "terrain_stone_cloud_background": 289,
+      "terrain_stone_cloud_left": 290,
+      "terrain_stone_cloud_middle": 291,
+      "terrain_stone_cloud_right": 292,
+      "terrain_stone_horizontal_left": 293,
+      "terrain_stone_horizontal_middle": 294,
+      "terrain_stone_horizontal_overhang_left": 295,
+      "terrain_stone_horizontal_overhang_right": 296,
+      "terrain_stone_horizontal_right": 297,
+      "terrain_stone_ramp_long_a": 298,
+      "terrain_stone_ramp_long_b": 299,
+      "terrain_stone_ramp_long_c": 300,
+      "terrain_stone_ramp_short_a": 301,
+      "terrain_stone_ramp_short_b": 302,
+      "terrain_stone_vertical_bottom": 303,
+      "terrain_stone_vertical_middle": 304,
+      "terrain_stone_vertical_top": 305,
+      "torch_off": 306,
+      "torch_on_a": 307,
+      "torch_on_b": 308,
+      "water": 309,
+      "water_top": 310,
+      "water_top_low": 311,
+      "weight": 312,
+      "window": 313
+    }
+  }
+}
