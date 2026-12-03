@@ -45,7 +45,11 @@
     "test:stairs": "python tests/browser_steep_stairs.py",
     "test:combat": "python tests/browser_combat.py",
     "test:plato-search": "python tests/browser_plato_search.py",
-    "prebuild": "node scripts/prepare-gdevelop-publication.cjs"
+    "prebuild": "node herramientas/recursos-compartidos.mjs prepare && node scripts/prepare-gdevelop-publication.cjs",
+    "recursos:preparar": "node herramientas/recursos-compartidos.mjs prepare",
+    "recursos:verificar": "node herramientas/recursos-compartidos.mjs check",
+    "pretest": "node herramientas/recursos-compartidos.mjs prepare",
+    "predev": "node herramientas/recursos-compartidos.mjs prepare"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
