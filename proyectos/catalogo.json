@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "gdevelop",
+      "technology": "GDevelop",
+      "role": "principal",
+      "entry": "public/lab/gdevelop/propuesta-platon-parallax.json"
+    },
+    {
+      "id": "phaser",
+      "technology": "Phaser / TypeScript / Vite",
+      "role": "conservado",
+      "entry": "index.html"
+    },
+    {
+      "id": "godot",
+      "technology": "Godot",
+      "role": "experimental",
+      "entry": "public/lab/godot/project.godot"
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "mecanicas",
+      "entry": "frameworks/mecanicas/src/index.ts",
+      "status": "extraido; adaptadores Phaser en src/gameplay/phaser"
+    },
+    {
+      "id": "dialogos",
+      "entry": "src/worlds/dialogues.ts",
+      "status": "implementacion Phaser existente; extraccion independiente pendiente"
+    }
+  ],
+  "playgrounds": [
+    {
+      "id": "mecanicas",
+      "entry": "playground.html"
+    },
+    {
+      "id": "tiled",
+      "project": "gdevelop",
+      "scene": "Laboratorio_Mapas_Universal",
+      "entry": "public/lab/gdevelop/propuesta-platon-parallax.json"
+    },
+    {
+      "id": "kenney",
+      "entry": "public/lab/gdevelop/kenney-5-niveles.json"
+    }
+  ],
+  "content": {
+    "worlds": "public/worlds",
+    "dialoguesGDevelop": "public/lab/gdevelop/dialogues",
+    "maps": "public/lab/gdevelop/mapas",
+    "resources": "recursos/catalogo-compartido.json"
+  }
+}

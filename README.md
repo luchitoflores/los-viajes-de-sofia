@@ -31,3 +31,13 @@ El [catálogo de proyectos](public/lab/gdevelop/CATALOGO-PROYECTOS.json) y las [
 En Windows, con Node.js instalado: Auditar-Recursos.cmd, Preparar-Biblioteca.cmd y Verificar-Proyectos.cmd. Son herramientas de lectura y preparación; no eliminan recursos ni sobrescriben escenas. La biblioteca generada es de revisión, no una migración final.
 
 La documentación anterior de Phaser queda preservada en [README-PHASER-HISTORICO.md](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/README-PHASER-HISTORICO.md). No sustituir el proyecto local/Cloud del autor por un JSON antiguo.
+
+## Organización de trabajo
+
+- `proyectos/`: catálogo y entradas de GDevelop, Phaser y Godot.
+- `frameworks/`: mecánicas extraídas; contrato y estado de diálogos.
+- `playgrounds/`: probadores de mecánicas, Tiled y muestras Kenney.
+- `contenido/`, `mapas/`, `recursos/`: fuentes y biblioteca común.
+- `herramientas/`: verificación, preparación y adaptación de fondos.
+
+Ejecutar `npm run proyectos:listar` para localizar cada proyecto y `npm run proyectos:verificar` para comprobar las rutas. Las fuentes ejecutables conservan sus rutas compatibles; ver el estado real y pendientes en [Reorganización](docs/REORGANIZACION.md).

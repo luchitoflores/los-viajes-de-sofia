@@ -1,7 +1,8 @@
+import {runtimeAssetUrl} from '../../engine/runtime-assets';
 import type Phaser from 'phaser';
 import type {LampSettings} from '../equipment';
 const lampKey=(source:string)=>{let h=2166136261;for(const c of source)h=Math.imul(h^c.charCodeAt(0),16777619);return 'held-lamp-'+(h>>>0).toString(36)};
-export function preloadHeldLamp(scene:Phaser.Scene,source='assets/sofia-actions/flashlight.png'){const key=lampKey(source);if(!scene.textures.exists(key))scene.load.image(key,source)}
+export function preloadHeldLamp(scene:Phaser.Scene,source='assets/sofia-actions/flashlight.png'){const key=lampKey(source);if(!scene.textures.exists(key))scene.load.image(key,runtimeAssetUrl(source))}
 // Local hand positions in normalized Sofia frames (feet at y=304, visible height=241).
 export const LAMP_HANDS:Record<string,[number,number]>={'sofia-stable-0':[35,-74],'sofia-stable-2':[31,-76],'sofia-stable-3':[38,-69],'sofia-stable-4':[31,-70],'sofia-stable-5':[27,-76]};
 // Hand anchors for the generated action sheets, in the same normalized feet-space.

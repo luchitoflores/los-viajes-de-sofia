@@ -1,12 +1,14 @@
+import {runtimeAssetUrl} from '../engine/runtime-assets';
 import type Phaser from 'phaser';
 import type {Motion} from './locomotion';
 export const SOFIA_ACTION_SOURCES={run:'assets/sofia-actions/run.png',crouch:'assets/sofia-actions/crouch.png',jump:'assets/sofia-actions/jump.png'};
-export function preloadSofiaActions(scene:Phaser.Scene){for(const [id,src] of Object.entries(SOFIA_ACTION_SOURCES))if(!scene.textures.exists('action-sheet-'+id))scene.load.image('action-sheet-'+id,src)}
+export function preloadSofiaActions(scene:Phaser.Scene){for(const [id,src] of Object.entries(SOFIA_ACTION_SOURCES))if(!scene.textures.exists('action-sheet-'+id))scene.load.image('action-sheet-'+id,runtimeAssetUrl(src))}
 /** Split regular cells at runtime, maintaining one scale per sheet and a common feet pivot.
  * The source artwork stays untouched; this is the same texture preparation used for idle/walk. */
 export function prepareSofiaActions(scene:Phaser.Scene){
  const reference={run:420,crouch:445,jump:397};
  for(const [id,height] of Object.entries(reference)){
+  if(Array.from({length:6},(_,i)=>'sofia-'+id+'-'+i).every(key=>scene.textures.exists(key)))continue;
   const image=scene.textures.get('action-sheet-'+id).getSourceImage() as HTMLImageElement,source=document.createElement('canvas');source.width=image.width;source.height=image.height;const context=source.getContext('2d')!;context.drawImage(image,0,0);const pixels=context.getImageData(0,0,image.width,image.height).data,cw=image.width/3,ch=image.height/2,scale=241/height;
   for(let i=0;i<6;i++){const key='sofia-'+id+'-'+i;if(scene.textures.exists(key))continue;const ox=i%3*cw,oy=Math.floor(i/3)*ch;let left=cw,top=ch,right=0,bottom=0;for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)if(pixels[((oy+y)*image.width+ox+x)*4+3]>220){left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y)}if(right<=left)throw Error('Fotograma vacío: '+key);
    const w=right-left+1,h=bottom-top+1,texture=scene.textures.createCanvas(key,280,314)!;texture.context.drawImage(image,ox+left,oy+top,w,h,(280-w*scale)/2,304-h*scale,w*scale,h*scale);texture.refresh();

@@ -41,3 +41,35 @@ Esta rama instala una primera capa de organización sin mover ni eliminar los re
 ## Segunda fase (2-dic-2026)
 
 Base actual: 619397ac92ca9704e711837b2a6da289fcd5526e. Propuesta de rama: 63 documentos archivados mediante referencias a su commit íntegro; conservar guías principales, licencias y notas de recursos. Nuevo índice temático, instrucciones raíz simplificadas y sección del framework de diálogos. La [biblioteca](../recursos/README.md) conserva 63 fuentes únicas y prepara 85 rutas derivadas; no altera JSON de GDevelop. Los originales Tiled permanecen. Pendiente comprobar ejecución de herramientas, referencias y exportaciones en rama antes de fusionar.
+
+## Aplicación local — 2 de diciembre de 2026
+
+- Actualizada la copia local a `d6c04f7`, incorporando la consolidación de la mañana.
+- `proyectos/catalogo.json`: entradas comprobables por tecnología y rol, frameworks, probadores y fuentes de contenido. Descriptores en `proyectos/phaser`, `proyectos/gdevelop` y `proyectos/godot`. `npm run proyectos:listar` muestra rutas absolutas; `npm run proyectos:verificar` comprueba sus fuentes.
+- `frameworks/mecanicas/src/`: implementaciones sin dependencia de Phaser de condiciones, locomoción, salto, equipamiento, proyectiles, combate, pasos entre habitaciones y orientación. `src/gameplay/` conserva reexportaciones compatibles; adaptadores gráficos quedan en `src/gameplay/phaser/`. No se ha cambiado la física ni migrado eventos nativos GDevelop a JavaScript.
+- `playgrounds/`: índice de probadores existentes; `contenido/` y `mapas/`: puntos de entrada a las fuentes vigentes, sin crear copias divergentes. La fuente de diálogos independiente sigue pendiente; ambos motores conservan sus ejecutores actuales.
+- Publicación: el build usa la copia versionada. La incorporación de autoría externa deja de ejecutarse automáticamente durante el build. La utilidad antigua requiere `node scripts/prepare-gdevelop-publication.cjs --desde-autoria` y debe usarse solo tras respaldar y comparar.
+- Phaser: cinco fondos de caverna adaptados desde capas y materiales GDevelop en `public/assets/compartidos/platon/`; manifiesto `fuentes.json` con hashes, geometría receptora y procedencia. Regeneración explícita: `npm run fondos:platon` (Python/Pillow). Cambian únicamente fondos y sus referencias, no la geometría, los diálogos, las puertas ni los guardados. Los borradores personalizados siguen prevaleciendo sobre el contenido publicado.
+- Alcance gráfico: composición estática de materiales existentes sobre la geometría de Phaser. No se ha trasladado el parallax ni la animación del fuego de GDevelop. Trasladar el mapa completo alteraría los apoyos y requiere una tarea jugable específica.
+
+Las carpetas ejecutables antiguas permanecen como rutas compatibles. Esta fase no mueve físicamente toda la aplicación Phaser ni promete sincronización con Cloud. La extracción del framework de diálogos y los adaptadores de datos entre tecnologías siguen siendo el siguiente bloque; no duplicar motores ni regenerar los escenarios aprobados.
+
+El probador de mecánicas tiene ahora su implementación en `playgrounds/mecanicas/`; `playground.html` conserva la URL pública y las importaciones antiguas mantienen compatibilidad.
+
+### Validación de esta entrega
+
+153 pruebas automatizadas pasan; TypeScript y Vite compilan. Las 85 rutas derivadas de recursos compartidos están verificadas; catálogo de proyectos validado. Chrome: cinco habitaciones abiertas con sus texturas nuevas, suelo Y=560 y sin errores JavaScript; captura adicional en 932×430 con toque emulado. Guion reproducible: `tests/browser_shared_backgrounds.py`, configurable con SOFIA_URL. Evidencia local en `captures/fondos-compartidos-validacion.json` y `captures/phaser-compartido-*.png`. No se ha repetido la aventura completa ni probado teléfono físico o Cloud. La adaptación no modifica controles ni estados narrativos.
+
+Playground trasladado validado en Chrome: caminar/correr con animación, agacharse, salto y aterrizaje, capacidades deshabilitadas, linterna, importación/exportación y persistencia de presets, joystick multitáctil y modo nave/proyectiles. Sin errores JavaScript; móvil emulado. Se actualizaron tres supuestos antiguos del guion de prueba: capacidades visibles deshabilitadas, estado inicial variable de linterna y espera de cambio real de fotograma.
+
+## Corrección de carga de Phaser y fondos persistidos
+
+Se detectaron dos causas: `Universe.load` comprobaba/decodificaba todos los recursos del mundo (Platón: 50 referencias, unos 44,4 MB) y el contexto los enviaba de nuevo al cargador Phaser, incluidos fondos antiguos sin uso. Los borradores locales prevalecían y no recibían los nuevos fondos. La versión web tampoco contenía todavía esta entrega local.
+
+Ahora el contexto calcula recursos por escena (fondo, apariciones, combate, acompañante y elevador). La validación completa de imágenes sigue disponible al importar contenido, pero no bloquea cada entrada jugable. El editor carga un recurso nuevo al utilizarlo. Se evita releer las hojas de animación de Sofía cuando sus fotogramas ya existen.
+
+`public/worlds/plato-visuals.json` actualiza únicamente las rutas de fondos publicados reconocidos de las cinco habitaciones, después de las migraciones narrativas. Conserva geometría, diálogos y fondos personalizados. El suelo dibujado queda alineado al suelo físico, también en borradores. Los fondos usan los materiales/capas Kenney de GDevelop preparados en la entrega anterior; no son una importación completa de sus mapas ni de su parallax.
+
+64 derivados WebP en `public/assets/runtime-phaser/`: 39.263.002 bytes originales → 6.408.222 bytes de ejecución (83,7 % menos). Los originales y las rutas de autoría permanecen. Mapeo generado `src/generated/runtime-assets.ts`, resolución `src/engine/runtime-assets.ts`. Regenerar con `npm run recursos:optimizar-phaser` (Pillow); no se exige Python para compilar/jugar. Los derivados no se cargan todos a la vez.
+
+Prueba Chrome con caché desactivada y un borrador del commit d6c04f7: primera sala lista en 3,23 s en este PC; cinco fondos Kenney correctos, 0 solicitudes a fondos ilustrados antiguos o al recurso de prueba sin uso, sin errores JavaScript. Móvil horizontal emulado; no teléfono físico. Evidencia: `captures/plato-carga-validacion.json`; prueba reproducible `tests/browser_plato_loading.py`. La cifra local no es una promesa de tiempo en Internet.

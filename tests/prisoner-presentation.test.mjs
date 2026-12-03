@@ -5,7 +5,7 @@ import {restorePrisonerPresentation,prisonerArt} from '../src/worlds/prisoner-pr
 const world=()=>JSON.parse(fs.readFileSync('public/worlds/plato.json','utf8'));
 test('Prisoner room has no visible fire source and bound appearances differ from the freed identity',()=>{
  const w=parseWorld(world()),r=w.interiors.prisioneros,bound=r.items.find(o=>o.id==='prisionero-encadenado'),free=r.items.find(o=>o.id==='prisionero-se-queda');
- assert.equal(r.background,'prisoners-shadow-background');assert.equal(r.lighting.lights?.length??0,0);assert.equal(bound.lockFacing,true);assert.equal(bound.characterId,free.characterId);assert.equal(characterAsset(w,bound),'prisoner-bound-back');assert.notEqual(characterAsset(w,bound),characterAsset(w,free));assert.deepEqual(bound.visibleWhen,{excludes:['prisionero_liberado']});
+ assert.equal(r.background,'gdevelop-caverna-prisioneros');assert.equal(r.lighting.lights?.length??0,0);assert.equal(bound.lockFacing,true);assert.equal(bound.characterId,free.characterId);assert.equal(characterAsset(w,bound),'prisoner-bound-back');assert.notEqual(characterAsset(w,bound),characterAsset(w,free));assert.deepEqual(bound.visibleWhen,{excludes:['prisionero_liberado']});
  assert.equal(w.assets['prisoner-bound-back'].animation.frames,6);assert.ok(w.interiors.fuego.lighting.lights.length>0);
  for(const a of Object.values(prisonerArt))assert.ok(fs.existsSync('public/'+a.src));
 });

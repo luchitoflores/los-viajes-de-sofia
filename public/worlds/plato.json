@@ -347,6 +347,41 @@
       "height": 96,
       "kind": "scroll",
       "label": "Llave de las cadenas"
+    },
+    "gdevelop-caverna-entrada": {
+      "src": "assets/compartidos/platon/entrada.png",
+      "width": 1280,
+      "height": 720,
+      "kind": "rock",
+      "label": "Materiales GDevelop · A · Entrada de la caverna"
+    },
+    "gdevelop-caverna-prisioneros": {
+      "src": "assets/compartidos/platon/prisioneros.png",
+      "width": 1280,
+      "height": 720,
+      "kind": "rock",
+      "label": "Materiales GDevelop · B · Sala de los prisioneros"
+    },
+    "gdevelop-caverna-fuego": {
+      "src": "assets/compartidos/platon/fuego.png",
+      "width": 1280,
+      "height": 720,
+      "kind": "rock",
+      "label": "Materiales GDevelop · C · Fuego y sombras"
+    },
+    "gdevelop-caverna-ascenso": {
+      "src": "assets/compartidos/platon/ascenso.png",
+      "width": 1280,
+      "height": 720,
+      "kind": "rock",
+      "label": "Materiales GDevelop · D · Camino del ascenso"
+    },
+    "gdevelop-caverna-salida": {
+      "src": "assets/compartidos/platon/salida.png",
+      "width": 1280,
+      "height": 720,
+      "kind": "rock",
+      "label": "Materiales GDevelop · E · Salida luminosa"
     }
   },
   "terrain": "terrain",
@@ -616,8 +651,7 @@
       "template": "room",
       "name": "A · Entrada de la caverna",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "cave-entry-shaft",
-      "backgroundGround": 420,
+      "background": "gdevelop-caverna-entrada",
       "width": 1280,
       "floor": 560,
       "spawn": {
@@ -722,8 +756,7 @@
       "template": "room",
       "name": "B · Sala de los prisioneros",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "prisoners-shadow-background",
-      "backgroundGround": 420,
+      "background": "gdevelop-caverna-prisioneros",
       "width": 1280,
       "floor": 560,
       "spawn": {
@@ -892,8 +925,7 @@
       "template": "room",
       "name": "C · Fuego y sombras",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "background-011b6c9c-e390-4dec-9dcf-0ab31612cbb2",
-      "backgroundGround": 420,
+      "background": "gdevelop-caverna-fuego",
       "width": 1280,
       "floor": 560,
       "spawn": {
@@ -1023,8 +1055,7 @@
       "template": "stairs",
       "name": "D · Camino del ascenso",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "background-0e707957-811d-45d3-91a7-48b5e4c5a4ca",
-      "backgroundGround": 420,
+      "background": "gdevelop-caverna-ascenso",
       "width": 1280,
       "floor": 560,
       "spawn": {
@@ -1160,8 +1191,7 @@
       "template": "room",
       "name": "E · Salida luminosa",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
-      "background": "background-16a2c52f-b8f0-468e-8896-acfd014356e3",
-      "backgroundGround": 420,
+      "background": "gdevelop-caverna-salida",
       "width": 1280,
       "floor": 560,
       "spawn": {

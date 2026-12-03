@@ -1,0 +1,6 @@
+{
+  "id": "godot",
+  "technology": "Godot",
+  "role": "experimental",
+  "entry": "public/lab/godot/project.godot"
+}

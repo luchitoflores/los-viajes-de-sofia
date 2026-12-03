@@ -1,0 +1,152 @@
+{
+  "generator": "herramientas/adaptar-fondos-platon.py",
+  "sources": {
+    "public/lab/gdevelop/assets/propuesta-platon-v2/cueva-capa-7.png": "abc2ed5fb32d153560da1f5e808d99fdc9c132d72048250a2390d92c261a6006",
+    "public/lab/gdevelop/assets/propuesta-platon-v2/cueva-capa-6.png": "eb5739c64f44c8a741c970f9ff93f3534287edf9c3843e0f16248ad43effaeb7",
+    "public/lab/gdevelop/assets/propuesta-platon-v2/cueva-capa-5.png": "f46025c057334e49d39b51c70cb4aec3d5c3769323834135aeff446c3c7d9aa0",
+    "public/lab/gdevelop/assets/propuesta-platon-v2/cueva-capa-3.png": "f3ff398c6f4a5a92c17d689a0c642ef89a7d2291a7aa3ffc6da1c09c93752748",
+    "public/lab/gdevelop/assets/kenney/tiles/terrain_stone_block_center.png": "d9f7523736b7b28fbf5c3e9d6694a8585ca4d443c4050fee89de85ccebade222",
+    "public/lab/gdevelop/assets/kenney/tiles/terrain_stone_block_top.png": "e6ede2e9dbd6beec89b2b4fc13f798183ad002e1c8a1eb6692192bcd5a161101",
+    "public/lab/gdevelop/assets/caverna-luz-v1/caballo-palo.png": "f093240a8d4bf65cdde3cb660e13550a0db4aad7bc6d0d9b225714779258ff54",
+    "public/lab/gdevelop/assets/caverna-luz-v1/cantaro-palo.png": "d57d8b4dd95925a2a63df2c83912d8e1fc895da7f9b0b1004e63ae23d79ed905",
+    "public/lab/gdevelop/assets/caverna-luz-v1/soldado-palo-v2.png": "070174340ae4663ef638816be215a1e1de45006d64379db5edd367a183a26ab4",
+    "public/lab/gdevelop/assets/caverna-luz-v1/fuego-0.png": "e9b65e23cb3bd93cdcb2f90079970bb3495317b1259945de5c242178237de48e",
+    "public/lab/gdevelop/assets/kenney/bg/background_solid_sky.png": "55ccb7de46809cdc96ea4453884c4fff29beaf21f8283e11339e406c88d3f5db",
+    "public/lab/gdevelop/assets/kenney/bg/background_clouds.png": "c3edc09ffe6a2883fb2bdb3984e34d1d69ddcdc7f5253711b20c1ac4630551c3",
+    "public/lab/gdevelop/assets/propuesta-platon-v2/pointy_mountains.png": "a4a045359d0f89b487760af1b9f56c8a1df1cb596108911ee9dcbf0cdfc8d6c5",
+    "public/lab/gdevelop/assets/propuesta-platon-v2/templo-atenea-marmol-v2.png": "9d50bfd0caa52ca463821f20c893d08b62a6d85d76306eeaad726902603b48ce"
+  },
+  "rooms": {
+    "entrada": {
+      "file": "entrada.png",
+      "width": 1280,
+      "height": 720,
+      "floor": 560,
+      "regions": [
+        {
+          "id": "floor",
+          "type": "floor",
+          "x": 0,
+          "y": 560,
+          "w": 1280,
+          "h": 35
+        }
+      ]
+    },
+    "prisioneros": {
+      "file": "prisioneros.png",
+      "width": 1280,
+      "height": 720,
+      "floor": 560,
+      "regions": [
+        {
+          "id": "floor",
+          "type": "floor",
+          "x": 0,
+          "y": 560,
+          "w": 1280,
+          "h": 35
+        }
+      ]
+    },
+    "fuego": {
+      "file": "fuego.png",
+      "width": 1280,
+      "height": 720,
+      "floor": 560,
+      "regions": [
+        {
+          "id": "floor",
+          "type": "floor",
+          "x": 0,
+          "y": 560,
+          "w": 1280,
+          "h": 35
+        }
+      ]
+    },
+    "ascenso": {
+      "file": "ascenso.png",
+      "width": 1280,
+      "height": 720,
+      "floor": 560,
+      "regions": [
+        {
+          "id": "bajo",
+          "type": "floor",
+          "x": 0,
+          "y": 560,
+          "w": 165,
+          "h": 30
+        },
+        {
+          "id": "escalera-pintada",
+          "type": "stairs",
+          "x": 227,
+          "y": 400,
+          "w": 243,
+          "h": 160,
+          "bottom": 560
+        },
+        {
+          "id": "descanso",
+          "type": "floor",
+          "x": 470,
+          "y": 400,
+          "w": 295,
+          "h": 22
+        },
+        {
+          "id": "paso-piedra",
+          "type": "stairs",
+          "x": 765,
+          "y": 210,
+          "w": 219,
+          "h": 190,
+          "bottom": 400
+        },
+        {
+          "id": "alto",
+          "type": "floor",
+          "x": 984,
+          "y": 210,
+          "w": 291,
+          "h": 380
+        },
+        {
+          "id": "limite-roca",
+          "type": "solid",
+          "x": 980,
+          "y": 280,
+          "w": 300,
+          "h": 440
+        },
+        {
+          "id": "zone_1795397708870",
+          "type": "floor",
+          "x": 589,
+          "y": 396,
+          "w": 12,
+          "h": 12
+        }
+      ]
+    },
+    "salida": {
+      "file": "salida.png",
+      "width": 1280,
+      "height": 720,
+      "floor": 560,
+      "regions": [
+        {
+          "id": "floor",
+          "type": "floor",
+          "x": 0,
+          "y": 560,
+          "w": 1280,
+          "h": 35
+        }
+      ]
+    }
+  },
+  "scope": "Fondos estáticos adaptados; animación y parallax de GDevelop no se trasladan."
+}

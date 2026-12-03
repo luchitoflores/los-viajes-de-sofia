@@ -1,0 +1,6 @@
+{
+  "id": "phaser",
+  "technology": "Phaser / TypeScript / Vite",
+  "role": "conservado",
+  "entry": "index.html"
+}

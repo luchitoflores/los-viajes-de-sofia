@@ -49,7 +49,11 @@
     "recursos:preparar": "node herramientas/recursos-compartidos.mjs prepare",
     "recursos:verificar": "node herramientas/recursos-compartidos.mjs check",
     "pretest": "node herramientas/recursos-compartidos.mjs prepare",
-    "predev": "node herramientas/recursos-compartidos.mjs prepare"
+    "predev": "node herramientas/recursos-compartidos.mjs prepare",
+    "proyectos:listar": "node herramientas/proyectos.mjs",
+    "proyectos:verificar": "node herramientas/proyectos.mjs --check",
+    "fondos:platon": "python herramientas/adaptar-fondos-platon.py",
+    "recursos:optimizar-phaser": "python herramientas/optimizar-recursos-phaser.py"
   },
   "devDependencies": {
     "typescript": "^5.9.3",

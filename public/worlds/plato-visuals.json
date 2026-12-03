@@ -1,0 +1,75 @@
+{
+  "world": "plato",
+  "rooms": {
+    "entrada": {
+      "background": "gdevelop-caverna-entrada",
+      "asset": {
+        "src": "assets/compartidos/platon/entrada.png",
+        "width": 1280,
+        "height": 720,
+        "kind": "rock",
+        "label": "Materiales GDevelop · A · Entrada de la caverna"
+      },
+      "replaces": [
+        "assets/cave-entry-shaft.png"
+      ],
+      "ground": 420
+    },
+    "prisioneros": {
+      "background": "gdevelop-caverna-prisioneros",
+      "asset": {
+        "src": "assets/compartidos/platon/prisioneros.png",
+        "width": 1280,
+        "height": 720,
+        "kind": "rock",
+        "label": "Materiales GDevelop · B · Sala de los prisioneros"
+      },
+      "replaces": [
+        "assets/cave-prisoners/shadow-room-v2.png"
+      ],
+      "ground": 420
+    },
+    "fuego": {
+      "background": "gdevelop-caverna-fuego",
+      "asset": {
+        "src": "assets/compartidos/platon/fuego.png",
+        "width": 1280,
+        "height": 720,
+        "kind": "rock",
+        "label": "Materiales GDevelop · C · Fuego y sombras"
+      },
+      "replaces": [
+        "assets/imported/5995cdba-b539-4162-8527-577ed2a3d117-Caverna-de-fuego-y-piedra.png"
+      ],
+      "ground": 420
+    },
+    "ascenso": {
+      "background": "gdevelop-caverna-ascenso",
+      "asset": {
+        "src": "assets/compartidos/platon/ascenso.png",
+        "width": 1280,
+        "height": 720,
+        "kind": "rock",
+        "label": "Materiales GDevelop · D · Camino del ascenso"
+      },
+      "replaces": [
+        "assets/imported/bc8220f3-6eed-42e0-bae2-aadfe8bb8796-Ascenso-entre-ruinas-y-antorchas.png"
+      ],
+      "ground": 420
+    },
+    "salida": {
+      "background": "gdevelop-caverna-salida",
+      "asset": {
+        "src": "assets/compartidos/platon/salida.png",
+        "width": 1280,
+        "height": 720,
+        "kind": "rock",
+        "label": "Materiales GDevelop · E · Salida luminosa"
+      },
+      "replaces": [
+        "assets/imported/98cdd8cc-1b4b-406f-98c3-46286eff0b16-Paisaje-Griego-Soleado-desde-la-Cueva.png"
+      ],
+      "ground": 420
+    }
+  }
+}

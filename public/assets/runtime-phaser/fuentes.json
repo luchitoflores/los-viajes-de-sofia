@@ -1,0 +1,706 @@
+[
+  {
+    "source": "assets/av_sofia.png",
+    "sha256": "b102abf05d3473ccbfeaa7740d00e554408642209077ff48abc869564d6e648e",
+    "output": "assets/runtime-phaser/b102abf05d3473ccbfea.webp",
+    "size": [
+      200,
+      200
+    ],
+    "before": 29597,
+    "after": 5296
+  },
+  {
+    "source": "assets/cast-agus.png",
+    "sha256": "8514b29861caa610bb7668ba1e887953a93ab9d720638a9ef7038fcd82f52478",
+    "output": "assets/runtime-phaser/8514b29861caa610bb76.webp",
+    "size": [
+      162,
+      308
+    ],
+    "before": 99807,
+    "after": 25848
+  },
+  {
+    "source": "assets/cast-aris.png",
+    "sha256": "6f008c1c835846a36769e1d9b3a17042c9bb048a02e16d4bcd67fc92abead96f",
+    "output": "assets/runtime-phaser/6f008c1c835846a36769.webp",
+    "size": [
+      159,
+      306
+    ],
+    "before": 99743,
+    "after": 27540
+  },
+  {
+    "source": "assets/cast-aver.png",
+    "sha256": "160e72d7d414f414518de05d86f10cfeba6d15e6e7c1f44ab8156e1f0ee77799",
+    "output": "assets/runtime-phaser/160e72d7d414f414518d.webp",
+    "size": [
+      160,
+      309
+    ],
+    "before": 101311,
+    "after": 26700
+  },
+  {
+    "source": "assets/cast-beau.png",
+    "sha256": "d8418e6d827a251bed1b1d53525b0d5b2f394d75d1dccf6db4c0b22a0a9e5bce",
+    "output": "assets/runtime-phaser/d8418e6d827a251bed1b.webp",
+    "size": [
+      145,
+      306
+    ],
+    "before": 79378,
+    "after": 21168
+  },
+  {
+    "source": "assets/cast-camus.png",
+    "sha256": "026167c34aa50b24cb03300a1b5eb55d0ea9b41a673a99807df6152b2ccce6aa",
+    "output": "assets/runtime-phaser/026167c34aa50b24cb03.webp",
+    "size": [
+      136,
+      307
+    ],
+    "before": 78822,
+    "after": 21394
+  },
+  {
+    "source": "assets/cast-desc.png",
+    "sha256": "c18ae73ac4317873b206c9baf4ed95e9b72409372069d231bfcfbb1c897411a1",
+    "output": "assets/runtime-phaser/c18ae73ac4317873b206.webp",
+    "size": [
+      178,
+      306
+    ],
+    "before": 98737,
+    "after": 25160
+  },
+  {
+    "source": "assets/cast-diog.png",
+    "sha256": "9853b28350843ec830d740c7df8b15d5c31935f8e5340e64c8614bce50eaa8a3",
+    "output": "assets/runtime-phaser/9853b28350843ec830d7.webp",
+    "size": [
+      211,
+      297
+    ],
+    "before": 108775,
+    "after": 31572
+  },
+  {
+    "source": "assets/cast-fouc.png",
+    "sha256": "6d62a7bc07deecd2dcaf9d9d2659dec5a36735a816b800b5f4f8baa17cb1f8e5",
+    "output": "assets/runtime-phaser/6d62a7bc07deecd2dcaf.webp",
+    "size": [
+      129,
+      302
+    ],
+    "before": 62386,
+    "after": 16366
+  },
+  {
+    "source": "assets/cast-hume.png",
+    "sha256": "2337650a023595a2550d4b7cb88557fa4cf2576d368fa6ee11911b86fcebda95",
+    "output": "assets/runtime-phaser/2337650a023595a2550d.webp",
+    "size": [
+      166,
+      308
+    ],
+    "before": 100095,
+    "after": 26852
+  },
+  {
+    "source": "assets/cast-kant.png",
+    "sha256": "eaa3262c56cd5f692ad8f0172d18bf41255d3ff7f9a2d95b008803ea447dbfe8",
+    "output": "assets/runtime-phaser/eaa3262c56cd5f692ad8.webp",
+    "size": [
+      139,
+      307
+    ],
+    "before": 81214,
+    "after": 22394
+  },
+  {
+    "source": "assets/cast-nietz.png",
+    "sha256": "7df5665bfe1c944ffe7ea26fb9180877469135f676b756d2d9c9bfdd2702c365",
+    "output": "assets/runtime-phaser/7df5665bfe1c944ffe7e.webp",
+    "size": [
+      165,
+      310
+    ],
+    "before": 88554,
+    "after": 23238
+  },
+  {
+    "source": "assets/cast-ockh.png",
+    "sha256": "5b6512f417619d43231ec5c18f1c9c5cade0fe8d78b8d3172491e30daf38db8b",
+    "output": "assets/runtime-phaser/5b6512f417619d43231e.webp",
+    "size": [
+      136,
+      303
+    ],
+    "before": 79953,
+    "after": 20364
+  },
+  {
+    "source": "assets/cast-plat.png",
+    "sha256": "4fe1352e557f68b3e61e1ccb9a32198d1f64ab05ba2d27ea443eb1f624f540d6",
+    "output": "assets/runtime-phaser/4fe1352e557f68b3e61e.webp",
+    "size": [
+      167,
+      306
+    ],
+    "before": 103246,
+    "after": 28794
+  },
+  {
+    "source": "assets/cast-rous.png",
+    "sha256": "7a04152ef1bf26df5ba2e4b7782faa221f1ea591fc3f5f0370dbfaac3ab263b2",
+    "output": "assets/runtime-phaser/7a04152ef1bf26df5ba2.webp",
+    "size": [
+      149,
+      309
+    ],
+    "before": 85515,
+    "after": 22504
+  },
+  {
+    "source": "assets/cast-sartre.png",
+    "sha256": "39da028107095d5f3384a32ce65627f633818a34ecced21cce803ecb5fa37776",
+    "output": "assets/runtime-phaser/39da028107095d5f3384.webp",
+    "size": [
+      166,
+      304
+    ],
+    "before": 88951,
+    "after": 22952
+  },
+  {
+    "source": "assets/cast-socr.png",
+    "sha256": "72a36be0a0b3a226aef910a31e5e606059811f388ae9d8c17b5a327ea1a9fad4",
+    "output": "assets/runtime-phaser/72a36be0a0b3a226aef9.webp",
+    "size": [
+      211,
+      302
+    ],
+    "before": 110695,
+    "after": 33858
+  },
+  {
+    "source": "assets/cast-toma.png",
+    "sha256": "fcec986156515ea0681a3805411f8f9c5c52d2425ab1b420e64eace974a96944",
+    "output": "assets/runtime-phaser/fcec986156515ea0681a.webp",
+    "size": [
+      188,
+      303
+    ],
+    "before": 104136,
+    "after": 24438
+  },
+  {
+    "source": "assets/cave-chains.png",
+    "sha256": "a366da92432217370e84d40b7c438208865d9f8bd94a2476b809a1fec941b798",
+    "output": "assets/runtime-phaser/a366da92432217370e84.webp",
+    "size": [
+      407,
+      407
+    ],
+    "before": 274162,
+    "after": 39384
+  },
+  {
+    "source": "assets/cave-entry-shaft.png",
+    "sha256": "39ca536889c6b7433482afae01edf04aad14c6f669123b967d7a2593305c6ef9",
+    "output": "assets/runtime-phaser/39ca536889c6b7433482.webp",
+    "size": [
+      1672,
+      941
+    ],
+    "before": 1984215,
+    "after": 186704
+  },
+  {
+    "source": "assets/cave-key.png",
+    "sha256": "02e31948fa7ddcf43ce704ae1096342d5ffb43e39f6cd935e212d0439486dee6",
+    "output": "assets/runtime-phaser/02e31948fa7ddcf43ce7.webp",
+    "size": [
+      343,
+      422
+    ],
+    "before": 254400,
+    "after": 38696
+  },
+  {
+    "source": "assets/cave-lamp.png",
+    "sha256": "a6a007c3ebb5e514c1c6924ad9c2559b5899a2a110a4be4380c8139bdb47e706",
+    "output": "assets/runtime-phaser/a6a007c3ebb5e514c1c6.webp",
+    "size": [
+      419,
+      400
+    ],
+    "before": 286040,
+    "after": 41658
+  },
+  {
+    "source": "assets/cave-papyrus.png",
+    "sha256": "3a25f3c6fd220f2f3fc437f86ded0f70afaa7c1ce4448d7aa6a074974a228dff",
+    "output": "assets/runtime-phaser/3a25f3c6fd220f2f3fc4.webp",
+    "size": [
+      460,
+      385
+    ],
+    "before": 367538,
+    "after": 56502
+  },
+  {
+    "source": "assets/cave-prisoners/prisoner-bound-back-idle.png",
+    "sha256": "d0c5dc859fdf1a16f30f5015b6ba9784131237933c5a7fe9d6514744657d9b99",
+    "output": "assets/runtime-phaser/d0c5dc859fdf1a16f30f.webp",
+    "size": [
+      1536,
+      1024
+    ],
+    "before": 2235792,
+    "after": 293352
+  },
+  {
+    "source": "assets/cave-prisoners/surface-portal-blue.png",
+    "sha256": "7b9510a992de3fa7d91ad6bc27c3459d89aedb0e61940f5cdfc18c710ab33ca1",
+    "output": "assets/runtime-phaser/7b9510a992de3fa7d91a.webp",
+    "size": [
+      1254,
+      1254
+    ],
+    "before": 1876277,
+    "after": 531882
+  },
+  {
+    "source": "assets/cave-puppet.png",
+    "sha256": "db5189b0b4411c0cf0c2a0eb5bd549f86ab97f5ab80421288958cebdf4baf3cb",
+    "output": "assets/runtime-phaser/db5189b0b4411c0cf0c2.webp",
+    "size": [
+      332,
+      462
+    ],
+    "before": 261620,
+    "after": 41584
+  },
+  {
+    "source": "assets/cave-warden.png",
+    "sha256": "f32cef8aa693bb98ee1f36da836323ae56a9a1d7773e5ac750eda9cfcf6fe15d",
+    "output": "assets/runtime-phaser/f32cef8aa693bb98ee1f.webp",
+    "size": [
+      291,
+      498
+    ],
+    "before": 288149,
+    "after": 42638
+  },
+  {
+    "source": "assets/companion-idle.png",
+    "sha256": "286d96973dd8d117de161470c112c3353abe1c91b93acb4e5e9b2336a35aa981",
+    "output": "assets/runtime-phaser/286d96973dd8d117de16.webp",
+    "size": [
+      167,
+      308
+    ],
+    "before": 75053,
+    "after": 20050
+  },
+  {
+    "source": "assets/companion-step-a.png",
+    "sha256": "0848fe3065eab2d989a74caaae9714fda0c614de63c73dafd20781c59c8f727d",
+    "output": "assets/runtime-phaser/0848fe3065eab2d989a7.webp",
+    "size": [
+      167,
+      308
+    ],
+    "before": 78146,
+    "after": 22084
+  },
+  {
+    "source": "assets/companion-step-b.png",
+    "sha256": "08a32d6f1106c0481817bbdfe5b5d2c79a585ca4844b87f2f17316f57bf6cd03",
+    "output": "assets/runtime-phaser/08a32d6f1106c0481817.webp",
+    "size": [
+      167,
+      308
+    ],
+    "before": 73651,
+    "after": 20974
+  },
+  {
+    "source": "assets/compartidos/platon/ascenso.png",
+    "sha256": "fd7d5eff3b220fdb167c23c9a9f2fce9d7ce879886cd5b7490eb6721a6c1fee7",
+    "output": "assets/runtime-phaser/fd7d5eff3b220fdb167c.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "before": 172152,
+    "after": 40014
+  },
+  {
+    "source": "assets/compartidos/platon/entrada.png",
+    "sha256": "3c505a0384446bc1aa095ef4bf4a82e7e546a335e610555253c77f1ae73d608c",
+    "output": "assets/runtime-phaser/3c505a0384446bc1aa09.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "before": 187759,
+    "after": 27270
+  },
+  {
+    "source": "assets/compartidos/platon/fuego.png",
+    "sha256": "062fde72a177776022d09572fbb6515e2db5ea2ebe0e16e992b54408d60e12ce",
+    "output": "assets/runtime-phaser/062fde72a177776022d0.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "before": 227516,
+    "after": 36706
+  },
+  {
+    "source": "assets/compartidos/platon/prisioneros.png",
+    "sha256": "7288e74ef24af2015017c64067f0a5f4e48ea6377a6ba5d3302bb8da79c174b0",
+    "output": "assets/runtime-phaser/7288e74ef24af2015017.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "before": 197553,
+    "after": 27758
+  },
+  {
+    "source": "assets/compartidos/platon/salida.png",
+    "sha256": "033739cc21df8f9c3e043faa394d96e15558d8139ddeb724474bfce2bd06783a",
+    "output": "assets/runtime-phaser/033739cc21df8f9c3e04.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "before": 172472,
+    "after": 39238
+  },
+  {
+    "source": "assets/galaxy.jpg",
+    "sha256": "0dec2b7dec3e8c0e56e47a15ef8cb5c324d3720a6bad72de9d62f4885ffc991a",
+    "output": "assets/runtime-phaser/0dec2b7dec3e8c0e56e4.webp",
+    "size": [
+      2200,
+      1100
+    ],
+    "before": 136339,
+    "after": 71648
+  },
+  {
+    "source": "assets/planet-plato-stone.png",
+    "sha256": "48d4a4e83faf0296464a56e1882f037a3760fdddfe601454f0c7ed3a8e5a62fd",
+    "output": "assets/runtime-phaser/48d4a4e83faf0296464a.webp",
+    "size": [
+      1254,
+      1254
+    ],
+    "before": 2729527,
+    "after": 379992
+  },
+  {
+    "source": "assets/planet-terrain.png",
+    "sha256": "49145be415bd0e8c1c93a9e7c09fdd5f59f5ecaef5f6be9d32f4da4813ec3c08",
+    "output": "assets/runtime-phaser/49145be415bd0e8c1c93.webp",
+    "size": [
+      1100,
+      1101
+    ],
+    "before": 2384547,
+    "after": 533784
+  },
+  {
+    "source": "assets/polis-ascent-v2.png",
+    "sha256": "b6a06d746099f657004f5ac62d6d7276c5f096b60527b7cabd66ca84c625a419",
+    "output": "assets/runtime-phaser/b6a06d746099f657004f.webp",
+    "size": [
+      2172,
+      724
+    ],
+    "before": 2974005,
+    "after": 437606
+  },
+  {
+    "source": "assets/polis-cave-entry-v3.png",
+    "sha256": "6e3c64683bda6da20604648de2c6b4a0e1ab50069f185e1d863c1fcababf5b9a",
+    "output": "assets/runtime-phaser/6e3c64683bda6da20604.webp",
+    "size": [
+      2172,
+      724
+    ],
+    "before": 2603315,
+    "after": 303904
+  },
+  {
+    "source": "assets/polis-cave-shadows-v3.png",
+    "sha256": "c654bec7f4e30f399e90dd9dc954231fe9a76115eb642ae15504fa8793f8c24c",
+    "output": "assets/runtime-phaser/c654bec7f4e30f399e90.webp",
+    "size": [
+      2172,
+      724
+    ],
+    "before": 2587447,
+    "after": 313500
+  },
+  {
+    "source": "assets/polis-cave-v2.png",
+    "sha256": "c41663294cac984b69bfd08100fa64967d56fc3ae408ea3362b73838c1b0334f",
+    "output": "assets/runtime-phaser/c41663294cac984b69bf.webp",
+    "size": [
+      2172,
+      724
+    ],
+    "before": 2666188,
+    "after": 336338
+  },
+  {
+    "source": "assets/polis-cave.png",
+    "sha256": "7163fcf4d412507dd27957b1ee99275ad3e5c93a86ab875764ed1e080cb03e45",
+    "output": "assets/runtime-phaser/7163fcf4d412507dd279.webp",
+    "size": [
+      381,
+      338
+    ],
+    "before": 222704,
+    "after": 55610
+  },
+  {
+    "source": "assets/polis-door.png",
+    "sha256": "ec687a264574f6ff33c759d4f6ad6652fa1712cd157ecad7df533bd92b1ee852",
+    "output": "assets/runtime-phaser/ec687a264574f6ff33c7.webp",
+    "size": [
+      310,
+      370
+    ],
+    "before": 236819,
+    "after": 48012
+  },
+  {
+    "source": "assets/polis-house.png",
+    "sha256": "0b11ab8e1a9152ad37620f008d35c86bf51fbef70c3a0065d5536c33f987d046",
+    "output": "assets/runtime-phaser/0b11ab8e1a9152ad3762.webp",
+    "size": [
+      343,
+      379
+    ],
+    "before": 278212,
+    "after": 57760
+  },
+  {
+    "source": "assets/polis-library-v2.png",
+    "sha256": "0b14696cae943d780170dad506e1d08a3f55f0f55ae5e7f50796dc1c4485f64e",
+    "output": "assets/runtime-phaser/0b14696cae943d780170.webp",
+    "size": [
+      2172,
+      724
+    ],
+    "before": 2989577,
+    "after": 505226
+  },
+  {
+    "source": "assets/polis-rock.png",
+    "sha256": "31d46ab0294f19d098224ec9f0d14bd2ccf891d5a7c67882cbc8140a999f7022",
+    "output": "assets/runtime-phaser/31d46ab0294f19d09822.webp",
+    "size": [
+      366,
+      258
+    ],
+    "before": 195938,
+    "after": 47472
+  },
+  {
+    "source": "assets/polis-scroll.png",
+    "sha256": "155802cb659bcd963bbf7e9c4730d89b4301b4a6762ba52aa5f5792e5d3fcd77",
+    "output": "assets/runtime-phaser/155802cb659bcd963bbf.webp",
+    "size": [
+      352,
+      206
+    ],
+    "before": 116451,
+    "after": 28550
+  },
+  {
+    "source": "assets/polis-ship.png",
+    "sha256": "50ce7ce509b0e1d570b6ec951677a40b925fab9d803c8304fe7486c89222638b",
+    "output": "assets/runtime-phaser/50ce7ce509b0e1d570b6.webp",
+    "size": [
+      278,
+      353
+    ],
+    "before": 170320,
+    "after": 39302
+  },
+  {
+    "source": "assets/polis-temple.png",
+    "sha256": "5f70ba4f952123368052708d909190b076200a6d977c7f29a08294ed8bf89426",
+    "output": "assets/runtime-phaser/5f70ba4f952123368052.webp",
+    "size": [
+      324,
+      363
+    ],
+    "before": 215736,
+    "after": 57990
+  },
+  {
+    "source": "assets/polis-tree.png",
+    "sha256": "f8f5c15369ce42d487174c35063b25b880e58892e9ddcdcf02d49fa4fca8eae2",
+    "output": "assets/runtime-phaser/f8f5c15369ce42d48717.webp",
+    "size": [
+      388,
+      369
+    ],
+    "before": 285322,
+    "after": 90834
+  },
+  {
+    "source": "assets/polis-vase.png",
+    "sha256": "1a2f23742f4a38224afbb2f5bd08238ab6c22873791ef70f72a8f4cd5c727687",
+    "output": "assets/runtime-phaser/1a2f23742f4a38224afb.webp",
+    "size": [
+      246,
+      331
+    ],
+    "before": 167747,
+    "after": 38670
+  },
+  {
+    "source": "assets/sofia-actions/crouch.png",
+    "sha256": "1ae51763a4357797b91d0f3817a9b82611b5ec92b7886ced79cb51e7de37deee",
+    "output": "assets/runtime-phaser/1ae51763a4357797b91d.webp",
+    "size": [
+      1536,
+      1024
+    ],
+    "before": 2057811,
+    "after": 251688
+  },
+  {
+    "source": "assets/sofia-actions/flashlight.png",
+    "sha256": "84a17dc74b4bd4f768558461d3c4de97d64fbab0c05b6525886afd802e768bfb",
+    "output": "assets/runtime-phaser/84a17dc74b4bd4f76855.webp",
+    "size": [
+      1774,
+      887
+    ],
+    "before": 1192864,
+    "after": 214654
+  },
+  {
+    "source": "assets/sofia-actions/jump.png",
+    "sha256": "11bb369d00630dda97652e4e78cae9e58319dbbebf3e40f9039a0283027da601",
+    "output": "assets/runtime-phaser/11bb369d00630dda9765.webp",
+    "size": [
+      1536,
+      1024
+    ],
+    "before": 1875238,
+    "after": 192446
+  },
+  {
+    "source": "assets/sofia-actions/run.png",
+    "sha256": "ca8f064660b8e53b43aad3ecde80c23342c6d24483b5d7daf10c3c6dc35d6f6f",
+    "output": "assets/runtime-phaser/ca8f064660b8e53b43aa.webp",
+    "size": [
+      1536,
+      1024
+    ],
+    "before": 2113943,
+    "after": 325168
+  },
+  {
+    "source": "assets/sofia_0.png",
+    "sha256": "f3addc3c166328f6b3d426fd4245964a947d405d25a0d1e75fd7a1eed1de4e86",
+    "output": "assets/runtime-phaser/f3addc3c166328f6b3d4.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 58233,
+    "after": 18044
+  },
+  {
+    "source": "assets/sofia_1.png",
+    "sha256": "cb51d800b75d4dd4f091a3f1350788efc2c472012f002bbf9695776efaabcd06",
+    "output": "assets/runtime-phaser/cb51d800b75d4dd4f091.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 48150,
+    "after": 15420
+  },
+  {
+    "source": "assets/sofia_2.png",
+    "sha256": "8e3a172c869a5b75fd7c24b81c10c74301d5f34e877658c80aea0f3d403066a6",
+    "output": "assets/runtime-phaser/8e3a172c869a5b75fd7c.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 56806,
+    "after": 18828
+  },
+  {
+    "source": "assets/sofia_3.png",
+    "sha256": "110dd33fbb909831987daf3b22bb137925f4af8d73e880e2ebc8d90d47bf563e",
+    "output": "assets/runtime-phaser/110dd33fbb909831987d.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 65833,
+    "after": 21212
+  },
+  {
+    "source": "assets/sofia_4.png",
+    "sha256": "b78711d34f73b25c936cf4ca7cdc342153178de95acf3622d94f59bbc44ba8c7",
+    "output": "assets/runtime-phaser/b78711d34f73b25c936c.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 61224,
+    "after": 20062
+  },
+  {
+    "source": "assets/sofia_5.png",
+    "sha256": "7cdfd9d60d5a5b08d1a13685d42b9e985c1ec1fd33ccb90035883d1dbf10adcc",
+    "output": "assets/runtime-phaser/7cdfd9d60d5a5b08d1a1.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 47990,
+    "after": 15170
+  },
+  {
+    "source": "assets/sofia_6.png",
+    "sha256": "8179044b94ce469b7c77a4554d3c6a2aeb0a4a958d16b1e8062b5bb38f90ba6d",
+    "output": "assets/runtime-phaser/8179044b94ce469b7c77.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 50017,
+    "after": 15910
+  },
+  {
+    "source": "assets/sofia_7.png",
+    "sha256": "2a60e1de8083913c52d70d80e6a1f9b51266ccc512a95e9d3de7c75f2cd497fa",
+    "output": "assets/runtime-phaser/2a60e1de8083913c52d7.webp",
+    "size": [
+      248,
+      314
+    ],
+    "before": 61289,
+    "after": 20490
+  }
+]
