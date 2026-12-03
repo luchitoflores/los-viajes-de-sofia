@@ -2,7 +2,7 @@
 
 ## Estado implementado · 28 de noviembre de 2026
 
-Cambio acotado en Phaser: entrada a A por caída desde lo alto, con un nuevo fondo sin puerta lateral; el pozo no permite volver a subir. Un portal independiente conserva el regreso temprano necesario para la misión de linterna. La sala C se simplifica a tocar al encapuchado, conversar sobre cómo se producen las sombras y su intención de mantener encadenados a los prisioneros, combatir y obtener una llave. Volver a B, escuchar el consentimiento y abrir las cadenas con esa llave. No es necesario inspeccionar los objetos de C. El resto de la aventura mantiene su funcionamiento anterior, incluidos ambos ascensos y el regreso. Detalle vigente: [Llave y caída](../PLATON-LLAVE-Y-CAIDA.md).
+Cambio acotado en Phaser: entrada a A por caída desde lo alto, con un nuevo fondo sin puerta lateral; el pozo no permite volver a subir. Un portal independiente conserva el regreso temprano necesario para la misión de linterna. La sala C se simplifica a tocar al encapuchado, conversar sobre cómo se producen las sombras y su intención de mantener encadenados a los prisioneros, combatir y obtener una llave. Volver a B, escuchar el consentimiento y abrir las cadenas con esa llave. No es necesario inspeccionar los objetos de C. El resto de la aventura mantiene su funcionamiento anterior, incluidos ambos ascensos y el regreso. Detalle vigente: [Llave y caída](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/PLATON-LLAVE-Y-CAIDA.md).
 
 El diseño rector que sigue conserva sus propuestas futuras; no debe confundirse con una lista de funcionalidades ya implementadas.
 
