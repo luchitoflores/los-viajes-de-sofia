@@ -85,3 +85,17 @@ Se conservan las partidas y se reubican de forma segura las posiciones de una ge
 
 
 Validación: 163 pruebas automatizadas; TypeScript y Vite compilan. Chrome con teclas/clic reales: caída de A hasta Y=1536, saltos para recoger la linterna, encendido y paso a B; ascenso de siete plataformas con prisionero hasta Y=448 y regreso E→D junto a la conexión superior. Gesto táctil de salto comprobado a 932×430; sin errores JavaScript. No se ha recorrido otra vez toda la aventura narrativa ni probado teléfono físico. Tiled instalado abre/exporta el TMJ como TMX y el importador valida sus 18 regiones y 15 imágenes sin aplicar cambios al mundo. Evidencia local en `captures/`; guion reproducible `tests/browser_tiled_cave.py`.
+
+
+## Framework Tiled y taller independiente — 3 de diciembre de 2026
+
+La comprobación de `origin/main` encontró que el plan por frameworks y playgrounds estaba versionado, pero Tiled tenía un lector y comandos dispersos y el probador nativo de GDevelop; faltaba la página independiente Phaser. Ahora `frameworks/tiled/` contiene lector/render-data, geometría pura, importación de navegador, generador Kenney y empaquetado portátil. Las rutas antiguas de `src/maps/tiled.ts` y `herramientas/importar-tiled-phaser.py` delegan allí. El adaptador gráfico Phaser continúa compartido, sin duplicar la aventura.
+
+`mapas.html`, enlazado como «Mapas y Tiled» desde el motor, permite probar mapas publicados y archivos locales con recursos, visualizar colisiones, reiniciar, cambiar explícitamente de vista, generar presets y descargar un ZIP TMJ+imágenes. No escribe progreso, ni simula diálogos, combate, iluminación narrativa o conexiones. La integración final continúa validándose en la aventura con IDs estables y respaldo antes de `--apply`.
+
+Las cinco copias con rampas están en `public/maps/taller/rampas-*.tmj`, con fondo y piezas recortadas separadas, máscaras de pendiente y referencias de objetos. Se conserva el original JSON+PNG y no se reemplazan los mapas actuales de Platón ni GDevelop. Para pintura por celdas, el generador usa tiles Kenney reales de caverna, bosque y desierto y fondos existentes; presets de rampas continuas o plataformas. Una semilla reproduce el resultado. Tanto web como CLI usan `frameworks/tiled/src/generator.ts`. El generador no crea narrativa ni aplica automáticamente mapas al mundo.
+
+La auditoría corrigió offsets y visibilidad de grupos al importar, posición de objetos en grupos, soporte de pendientes al caminar y la unión de su extremo con plataformas. Se rechazan capas de imagen y rotaciones de colisión no compatibles en vez de ignorarlas. Tiled requiere visibilidad y opacidad explícitas en los JSON generados; sus valores se completan antes de exportar.
+
+
+Validación del taller: 168 pruebas automatizadas pasan y TypeScript/Vite compilan. Navegador: subida completa de la copia con rampas caminando hasta Y=210; generación de los tres materiales; ZIP descargado y abierto/exportado con Tiled instalado; TMX e imágenes reimportados al probador; mapa de 3 módulos verticales; saltos con teclado y toque emulado a 932×430; sin errores JavaScript ni claves de guardado. Tiled nativo conserva capas visibles, objetos y polígonos de las rampas. Evidencia reproducible en `tests/browser_tiled_workshop.py`; capturas locales en `captures/taller/`. No se ha probado un teléfono físico. El importador de integración bloquea mapas más pequeños que dejen objetos narrativos fuera y enumera sus IDs; no se aplicó un preset sobre la partida ni sobre la historia de Platón.

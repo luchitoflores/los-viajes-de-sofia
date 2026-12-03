@@ -9,6 +9,7 @@ export default defineConfig({
     rollupOptions:{
       input:{
         game:fileURLToPath(new URL('./index.html',import.meta.url)),
+        maps:fileURLToPath(new URL('./mapas.html',import.meta.url)),
         mechanics:fileURLToPath(new URL('./playground.html',import.meta.url))
       }
     }

@@ -1,0 +1,241 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "orthogonal",
+  "infinite": false,
+  "width": 80,
+  "height": 45,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "backgroundcolor": "#172437",
+  "properties": [
+    {
+      "name": "floor",
+      "type": "float",
+      "value": 560
+    },
+    {
+      "name": "cameraMinY",
+      "type": "float",
+      "value": 0
+    },
+    {
+      "name": "variant",
+      "type": "string",
+      "value": "rampas-respaldo"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "value": "platon-rampas-2026-12-02"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "Fondo conservado sin terreno",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 1,
+          "gid": 1,
+          "x": 0,
+          "y": 720,
+          "width": 1280,
+          "height": 720,
+          "visible": true,
+          "rotation": 0
+        }
+      ],
+      "properties": [
+        {
+          "name": "depth",
+          "type": "float",
+          "value": -40
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 2,
+      "name": "Terreno y rampas editables",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 2,
+          "name": "floor",
+          "gid": 2,
+          "x": 0,
+          "y": 720,
+          "width": 1280,
+          "height": 160,
+          "visible": true,
+          "rotation": 0
+        }
+      ],
+      "properties": [
+        {
+          "name": "depth",
+          "type": "float",
+          "value": -10
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 3,
+      "name": "Conexiones físicas",
+      "type": "objectgroup",
+      "objects": [],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 4,
+      "name": "Jugabilidad (IDs originales)",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 3,
+          "name": "inicio",
+          "class": "inicio",
+          "point": true,
+          "x": 275,
+          "y": 560,
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 4,
+          "name": "entrada-planeta",
+          "class": "puerta",
+          "point": true,
+          "x": 900,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 5,
+          "name": "entrada-prisioneros",
+          "class": "puerta",
+          "point": true,
+          "x": 1007,
+          "y": 499,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 6,
+          "name": "lampara-sofia",
+          "class": "objeto",
+          "point": true,
+          "x": 743,
+          "y": 559,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 7,
+          "name": "antorcha-entrada",
+          "class": "objeto",
+          "point": true,
+          "x": 459,
+          "y": 125,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "name": "Piezas de la variante con rampas",
+      "tilewidth": 16,
+      "tileheight": 16,
+      "columns": 0,
+      "tilecount": 2,
+      "tiles": [
+        {
+          "id": 0,
+          "image": "assets/de47df49b260be6b8b53.png",
+          "imagewidth": 1280,
+          "imageheight": 720,
+          "class": "",
+          "properties": [
+            {
+              "name": "asset",
+              "type": "string",
+              "value": "rampa-entrada-0"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/912d111ed9158a0642b9.png",
+          "imagewidth": 1280,
+          "imageheight": 160,
+          "class": "suelo",
+          "properties": [
+            {
+              "name": "asset",
+              "type": "string",
+              "value": "rampa-entrada-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -41,3 +41,5 @@ La documentación anterior de Phaser queda preservada en [README-PHASER-HISTORIC
 - `herramientas/`: verificación, preparación y adaptación de fondos.
 
 Ejecutar `npm run proyectos:listar` para localizar cada proyecto y `npm run proyectos:verificar` para comprobar las rutas. Las fuentes ejecutables conservan sus rutas compatibles; ver el estado real y pendientes en [Reorganización](docs/REORGANIZACION.md).
+
+Taller de mapas independiente: [mapas.html](mapas.html), también desde «Mapas y Tiled» en el motor. Importar y probar Tiled, generar con Kenney y descargar copias editables con rampas. [Guía](frameworks/tiled/README.md). No modifica partidas ni reemplaza la aventura.

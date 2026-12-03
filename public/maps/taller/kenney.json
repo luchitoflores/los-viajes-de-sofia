@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "license": "Kenney CC0; derivados de recursos ya presentes",
+  "themes": [
+    {
+      "id": "caverna",
+      "name": "Caverna",
+      "color": "#30384e",
+      "tiles": [
+        {
+          "id": "top",
+          "image": "assets/55db0146298ff3c5f024.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "body",
+          "image": "assets/85b5b11bea2d0331059e.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "platform",
+          "image": "assets/4db0c88b072326ef18c9.png",
+          "width": 64,
+          "height": 64,
+          "class": "plataforma"
+        },
+        {
+          "id": "ramp",
+          "image": "assets/ddac700e18718476f295.png",
+          "width": 128,
+          "height": 64,
+          "class": "escalera",
+          "polygon": [
+            {
+              "x": 0,
+              "y": 64
+            },
+            {
+              "x": 128,
+              "y": 0
+            },
+            {
+              "x": 128,
+              "y": 64
+            }
+          ]
+        },
+        {
+          "id": "coin",
+          "image": "assets/1384370c154a0b020d15.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "crystal",
+          "image": "assets/6011d9efd926821e7ab5.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "bg0",
+          "image": "assets/abc2ed5fb32d153560da.png",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "id": "bg1",
+          "image": "assets/eb5739c64f44c8a741c9.png",
+          "width": 384,
+          "height": 216
+        },
+        {
+          "id": "bg2",
+          "image": "assets/f46025c057334e49d39b.png",
+          "width": 384,
+          "height": 216
+        }
+      ],
+      "backgrounds": [
+        {
+          "tile": "bg0",
+          "parallax": 0.12
+        },
+        {
+          "tile": "bg1",
+          "parallax": 0.3
+        },
+        {
+          "tile": "bg2",
+          "parallax": 0.55
+        }
+      ]
+    },
+    {
+      "id": "bosque",
+      "name": "Bosque",
+      "color": "#c3e4fa",
+      "tiles": [
+        {
+          "id": "top",
+          "image": "assets/93ca6a533dc436580d80.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "body",
+          "image": "assets/a2c7fb6cfc3b80473a41.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "platform",
+          "image": "assets/7e481193a6ac8a0341bd.png",
+          "width": 64,
+          "height": 64,
+          "class": "plataforma"
+        },
+        {
+          "id": "ramp",
+          "image": "assets/77c568753d0fa8b3e8f5.png",
+          "width": 128,
+          "height": 64,
+          "class": "escalera",
+          "polygon": [
+            {
+              "x": 0,
+              "y": 64
+            },
+            {
+              "x": 128,
+              "y": 0
+            },
+            {
+              "x": 128,
+              "y": 64
+            }
+          ]
+        },
+        {
+          "id": "coin",
+          "image": "assets/1384370c154a0b020d15.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "crystal",
+          "image": "assets/6011d9efd926821e7ab5.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "bg0",
+          "image": "assets/b71353d396bc58fcaae2.png",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "bg1",
+          "image": "assets/cff463525646b46f5660.png",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "bg2",
+          "image": "assets/a891d539d4278dd57660.png",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "backgrounds": [
+        {
+          "tile": "bg0",
+          "parallax": 0.12
+        },
+        {
+          "tile": "bg1",
+          "parallax": 0.3
+        },
+        {
+          "tile": "bg2",
+          "parallax": 0.55
+        }
+      ]
+    },
+    {
+      "id": "desierto",
+      "name": "Desierto",
+      "color": "#f5d3a0",
+      "tiles": [
+        {
+          "id": "top",
+          "image": "assets/d3fb4db74a36e46410e0.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "body",
+          "image": "assets/17d4fa8deeb0fd4af92d.png",
+          "width": 64,
+          "height": 64,
+          "class": "suelo"
+        },
+        {
+          "id": "platform",
+          "image": "assets/d56cfddb589370125b05.png",
+          "width": 64,
+          "height": 64,
+          "class": "plataforma"
+        },
+        {
+          "id": "ramp",
+          "image": "assets/e03650b2636a8bceb106.png",
+          "width": 128,
+          "height": 64,
+          "class": "escalera",
+          "polygon": [
+            {
+              "x": 0,
+              "y": 64
+            },
+            {
+              "x": 128,
+              "y": 0
+            },
+            {
+              "x": 128,
+              "y": 64
+            }
+          ]
+        },
+        {
+          "id": "coin",
+          "image": "assets/1384370c154a0b020d15.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "crystal",
+          "image": "assets/6011d9efd926821e7ab5.png",
+          "width": 64,
+          "height": 64
+        },
+        {
+          "id": "bg0",
+          "image": "assets/b71353d396bc58fcaae2.png",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "bg1",
+          "image": "assets/cff463525646b46f5660.png",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "bg2",
+          "image": "assets/b06cba9876d09e6571a8.png",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "backgrounds": [
+        {
+          "tile": "bg0",
+          "parallax": 0.12
+        },
+        {
+          "tile": "bg1",
+          "parallax": 0.3
+        },
+        {
+          "tile": "bg2",
+          "parallax": 0.55
+        }
+      ]
+    }
+  ]
+}

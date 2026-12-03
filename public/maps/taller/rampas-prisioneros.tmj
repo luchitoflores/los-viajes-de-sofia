@@ -1,0 +1,317 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "orientation": "orthogonal",
+  "infinite": false,
+  "width": 80,
+  "height": 45,
+  "tilewidth": 16,
+  "tileheight": 16,
+  "backgroundcolor": "#172437",
+  "properties": [
+    {
+      "name": "floor",
+      "type": "float",
+      "value": 560
+    },
+    {
+      "name": "cameraMinY",
+      "type": "float",
+      "value": 0
+    },
+    {
+      "name": "variant",
+      "type": "string",
+      "value": "rampas-respaldo"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "value": "platon-rampas-2026-12-02"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "Fondo conservado sin terreno",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 1,
+          "gid": 1,
+          "x": 0,
+          "y": 720,
+          "width": 1280,
+          "height": 720,
+          "visible": true,
+          "rotation": 0
+        }
+      ],
+      "properties": [
+        {
+          "name": "depth",
+          "type": "float",
+          "value": -40
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 2,
+      "name": "Terreno y rampas editables",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 2,
+          "name": "floor",
+          "gid": 2,
+          "x": 0,
+          "y": 720,
+          "width": 1280,
+          "height": 160,
+          "visible": true,
+          "rotation": 0
+        }
+      ],
+      "properties": [
+        {
+          "name": "depth",
+          "type": "float",
+          "value": -10
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 3,
+      "name": "Conexiones físicas",
+      "type": "objectgroup",
+      "objects": [],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": 4,
+      "name": "Jugabilidad (IDs originales)",
+      "type": "objectgroup",
+      "objects": [
+        {
+          "id": 3,
+          "name": "inicio",
+          "class": "inicio",
+          "point": true,
+          "x": 160,
+          "y": 560,
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 4,
+          "name": "prisioneros-entrada",
+          "class": "puerta",
+          "point": true,
+          "x": 55,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 5,
+          "name": "prisioneros-fuego",
+          "class": "puerta",
+          "point": true,
+          "x": 1200,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 6,
+          "name": "prisioneros-ascenso",
+          "class": "puerta",
+          "point": true,
+          "x": 700,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 7,
+          "name": "prisionero-encadenado",
+          "class": "npc",
+          "point": true,
+          "x": 350,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 8,
+          "name": "prisionero-se-queda",
+          "class": "npc",
+          "point": true,
+          "x": 350,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 9,
+          "name": "otros-encadenados",
+          "class": "npc",
+          "point": true,
+          "x": 530,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 10,
+          "name": "cadenas-prisionero",
+          "class": "objeto",
+          "point": true,
+          "x": 315,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "id": 11,
+          "name": "pared-proyecciones",
+          "class": "objeto",
+          "point": true,
+          "x": 1020,
+          "y": 560,
+          "properties": [
+            {
+              "name": "gameplay",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "visible": true,
+          "rotation": 0,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0
+    }
+  ],
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "name": "Piezas de la variante con rampas",
+      "tilewidth": 16,
+      "tileheight": 16,
+      "columns": 0,
+      "tilecount": 2,
+      "tiles": [
+        {
+          "id": 0,
+          "image": "assets/042be0a6f3d72e6bb708.png",
+          "imagewidth": 1280,
+          "imageheight": 720,
+          "class": "",
+          "properties": [
+            {
+              "name": "asset",
+              "type": "string",
+              "value": "rampa-prisioneros-0"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/912d111ed9158a0642b9.png",
+          "imagewidth": 1280,
+          "imageheight": 160,
+          "class": "suelo",
+          "properties": [
+            {
+              "name": "asset",
+              "type": "string",
+              "value": "rampa-prisioneros-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

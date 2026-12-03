@@ -16,6 +16,7 @@
   },
   "include": [
     "src/**/*.ts",
-    "frameworks/**/*.ts"
+    "frameworks/**/*.ts",
+    "playgrounds/tiled/**/*.ts"
   ]
 }

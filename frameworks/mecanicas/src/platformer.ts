@@ -16,11 +16,17 @@ export function stepPlatforms(s:PlatformBody,axis:number,pressed:boolean,delta:n
  for(let n=0;n<count;n++){
   const previous=s.x;let x=Math.max(half,Math.min(c.width-half,previous+axis*c.speed*dt));
   for(const r of regions){if(!supports(r)||r.oneWay||r.type==='stairs'||s.y<=r.y+.5||s.y-c.bodyHeight>=r.y+r.h-.5)continue;
+   // A slope joins its landing at the feet pivot; the body's leading edge must not
+   // collide with that landing a half-width before the feet reach the endpoint.
+   const rampJoin=!s.airborne&&regions.some(q=>q.type==='stairs'&&previous>=q.x-half&&previous<=q.x+q.w+half&&Math.abs(s.y-top(q,previous))<2&&
+    (axis>0&&Math.abs(q.x+q.w-r.x)<1&&Math.abs(q.y-r.y)<1||axis<0&&Math.abs(q.x-(r.x+r.w))<1&&Math.abs((q.bottom??q.y+q.h)-r.y)<1));
+   if(rampJoin)continue;
    if(axis>0&&previous+half<=r.x+.5&&x+half>r.x)x=Math.min(x,r.x-half);
    if(axis<0&&previous-half>=r.x+r.w-.5&&x-half<r.x+r.w)x=Math.max(x,r.x+r.w+half);
   }
   s.x=x;
-  const standing=regions.find(r=>supports(r)&&s.x+half>r.x+.1&&s.x-half<r.x+r.w-.1&&Math.abs(s.y-top(r,s.x))<1.5);
+  const rampSupport=!s.airborne?regions.find(r=>r.type==='stairs'&&s.x>=r.x-half&&s.x<=r.x+r.w+half&&Math.abs(s.y-top(r,previous))<1.5):undefined;
+  const standing=rampSupport??regions.find(r=>supports(r)&&s.x+half>r.x+.1&&s.x-half<r.x+r.w-.1&&Math.abs(s.y-top(r,s.x))<1.5);
   if(!s.airborne&&standing){s.y=top(standing,s.x);s.velocity=0;continue}
   s.airborne=true;const before=s.y;s.velocity=Math.min(c.maxFall,s.velocity+8*c.jumpHeight/(c.airTime*c.airTime)*dt);s.y+=s.velocity*dt;
   if(s.velocity>=0){let landing=Infinity;for(const r of regions){if(!supports(r)||s.x+half<=r.x+.1||s.x-half>=r.x+r.w-.1)continue;const y=top(r,s.x);if(before<=y+1&&s.y>=y)landing=Math.min(landing,y)}if(Number.isFinite(landing)){s.y=landing;s.velocity=0;s.airborne=false}}

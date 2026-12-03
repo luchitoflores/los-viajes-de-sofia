@@ -1,0 +1,27 @@
+[
+  {
+    "id": "rampas-entrada",
+    "name": "Rampas · A · Entrada de la caverna",
+    "map": "rampas-entrada.tmj"
+  },
+  {
+    "id": "rampas-prisioneros",
+    "name": "Rampas · B · Sala de los prisioneros",
+    "map": "rampas-prisioneros.tmj"
+  },
+  {
+    "id": "rampas-fuego",
+    "name": "Rampas · C · Fuego y sombras",
+    "map": "rampas-fuego.tmj"
+  },
+  {
+    "id": "rampas-ascenso",
+    "name": "Rampas · D · Camino del ascenso",
+    "map": "rampas-ascenso.tmj"
+  },
+  {
+    "id": "rampas-salida",
+    "name": "Rampas · E · Salida luminosa",
+    "map": "rampas-salida.tmj"
+  }
+]

@@ -35,6 +35,7 @@ Abrir `public/lab/gdevelop/propuesta-platon-parallax.json`. Preparar las rutas d
 - [Estudio de historias](ESTUDIO-DE-HISTORIAS.md) y [motor y rutas](MOTOR-Y-RUTAS.md): implementación Phaser conservada.
 - [README histórico Phaser](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/README-PHASER-HISTORICO.md): cómo ejecutar y editar la versión anterior.
 - Godot: proyecto experimental en `public/lab/godot/project.godot`.
+- [Framework Tiled y taller de mapas](../frameworks/tiled/README.md): importación, generación Kenney y copias con rampas.
 - [Publicación](GITHUB-PAGES.md), [biblioteca común](../recursos/README.md), [reorganización](REORGANIZACION.md).
 - [Archivo documental](ARCHIVO-HISTORICO.md): todos los Markdown archivados, recuperables desde el commit original.
 

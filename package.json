@@ -55,7 +55,10 @@
     "fondos:platon": "python herramientas/adaptar-fondos-platon.py",
     "recursos:optimizar-phaser": "python herramientas/optimizar-recursos-phaser.py",
     "tiled:importar": "python herramientas/importar-tiled-phaser.py",
-    "test:tiled": "python tests/browser_tiled_cave.py"
+    "test:tiled": "python tests/browser_tiled_cave.py",
+    "tiled:preparar": "python frameworks/tiled/tools/preparar-kenney.py",
+    "test:taller-mapas": "python tests/browser_tiled_workshop.py",
+    "tiled:generar": "node --experimental-strip-types frameworks/tiled/tools/generar.mjs"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
