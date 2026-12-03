@@ -73,3 +73,15 @@ Ahora el contexto calcula recursos por escena (fondo, apariciones, combate, acom
 64 derivados WebP en `public/assets/runtime-phaser/`: 39.263.002 bytes originales → 6.408.222 bytes de ejecución (83,7 % menos). Los originales y las rutas de autoría permanecen. Mapeo generado `src/generated/runtime-assets.ts`, resolución `src/engine/runtime-assets.ts`. Regenerar con `npm run recursos:optimizar-phaser` (Pillow); no se exige Python para compilar/jugar. Los derivados no se cargan todos a la vez.
 
 Prueba Chrome con caché desactivada y un borrador del commit d6c04f7: primera sala lista en 3,23 s en este PC; cinco fondos Kenney correctos, 0 solicitudes a fondos ilustrados antiguos o al recurso de prueba sin uso, sin errores JavaScript. Móvil horizontal emulado; no teléfono físico. Evidencia: `captures/plato-carga-validacion.json`; prueba reproducible `tests/browser_plato_loading.py`. La cifra local no es una promesa de tiempo en Internet.
+
+
+## Mapas originales y autoría Tiled — diciembre de 2026
+
+La adaptación estática anterior queda respaldada en `art-source/variantes/platon-rampas-2026-12-02/`: JSON del mundo y cinco PNG. No era un proyecto Tiled. El juego activo utiliza ahora los cinco mapas editables `public/maps/plato/*.tmj`, extraídos de `sofia_gdevelop/propuesta-platon-parallax.json`, con geometría original, caída inicial, ascenso de plataformas, parallax, fuego animado y 21 monedas. El proyecto GDevelop permanece sin modificaciones.
+
+Tiled es el flujo de autoría del terreno: entregar TMX/TMJ con sus tilesets e imágenes, validar mediante `npm run tiled:importar -- "mapa.tmx" --scene entrada` y aplicar con `--apply` tras revisar. Guía y límites en `mapas/README.md`. Los personajes, diálogos y condiciones conservan IDs y datos del mundo. La física común está en `frameworks/mecanicas/src/platformer.ts`; el acompañante reproduce el recorrido con la misma física en `platform-follow.ts`. El renderizador divide el terreno en bloques de textura para evitar una textura gigante.
+
+Se conservan las partidas y se reubican de forma segura las posiciones de una geometría antigua al migrar su revisión. Las partidas nuevas ya guardan X e Y en los mapas altos. Los escenarios antiguos sin mapa siguen usando el controlador de pendientes anterior.
+
+
+Validación: 163 pruebas automatizadas; TypeScript y Vite compilan. Chrome con teclas/clic reales: caída de A hasta Y=1536, saltos para recoger la linterna, encendido y paso a B; ascenso de siete plataformas con prisionero hasta Y=448 y regreso E→D junto a la conexión superior. Gesto táctil de salto comprobado a 932×430; sin errores JavaScript. No se ha recorrido otra vez toda la aventura narrativa ni probado teléfono físico. Tiled instalado abre/exporta el TMJ como TMX y el importador valida sus 18 regiones y 15 imágenes sin aplicar cambios al mundo. Evidencia local en `captures/`; guion reproducible `tests/browser_tiled_cave.py`.

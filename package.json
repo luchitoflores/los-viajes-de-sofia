@@ -53,7 +53,9 @@
     "proyectos:listar": "node herramientas/proyectos.mjs",
     "proyectos:verificar": "node herramientas/proyectos.mjs --check",
     "fondos:platon": "python herramientas/adaptar-fondos-platon.py",
-    "recursos:optimizar-phaser": "python herramientas/optimizar-recursos-phaser.py"
+    "recursos:optimizar-phaser": "python herramientas/optimizar-recursos-phaser.py",
+    "tiled:importar": "python herramientas/importar-tiled-phaser.py",
+    "test:tiled": "python tests/browser_tiled_cave.py"
   },
   "devDependencies": {
     "typescript": "^5.9.3",

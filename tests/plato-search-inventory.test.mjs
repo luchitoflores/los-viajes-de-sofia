@@ -8,13 +8,13 @@ import {restorePlatoSearch} from '../src/worlds/plato-search.ts';
 import {mechanicsFor,commandLamp,lampState} from '../src/gameplay/equipment.ts';
 const world=()=>parseWorld(JSON.parse(fs.readFileSync('public/worlds/plato.json','utf8')));
 const finish=(w,p,id)=>{for(let i=0;i<30;i++){const {id:node,node:n}=dialogueNode(w,p,id),c=n.choices[0];chooseDialogue(w,p,id,node,c.id);if(!c.next)return}throw Error('Dialogue loop')};
-test('Search starts after meeting Plato; the lamp is in room A and room B requires return and actual light',()=>{
+test('Search starts after meeting Plato; the lamp is in room A and room B requires actual light without an early return',()=>{
  const w=world(),p=freshProgress(w);assert.equal(activeObjective(w,p.flags),null);assert.ok(!w.surface.objects.some(o=>o.behavior==='recoger-linterna'));
  finish(w,p,w.intro);assert.equal(activeObjective(w,p.flags).stage.id,'buscar-linterna');assert.equal(gate(w,p,'entrada-caverna').allowed,true);assert.equal(gate(w,p,'entrada-prisioneros').allowed,false);
  const o=w.interiors.entrada.items.find(o=>o.id==='lampara-sofia'),a=w.interactions[o.behavior].actions[0];assert.equal(a.type,'collect');assert.equal(a.item,'linterna-sofia');assert.equal(o.integrated,false);
  p.planet.collected.push(o.id);reward(p,a.reward);syncInventoryFlags(w,p);syncMissionProgress(w,p);assert.ok(ownsItem(w,p,'linterna-sofia'));assert.equal(lampState(p,mechanicsFor(w),'entrada').on,false);
- assert.equal(activeObjective(w,p.flags).stage.id,'regresar-platon');assert.equal(gate(w,p,'entrada-prisioneros').allowed,false);
- finish(w,p,'linterna-regreso');syncMissionProgress(w,p);assert.ok(p.flags.includes('caverna_acceso_autorizado'));assert.equal(gate(w,p,'entrada-prisioneros').allowed,true);
+ assert.equal(activeObjective(w,p.flags).stage.id,'regresar-platon');assert.equal(lampState(p,mechanicsFor(w),'entrada').on,false);
+ commandLamp(p,mechanicsFor(w),'turnOn','entrada');reward(p,{flags:mechanicsFor(w).lamp.onUseFlags});syncMissionProgress(w,p);assert.ok(p.flags.includes('caverna_acceso_autorizado'));assert.equal(gate(w,p,'entrada-prisioneros').allowed,true);
  assert.ok(w.interactions['entrada-prisioneros'].actions.find(a=>a.type==='enter').requires.includes('equipment:lamp:on'));
  assert.ok(commandLamp(p,mechanicsFor(w),'turnOn','entrada'));assert.ok(lampState(p,mechanicsFor(w),'entrada').on);assert.equal(lampState(p,mechanicsFor(w),'surface').on,false);
 });
@@ -29,7 +29,7 @@ test('Equipment, use, recipient proximity and consumption share reusable item co
 });
 test('Advanced cave saves gain inventory continuity without replaying the introduction or changing explicit off state',()=>{
  const w=world(),p=restoreProgress(w,{introComplete:true,interior:'fuego',interiorX:550,flags:['sombras_comprendidas'],equipment:{lamp:{equipped:true,on:false}}});
- assert.equal(p.interior,'fuego');assert.equal(p.interiorX,550);assert.ok(p.flags.includes('caverna_acceso_autorizado'));assert.ok(p.planet.collected.includes('lampara-sofia'));assert.ok(ownsItem(w,p,'linterna-sofia'));assert.equal(lampState(p,mechanicsFor(w),'fuego').on,false);
+ assert.equal(p.interior,'fuego');assert.equal(p.interiorX,w.interiors.fuego.spawn.x);assert.equal(p.interiorY,w.interiors.fuego.spawn.y);assert.ok(p.flags.includes('caverna_acceso_autorizado'));assert.ok(p.planet.collected.includes('lampara-sofia'));assert.ok(ownsItem(w,p,'linterna-sofia'));assert.equal(lampState(p,mechanicsFor(w),'fuego').on,false);
  assert.deepEqual(restoreProgress(w,p).flags,p.flags);
 });
 test('Older author drafts retain custom text, item position and unrelated actions while gaining the quest',()=>{

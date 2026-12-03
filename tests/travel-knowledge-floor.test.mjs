@@ -19,7 +19,7 @@ test('Lamp starts off, stays scoped to authored cave rooms and preserves deliber
  assert.equal(lampState(p,c,'surface').on,false);assert.equal(lampState(p,c,'prisioneros').on,true);assert.ok(p.flags.includes('lampara_encendida'));
 });
 test('A lower physical floor is valid, moves its support and spawn, and preserves upper platforms',()=>{
- const w=world(),before=structuredClone(w.interiors.salida),next=setRoomFloor(w,'salida',685);parseWorld(next);
+ const w=parseWorld(JSON.parse(fs.readFileSync('art-source/variantes/platon-rampas-2026-12-02/plato.json','utf8'))),before=structuredClone(w.interiors.salida),next=setRoomFloor(w,'salida',685);parseWorld(next);
  assert.equal(next.interiors.salida.floor,685);assert.equal(next.interiors.salida.spawn.y,685);assert.equal(w.interiors.salida.floor,before.floor);
  assert.equal(next.interiors.salida.items.find(o=>o.id==='salida-planeta').y,685);
  assert.throws(()=>setRoomFloor(w,'salida',721));const ascent=setRoomFloor(w,'ascenso',650);assert.equal(ascent.interiors.ascenso.regions.find(r=>r.id==='alto').y,w.interiors.ascenso.regions.find(r=>r.id==='alto').y);

@@ -8,3 +8,5 @@ export * from './room-passage.ts';
 export * from './side-path.ts';
 export * from './travel-direction.ts';
 export * from './hit-test.ts';
+export * from './platformer.ts';
+export * from './platform-follow.ts';

@@ -9,7 +9,7 @@ test('Cada escena carga sus recursos y excluye los fondos de otras habitaciones 
  const w=world(),surface=sceneAssetIds(w,null);assert.ok(surface.includes(w.terrain));
  for(const room of Object.values(w.interiors))assert.ok(!surface.includes(room.background));
  for(const id of Object.keys(pack.rooms)){
-  const ids=sceneAssetIds(w,id);assert.ok(ids.includes(w.interiors[id].background));
+  const ids=sceneAssetIds(w,id);assert.ok(w.interiors[id].tilemap.assets.every(asset=>ids.includes(asset)));assert.ok(!ids.includes(w.interiors[id].background));
   for(const other of Object.keys(pack.rooms))if(other!==id)assert.ok(!ids.includes(w.interiors[other].background));
   const bytes=ids.reduce((n,id)=>n+fs.statSync('public/'+w.assets[id].src).size,0);
   assert.ok(bytes<12_000_000,`${id}: ${bytes} bytes`);
@@ -17,7 +17,7 @@ test('Cada escena carga sus recursos y excluye los fondos de otras habitaciones 
  assert.ok(sceneAssetIds(w,'fuego').includes('warden'));
 });
 test('Los borradores con fondos publicados antiguos reciben los tiles sin perder guiones, geometría ni modificaciones propias',()=>{
- const w=world();for(const [id,v] of Object.entries(pack.rooms)){w.assets['old-'+id]={...v.asset,src:v.replaces[0]};w.interiors[id].background='old-'+id;}
+ const w=world();for(const [id,v] of Object.entries(pack.rooms)){w.assets['old-'+id]={...v.asset,src:v.replaces[0]};w.interiors[id].background='old-'+id;delete w.interiors[id].tilemap;}
  const story=JSON.stringify(w.dialogues),geometry=JSON.stringify(w.interiors.ascenso.regions);
  restoreSceneVisuals(w,pack);parseWorld(w);
  for(const [id,v] of Object.entries(pack.rooms))assert.equal(w.interiors[id].background,v.background);

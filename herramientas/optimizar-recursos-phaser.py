@@ -12,6 +12,7 @@ for item in world['surface']['objects']:
     if asset: ids.add(asset)
 for room in world['interiors'].values():
     ids.add(room['background'])
+    ids.update(room.get('tilemap',{}).get('assets',[]))
     for item in room['items']:
         asset=item.get('spriteId') or world.get('characters',{}).get(item.get('characterId'),{}).get('spriteId') or item.get('asset')
         if asset: ids.add(asset)

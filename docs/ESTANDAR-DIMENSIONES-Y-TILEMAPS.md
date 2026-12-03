@@ -125,3 +125,11 @@ El autor debe poder dibujar, duplicar o ampliar una zona, colocar objetos inteli
 - [Demo vertical anterior](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/GDEVELOP-CAVERNA-VERTICAL.md)
 - [Documentación de Tiled](https://doc.mapeditor.org/)
 - [Tilemap de GDevelop](https://wiki.gdevelop.io/gdevelop5/objects/tilemap/)
+
+## Implementación Phaser — 3 de diciembre de 2026
+
+Los cinco mapas de `propuesta-platon-parallax.json` se conservan como Tiled editables en `public/maps/plato/*.tmj`, con terreno, objetos y fondos separados. Las alturas del mapa (1152–1728 px) son independientes de la cámara 1280×720. La caminada mantiene los pies cerca de Y=560 de pantalla; el salto corriente no arrastra la cámara verticalmente. El pozo y el ascenso desplazan la cámara con límites; caer al vacío no arrastra la vista bajo el suelo.
+
+Física reutilizable en `frameworks/mecanicas/src/platformer.ts`, lectura Tiled en `src/maps/tiled.ts`, adaptador gráfico en `src/gameplay/phaser/tiled-scene.ts`. Terreno cacheado en bloques de 16×16 tiles; capas de fondo con parallax. Recursos cargados por habitación.
+
+El importador `herramientas/importar-tiled-phaser.py` valida antes de escribir y requiere `--apply`. El autor puede entregar mapas desde Tiled sin reconstruir una imagen ni volver a programar la escena. Guía práctica y límites: `mapas/README.md`. El conversor `importar-caverna-gdevelop.py` documenta la transferencia inicial; no usar `--refresh` sobre ediciones posteriores sin comparar.

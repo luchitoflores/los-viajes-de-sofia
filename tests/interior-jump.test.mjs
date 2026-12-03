@@ -10,7 +10,7 @@ test('Interior jumping is explicit, lands and cannot repeat while Space is held'
  stepInteriorJump(s,false,560,.016);stepInteriorJump(s,true,560,.016);assert.equal(s.airborne,true);
 });
 test('The authored export repairs only its known broken stair anchors and access wall in local drafts',()=>{
- const w=JSON.parse(readFileSync('public/worlds/plato.json','utf8')),room=w.interiors.ascenso,regions=Object.fromEntries(room.regions.map(r=>[r.id,r]));
+ const w=JSON.parse(readFileSync('art-source/variantes/platon-rampas-2026-12-02/plato.json','utf8')),room=w.interiors.ascenso,regions=Object.fromEntries(room.regions.map(r=>[r.id,r]));
  Object.assign(regions['escalera-pintada'],{x:227,y:400,w:243,h:186,bottom:586});
  Object.assign(regions['paso-piedra'],{x:748,y:177,w:256,h:479,bottom:392});Object.assign(regions['limite-roca'],{x:980,y:0,w:300,h:720});
  const items=structuredClone(room.items),text=w.dialogues['entrada-observacion'].nodes.oscuro.text;

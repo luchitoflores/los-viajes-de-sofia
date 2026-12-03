@@ -382,6 +382,223 @@
       "height": 720,
       "kind": "rock",
       "label": "Materiales GDevelop · E · Salida luminosa"
+    },
+    "map-abc2ed5fb32d153560da": {
+      "src": "assets/maps/plato/abc2ed5fb32d153560da.png",
+      "width": 384,
+      "height": 216,
+      "kind": "rock",
+      "label": "cueva-capa-7"
+    },
+    "map-eb5739c64f44c8a741c9": {
+      "src": "assets/maps/plato/eb5739c64f44c8a741c9.png",
+      "width": 384,
+      "height": 216,
+      "kind": "rock",
+      "label": "cueva-capa-6"
+    },
+    "map-f46025c057334e49d39b": {
+      "src": "assets/maps/plato/f46025c057334e49d39b.png",
+      "width": 384,
+      "height": 216,
+      "kind": "rock",
+      "label": "cueva-capa-5"
+    },
+    "map-f3ff398c6f4a5a92c17d": {
+      "src": "assets/maps/plato/f3ff398c6f4a5a92c17d.png",
+      "width": 384,
+      "height": 216,
+      "kind": "rock",
+      "label": "cueva-capa-3"
+    },
+    "map-d9f7523736b7b28fbf5c": {
+      "src": "assets/maps/plato/d9f7523736b7b28fbf5c.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_block_center"
+    },
+    "map-4aeb161ed2cfb87a52af": {
+      "src": "assets/maps/plato/4aeb161ed2cfb87a52af.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "stoneCaveTop"
+    },
+    "map-276e9977d5ddbd2ac1fe": {
+      "src": "assets/maps/plato/276e9977d5ddbd2ac1fe.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "stoneCaveSpikeTop"
+    },
+    "map-e6ede2e9dbd6beec89b2": {
+      "src": "assets/maps/plato/e6ede2e9dbd6beec89b2.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_block_top"
+    },
+    "map-7b6b1c9f021a3f350426": {
+      "src": "assets/maps/plato/7b6b1c9f021a3f350426.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_horizontal_left"
+    },
+    "map-85aa3aaeb9bb0c1ac42c": {
+      "src": "assets/maps/plato/85aa3aaeb9bb0c1ac42c.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_horizontal_middle"
+    },
+    "map-457eede1d55c68710ce7": {
+      "src": "assets/maps/plato/457eede1d55c68710ce7.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_horizontal_right"
+    },
+    "map-4fa57ae6e7568eb7dd82": {
+      "src": "assets/maps/plato/4fa57ae6e7568eb7dd82.png",
+      "width": 128,
+      "height": 128,
+      "kind": "rock",
+      "label": "pinchos-metal-puntiagudos"
+    },
+    "map-b82dfd051b656861716b": {
+      "src": "assets/maps/plato/b82dfd051b656861716b.png",
+      "width": 1536,
+      "height": 1024,
+      "kind": "rock",
+      "label": "cristales-grupo-v1"
+    },
+    "map-edc38726153392a10c0d": {
+      "src": "assets/maps/plato/edc38726153392a10c0d.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "coin_gold"
+    },
+    "map-4094530b500bd2c3d7f7": {
+      "src": "assets/maps/plato/4094530b500bd2c3d7f7.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "coin_gold_side"
+    },
+    "kenney-coin": {
+      "src": "assets/maps/plato/moneda-animada.png",
+      "width": 32,
+      "height": 32,
+      "kind": "scroll",
+      "label": "Moneda Kenney",
+      "animation": {
+        "columns": 2,
+        "rows": 1,
+        "frames": 2,
+        "frameRate": 5,
+        "anchorY": 1
+      }
+    },
+    "map-f093240a8d4bf65cdde3": {
+      "src": "assets/maps/plato/f093240a8d4bf65cdde3.png",
+      "width": 1199,
+      "height": 1312,
+      "kind": "rock",
+      "label": "caballo-palo"
+    },
+    "map-d57d8b4dd95925a2a63d": {
+      "src": "assets/maps/plato/d57d8b4dd95925a2a63d.png",
+      "width": 1024,
+      "height": 1536,
+      "kind": "rock",
+      "label": "cantaro-palo"
+    },
+    "map-070174340ae4663ef638": {
+      "src": "assets/maps/plato/070174340ae4663ef638.png",
+      "width": 1024,
+      "height": 1536,
+      "kind": "rock",
+      "label": "soldado-palo-v2"
+    },
+    "map-e9b65e23cb3bd93cdcb2": {
+      "src": "assets/maps/plato/e9b65e23cb3bd93cdcb2.png",
+      "width": 627,
+      "height": 627,
+      "kind": "rock",
+      "label": "fuego-0"
+    },
+    "map-78edcdd0b12398bd5e44": {
+      "src": "assets/maps/plato/78edcdd0b12398bd5e44.png",
+      "width": 627,
+      "height": 627,
+      "kind": "rock",
+      "label": "fuego-1"
+    },
+    "map-6f03a7b281c1d3abcbe3": {
+      "src": "assets/maps/plato/6f03a7b281c1d3abcbe3.png",
+      "width": 627,
+      "height": 627,
+      "kind": "rock",
+      "label": "fuego-2"
+    },
+    "map-42076a27d65186b2bdfc": {
+      "src": "assets/maps/plato/42076a27d65186b2bdfc.png",
+      "width": 627,
+      "height": 627,
+      "kind": "rock",
+      "label": "fuego-3"
+    },
+    "map-cfba129dbc273a1ffaf8": {
+      "src": "assets/maps/plato/cfba129dbc273a1ffaf8.png",
+      "width": 512,
+      "height": 512,
+      "kind": "rock",
+      "label": "halo"
+    },
+    "map-55ccb7de46809cdc96ea": {
+      "src": "assets/maps/plato/55ccb7de46809cdc96ea.png",
+      "width": 512,
+      "height": 512,
+      "kind": "rock",
+      "label": "background_solid_sky"
+    },
+    "map-c3edc09ffe6a2883fb2b": {
+      "src": "assets/maps/plato/c3edc09ffe6a2883fb2b.png",
+      "width": 512,
+      "height": 512,
+      "kind": "rock",
+      "label": "background_clouds"
+    },
+    "map-36c7e5820a70d1022b38": {
+      "src": "assets/maps/plato/36c7e5820a70d1022b38.png",
+      "width": 64,
+      "height": 64,
+      "kind": "rock",
+      "label": "terrain_stone_ramp_short_b"
+    },
+    "map-a4a045359d0f89b48776": {
+      "src": "assets/maps/plato/a4a045359d0f89b48776.png",
+      "width": 1001,
+      "height": 168,
+      "kind": "rock",
+      "label": "pointy_mountains"
+    },
+    "map-d3e3e6cfa8dd3840d318": {
+      "src": "assets/maps/plato/d3e3e6cfa8dd3840d318.png",
+      "width": 106,
+      "height": 254,
+      "kind": "rock",
+      "label": "treePine"
+    },
+    "map-9d50bfd0caa52ca46382": {
+      "src": "assets/maps/plato/9d50bfd0caa52ca46382.png",
+      "width": 1536,
+      "height": 1024,
+      "kind": "rock",
+      "label": "templo-atenea-marmol-v2"
     }
   },
   "terrain": "terrain",
@@ -652,18 +869,18 @@
       "name": "A · Entrada de la caverna",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
       "background": "gdevelop-caverna-entrada",
-      "width": 1280,
-      "floor": 560,
+      "width": 2560,
+      "floor": 1536,
       "spawn": {
-        "x": 275,
-        "y": 560
+        "x": 320,
+        "y": 1536
       },
       "items": [
         {
           "id": "entrada-planeta",
           "type": "door",
-          "x": 900,
-          "y": 560,
+          "x": 160,
+          "y": 1536,
           "label": "Portal de regreso a la superficie",
           "integrated": false,
           "behavior": "entrada-planeta",
@@ -673,68 +890,219 @@
         {
           "id": "entrada-prisioneros",
           "type": "door",
-          "x": 1007,
-          "y": 499,
+          "x": 2512,
+          "y": 1536.0,
           "label": "Seguir las voces hacia los prisioneros",
           "integrated": true,
           "behavior": "entrada-prisioneros",
-          "hotspot": {
-            "x": 1010,
-            "y": 482,
-            "w": 63,
-            "h": 138
-          },
           "passage": "right"
         },
         {
           "id": "lampara-sofia",
           "type": "lamp",
-          "x": 743,
-          "y": 559,
+          "x": 1153,
+          "y": 1248,
           "label": "Linterna de Sofía",
           "integrated": false,
           "behavior": "recoger-linterna",
-          "hotspot": {
-            "x": 743,
-            "y": 540,
-            "w": 88,
-            "h": 80
-          },
           "asset": "linterna-exploracion",
           "tooltip": "Una linterna portátil. Tócala para acercarte y recogerla."
         },
         {
-          "id": "antorcha-entrada",
-          "type": "torch",
-          "x": 459,
-          "y": 125,
-          "label": "Encender la antorcha",
-          "integrated": false,
-          "behavior": "encender-antorcha",
-          "asset": "torch"
+          "id": "kenney-coin-entrada-1",
+          "type": "scroll",
+          "x": 436.0,
+          "y": 1502.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-entrada-1",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-entrada-2",
+          "type": "scroll",
+          "x": 756.0,
+          "y": 1362.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-entrada-2",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-entrada-3",
+          "type": "scroll",
+          "x": 1166.0,
+          "y": 1232.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-entrada-3",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-entrada-4",
+          "type": "scroll",
+          "x": 1486.0,
+          "y": 1362.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-entrada-4",
+          "collectOnTouch": true
         }
       ],
       "regions": [
         {
-          "id": "floor",
+          "id": "solid-0",
+          "type": "solid",
+          "x": 0.0,
+          "y": 0.0,
+          "w": 128,
+          "h": 1152
+        },
+        {
+          "id": "solid-1",
+          "type": "solid",
+          "x": 512.0,
+          "y": 0.0,
+          "w": 2048,
+          "h": 640
+        },
+        {
+          "id": "solid-2",
+          "type": "solid",
+          "x": 968.0,
+          "y": 636.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-3",
+          "type": "solid",
+          "x": 1416.0,
+          "y": 636.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-4",
+          "type": "solid",
+          "x": 512.0,
+          "y": 640.0,
+          "w": 448,
+          "h": 192
+        },
+        {
+          "id": "solid-5",
+          "type": "solid",
+          "x": 1472.0,
+          "y": 640.0,
+          "w": 1088,
+          "h": 128
+        },
+        {
+          "id": "solid-6",
+          "type": "solid",
+          "x": 1864.0,
+          "y": 764.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-7",
+          "type": "solid",
+          "x": 1984.0,
+          "y": 768.0,
+          "w": 576,
+          "h": 192
+        },
+        {
+          "id": "solid-8",
+          "type": "solid",
+          "x": 520.0,
+          "y": 828.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-9",
+          "type": "solid",
+          "x": 2312.0,
+          "y": 956.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-10",
+          "type": "solid",
+          "x": 72.0,
+          "y": 1148.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-11",
+          "type": "solid",
+          "x": 960.0,
+          "y": 1472.0,
+          "w": 192,
+          "h": 256
+        },
+        {
+          "id": "solid-12",
+          "type": "solid",
+          "x": 0.0,
+          "y": 1536.0,
+          "w": 640,
+          "h": 192
+        },
+        {
+          "id": "solid-13",
+          "type": "solid",
+          "x": 1408.0,
+          "y": 1536.0,
+          "w": 1152,
+          "h": 192
+        },
+        {
+          "id": "floor-0",
           "type": "floor",
-          "x": 0,
-          "y": 560,
-          "w": 1280,
-          "h": 35
+          "x": 1024.0,
+          "y": 1266.0,
+          "w": 256,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-1",
+          "type": "floor",
+          "x": 640.0,
+          "y": 1394.0,
+          "w": 256,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-2",
+          "type": "floor",
+          "x": 1408.0,
+          "y": 1394.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "hazard-0",
+          "type": "event",
+          "x": 999.68,
+          "y": 1422.08,
+          "w": 80.64,
+          "h": 48.0,
+          "hazard": true
         }
       ],
       "lighting": {
-        "darkness": 0.5,
+        "darkness": 0.12,
         "lampFlag": "lampara_encendida",
-        "lights": [
-          {
-            "x": 1000,
-            "y": 470,
-            "radius": 280,
-            "flag": "antorcha_entrada"
-          }
-        ]
+        "lights": []
       },
       "events": [
         {
@@ -744,8 +1112,36 @@
           "behavior": "evento-entrada"
         }
       ],
+      "height": 1728,
+      "tilemap": {
+        "src": "maps/plato/entrada.tmj",
+        "assets": [
+          "map-276e9977d5ddbd2ac1fe",
+          "map-4094530b500bd2c3d7f7",
+          "map-457eede1d55c68710ce7",
+          "map-4aeb161ed2cfb87a52af",
+          "map-4fa57ae6e7568eb7dd82",
+          "map-7b6b1c9f021a3f350426",
+          "map-85aa3aaeb9bb0c1ac42c",
+          "map-abc2ed5fb32d153560da",
+          "map-b82dfd051b656861716b",
+          "map-d9f7523736b7b28fbf5c",
+          "map-e6ede2e9dbd6beec89b2",
+          "map-eb5739c64f44c8a741c9",
+          "map-edc38726153392a10c0d",
+          "map-f3ff398c6f4a5a92c17d",
+          "map-f46025c057334e49d39b"
+        ],
+        "actorHeight": 118,
+        "jumpHeight": 300,
+        "airTime": 0.8,
+        "maxFall": 1800,
+        "speed": 280,
+        "revision": "kenney-original-1",
+        "cameraMinY": 0
+      },
       "entryFall": {
-        "height": 400
+        "height": 1504
       }
     },
     "prisioneros": {
@@ -758,17 +1154,17 @@
       "subtitle": "Aventura de la caverna · adaptación narrativa",
       "background": "gdevelop-caverna-prisioneros",
       "width": 1280,
-      "floor": 560,
+      "floor": 832,
       "spawn": {
-        "x": 160,
-        "y": 560
+        "x": 96,
+        "y": 832
       },
       "items": [
         {
           "id": "prisioneros-entrada",
           "type": "door",
-          "x": 55,
-          "y": 560,
+          "x": 48,
+          "y": 832.0,
           "label": "Volver a la entrada",
           "integrated": true,
           "behavior": "prisioneros-entrada",
@@ -777,27 +1173,18 @@
         {
           "id": "prisioneros-fuego",
           "type": "door",
-          "x": 1200,
-          "y": 560,
+          "x": 1232,
+          "y": 832.0,
           "label": "Investigar la sala del fuego",
           "integrated": true,
           "behavior": "prisioneros-fuego",
           "passage": "right"
         },
         {
-          "id": "prisioneros-ascenso",
-          "type": "door",
-          "x": 700,
-          "y": 560,
-          "label": "Camino del ascenso",
-          "integrated": true,
-          "behavior": "prisioneros-ascenso"
-        },
-        {
           "id": "prisionero-encadenado",
           "type": "prisoner",
-          "x": 350,
-          "y": 560,
+          "x": 430,
+          "y": 832,
           "label": "El prisionero",
           "integrated": false,
           "behavior": "hablar-prisionero",
@@ -815,8 +1202,8 @@
         {
           "id": "prisionero-se-queda",
           "type": "prisoner",
-          "x": 350,
-          "y": 560,
+          "x": 430,
+          "y": 832,
           "label": "Conversar de nuevo con el prisionero",
           "integrated": false,
           "behavior": "hablar-prisionero",
@@ -832,8 +1219,8 @@
         {
           "id": "otros-encadenados",
           "type": "warden",
-          "x": 530,
-          "y": 560,
+          "x": 590,
+          "y": 832,
           "label": "Los otros prisioneros",
           "integrated": false,
           "behavior": "hablar-otros",
@@ -846,8 +1233,8 @@
         {
           "id": "cadenas-prisionero",
           "type": "chains",
-          "x": 315,
-          "y": 560,
+          "x": 430,
+          "y": 832,
           "label": "Abrir las cadenas",
           "integrated": true,
           "behavior": "liberar-cadenas",
@@ -855,38 +1242,148 @@
             "excludes": [
               "prisionero_liberado"
             ]
-          },
-          "hotspot": {
-            "x": 285,
-            "y": 530,
-            "w": 56,
-            "h": 90
           }
         },
         {
           "id": "pared-proyecciones",
           "type": "shadows",
-          "x": 1020,
-          "y": 560,
+          "x": 780,
+          "y": 650,
           "label": "Examinar la pared de sombras",
           "integrated": true,
-          "behavior": "mirar-pared",
-          "hotspot": {
-            "x": 1020,
-            "y": 460,
-            "w": 360,
-            "h": 300
-          }
+          "behavior": "mirar-pared"
+        },
+        {
+          "id": "otros-encadenados-2",
+          "type": "warden",
+          "x": 750,
+          "y": 832,
+          "label": "Los otros prisioneros",
+          "integrated": false,
+          "behavior": "hablar-otros",
+          "characterId": "otro-prisionero",
+          "instanceId": "otros-encadenados-2",
+          "asset": "character-otro-prisionero-sprite",
+          "spriteId": "prisoner-bound-back",
+          "lockFacing": true
+        },
+        {
+          "id": "otros-encadenados-3",
+          "type": "warden",
+          "x": 910,
+          "y": 832,
+          "label": "Los otros prisioneros",
+          "integrated": false,
+          "behavior": "hablar-otros",
+          "characterId": "otro-prisionero",
+          "instanceId": "otros-encadenados-3",
+          "asset": "character-otro-prisionero-sprite",
+          "spriteId": "prisoner-bound-back",
+          "lockFacing": true
+        },
+        {
+          "id": "kenney-coin-prisioneros-1",
+          "type": "scroll",
+          "x": 246.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-prisioneros-1",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-prisioneros-2",
+          "type": "scroll",
+          "x": 1066.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-prisioneros-2",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-prisioneros-3",
+          "type": "scroll",
+          "x": 1166.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-prisioneros-3",
+          "collectOnTouch": true
         }
       ],
       "regions": [
         {
-          "id": "floor",
-          "type": "floor",
-          "x": 0,
-          "y": 560,
+          "id": "solid-0",
+          "type": "solid",
+          "x": 0.0,
+          "y": 0.0,
           "w": 1280,
-          "h": 35
+          "h": 256
+        },
+        {
+          "id": "solid-1",
+          "type": "solid",
+          "x": 520.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-2",
+          "type": "solid",
+          "x": 968.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-3",
+          "type": "solid",
+          "x": 0.0,
+          "y": 256.0,
+          "w": 256,
+          "h": 192
+        },
+        {
+          "id": "solid-4",
+          "type": "solid",
+          "x": 1024.0,
+          "y": 256.0,
+          "w": 256,
+          "h": 64
+        },
+        {
+          "id": "solid-5",
+          "type": "solid",
+          "x": 1152.0,
+          "y": 320.0,
+          "w": 128,
+          "h": 192
+        },
+        {
+          "id": "solid-6",
+          "type": "solid",
+          "x": 0.0,
+          "y": 448.0,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "id": "solid-7",
+          "type": "solid",
+          "x": 72.0,
+          "y": 572.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-8",
+          "type": "solid",
+          "x": 0.0,
+          "y": 832.0,
+          "w": 1280,
+          "h": 320
         }
       ],
       "lighting": {
@@ -915,7 +1412,34 @@
             "regreso_caverna_completado"
           ]
         }
-      ]
+      ],
+      "height": 1152,
+      "tilemap": {
+        "src": "maps/plato/prisioneros.tmj",
+        "assets": [
+          "map-070174340ae4663ef638",
+          "map-276e9977d5ddbd2ac1fe",
+          "map-4094530b500bd2c3d7f7",
+          "map-4aeb161ed2cfb87a52af",
+          "map-abc2ed5fb32d153560da",
+          "map-b82dfd051b656861716b",
+          "map-d57d8b4dd95925a2a63d",
+          "map-d9f7523736b7b28fbf5c",
+          "map-e6ede2e9dbd6beec89b2",
+          "map-eb5739c64f44c8a741c9",
+          "map-edc38726153392a10c0d",
+          "map-f093240a8d4bf65cdde3",
+          "map-f3ff398c6f4a5a92c17d",
+          "map-f46025c057334e49d39b"
+        ],
+        "actorHeight": 118,
+        "jumpHeight": 300,
+        "airTime": 0.8,
+        "maxFall": 1800,
+        "speed": 280,
+        "revision": "kenney-original-1",
+        "cameraMinY": 0
+      }
     },
     "fuego": {
       "viewport": {
@@ -927,17 +1451,17 @@
       "subtitle": "Aventura de la caverna · adaptación narrativa",
       "background": "gdevelop-caverna-fuego",
       "width": 1280,
-      "floor": 560,
+      "floor": 832,
       "spawn": {
-        "x": 160,
-        "y": 560
+        "x": 96,
+        "y": 832
       },
       "items": [
         {
           "id": "fuego-prisioneros",
           "type": "door",
-          "x": 55,
-          "y": 560,
+          "x": 48,
+          "y": 832.0,
           "label": "Regresar con los prisioneros",
           "integrated": true,
           "behavior": "fuego-prisioneros",
@@ -946,39 +1470,127 @@
         {
           "id": "fuego-ascenso",
           "type": "door",
-          "x": 1226,
-          "y": 554,
+          "x": 1232,
+          "y": 832.0,
           "label": "Arco hacia el ascenso",
           "integrated": true,
           "behavior": "fuego-ascenso",
-          "hotspot": {
-            "x": 1226,
-            "y": 424,
-            "w": 160,
-            "h": 250
-          },
           "tooltip": "Este arco conduce al camino del ascenso. Puedes cruzarlo cuando el prisionero esté liberado.",
           "passage": "right"
+        },
+        {
+          "id": "kenney-coin-fuego-1",
+          "type": "scroll",
+          "x": 276.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-fuego-1",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-fuego-2",
+          "type": "scroll",
+          "x": 436.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-fuego-2",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-fuego-3",
+          "type": "scroll",
+          "x": 666.0,
+          "y": 802.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-fuego-3",
+          "collectOnTouch": true
         }
       ],
       "regions": [
         {
-          "id": "floor",
-          "type": "floor",
-          "x": 0,
-          "y": 560,
+          "id": "solid-0",
+          "type": "solid",
+          "x": 0.0,
+          "y": 0.0,
           "w": 1280,
-          "h": 35
+          "h": 256
+        },
+        {
+          "id": "solid-1",
+          "type": "solid",
+          "x": 520.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-2",
+          "type": "solid",
+          "x": 968.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-3",
+          "type": "solid",
+          "x": 0.0,
+          "y": 256.0,
+          "w": 256,
+          "h": 192
+        },
+        {
+          "id": "solid-4",
+          "type": "solid",
+          "x": 1024.0,
+          "y": 256.0,
+          "w": 256,
+          "h": 64
+        },
+        {
+          "id": "solid-5",
+          "type": "solid",
+          "x": 1152.0,
+          "y": 320.0,
+          "w": 128,
+          "h": 192
+        },
+        {
+          "id": "solid-6",
+          "type": "solid",
+          "x": 0.0,
+          "y": 448.0,
+          "w": 128,
+          "h": 128
+        },
+        {
+          "id": "solid-7",
+          "type": "solid",
+          "x": 72.0,
+          "y": 572.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-8",
+          "type": "solid",
+          "x": 0.0,
+          "y": 832.0,
+          "w": 1280,
+          "h": 320
         }
       ],
       "lighting": {
-        "darkness": 0.5,
+        "darkness": 0.12,
         "lampFlag": "lampara_encendida",
         "lights": [
           {
-            "x": 310,
-            "y": 330,
-            "radius": 450
+            "x": 955,
+            "y": 725,
+            "radius": 630
           }
         ]
       },
@@ -988,20 +1600,20 @@
           "id": "caverna-encapuchado",
           "name": "Encapuchado",
           "asset": "warden",
-          "x": 465,
-          "y": 560,
-          "scale": 1,
+          "x": 1083,
+          "y": 832,
+          "scale": 0.75,
           "grounded": true,
           "hp": 3,
           "speed": 45,
           "behavior": "static",
           "zone": {
-            "min": 420,
-            "max": 850
+            "min": 820,
+            "max": 1230
           },
           "hitbox": {
-            "width": 64,
-            "height": 138
+            "width": 60,
+            "height": 114
           },
           "triggerRadius": 120,
           "requires": [],
@@ -1009,8 +1621,8 @@
           "afterDialogue": "encapuchado-victoria",
           "victoryFlag": "encapuchado_vencido",
           "checkpoint": {
-            "x": 170,
-            "y": 560
+            "x": 96,
+            "y": 832
           },
           "attack": {
             "type": "projectile",
@@ -1045,7 +1657,39 @@
             ]
           }
         }
-      ]
+      ],
+      "height": 1152,
+      "tilemap": {
+        "src": "maps/plato/fuego.tmj",
+        "assets": [
+          "map-070174340ae4663ef638",
+          "map-276e9977d5ddbd2ac1fe",
+          "map-4094530b500bd2c3d7f7",
+          "map-42076a27d65186b2bdfc",
+          "map-4aeb161ed2cfb87a52af",
+          "map-6f03a7b281c1d3abcbe3",
+          "map-78edcdd0b12398bd5e44",
+          "map-abc2ed5fb32d153560da",
+          "map-b82dfd051b656861716b",
+          "map-cfba129dbc273a1ffaf8",
+          "map-d57d8b4dd95925a2a63d",
+          "map-d9f7523736b7b28fbf5c",
+          "map-e6ede2e9dbd6beec89b2",
+          "map-e9b65e23cb3bd93cdcb2",
+          "map-eb5739c64f44c8a741c9",
+          "map-edc38726153392a10c0d",
+          "map-f093240a8d4bf65cdde3",
+          "map-f3ff398c6f4a5a92c17d",
+          "map-f46025c057334e49d39b"
+        ],
+        "actorHeight": 118,
+        "jumpHeight": 300,
+        "airTime": 0.8,
+        "maxFall": 1800,
+        "speed": 280,
+        "revision": "kenney-original-1",
+        "cameraMinY": 0
+      }
     },
     "ascenso": {
       "viewport": {
@@ -1056,18 +1700,18 @@
       "name": "D · Camino del ascenso",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
       "background": "gdevelop-caverna-ascenso",
-      "width": 1280,
-      "floor": 560,
+      "width": 2560,
+      "floor": 1344,
       "spawn": {
-        "x": 100,
-        "y": 560
+        "x": 128,
+        "y": 1344
       },
       "items": [
         {
           "id": "ascenso-prisioneros",
           "type": "door",
-          "x": 80,
-          "y": 490,
+          "x": 48,
+          "y": 1344.0,
           "label": "Regresar a la sala de los prisioneros",
           "integrated": true,
           "behavior": "ascenso-prisioneros",
@@ -1076,97 +1720,292 @@
         {
           "id": "ascenso-salida",
           "type": "door",
-          "x": 1141,
-          "y": 196,
+          "x": 2512,
+          "y": 448.0,
           "label": "Alcanzar la salida luminosa",
           "integrated": true,
           "behavior": "ascenso-salida",
-          "hotspot": {
-            "x": 1141,
-            "y": 196,
-            "w": 160,
-            "h": 180
-          },
           "passage": "right"
         },
         {
-          "id": "paso-piedra-visible",
-          "type": "vase",
-          "x": 550,
-          "y": 219,
-          "label": "Paso de piedra del ascenso",
-          "integrated": false,
-          "asset": "bridge",
-          "rotation": -55
+          "id": "kenney-coin-ascenso-1",
+          "type": "scroll",
+          "x": 486.0,
+          "y": 1172.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-1",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-ascenso-2",
+          "type": "scroll",
+          "x": 806.0,
+          "y": 1042.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-2",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-ascenso-3",
+          "type": "scroll",
+          "x": 1126.0,
+          "y": 912.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-3",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-ascenso-4",
+          "type": "scroll",
+          "x": 1446.0,
+          "y": 782.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-4",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-ascenso-5",
+          "type": "scroll",
+          "x": 1766.0,
+          "y": 657.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-5",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-ascenso-6",
+          "type": "scroll",
+          "x": 2086.0,
+          "y": 532.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-ascenso-6",
+          "collectOnTouch": true
         }
       ],
       "regions": [
         {
-          "id": "bajo",
-          "type": "floor",
-          "x": 0,
-          "y": 560,
-          "w": 165,
-          "h": 30
-        },
-        {
-          "id": "escalera-pintada",
-          "type": "stairs",
-          "x": 227,
-          "y": 400,
-          "w": 243,
-          "h": 160,
-          "bottom": 560
-        },
-        {
-          "id": "descanso",
-          "type": "floor",
-          "x": 470,
-          "y": 400,
-          "w": 295,
-          "h": 22
-        },
-        {
-          "id": "paso-piedra",
-          "type": "stairs",
-          "x": 765,
-          "y": 210,
-          "w": 219,
-          "h": 190,
-          "bottom": 400
-        },
-        {
-          "id": "alto",
-          "type": "floor",
-          "x": 984,
-          "y": 210,
-          "w": 291,
-          "h": 380
-        },
-        {
-          "id": "limite-roca",
+          "id": "solid-0",
           "type": "solid",
-          "x": 980,
-          "y": 280,
-          "w": 300,
-          "h": 440
+          "x": 0.0,
+          "y": 0.0,
+          "w": 2048,
+          "h": 256
         },
         {
-          "id": "zone_1795397708870",
+          "id": "solid-1",
+          "type": "solid",
+          "x": 2304.0,
+          "y": 0.0,
+          "w": 256,
+          "h": 128
+        },
+        {
+          "id": "solid-2",
+          "type": "solid",
+          "x": 1416.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-3",
+          "type": "solid",
+          "x": 1864.0,
+          "y": 252.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-4",
+          "type": "solid",
+          "x": 0.0,
+          "y": 256.0,
+          "w": 1408,
+          "h": 128
+        },
+        {
+          "id": "solid-5",
+          "type": "solid",
+          "x": 968.0,
+          "y": 380.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-6",
+          "type": "solid",
+          "x": 0.0,
+          "y": 384.0,
+          "w": 768,
+          "h": 128
+        },
+        {
+          "id": "solid-7",
+          "type": "solid",
+          "x": 2304.0,
+          "y": 448.0,
+          "w": 256,
+          "h": 1024
+        },
+        {
+          "id": "solid-8",
+          "type": "solid",
+          "x": 520.0,
+          "y": 508.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-9",
+          "type": "solid",
+          "x": 0.0,
+          "y": 512.0,
+          "w": 384,
+          "h": 256
+        },
+        {
+          "id": "solid-10",
+          "type": "solid",
+          "x": 72.0,
+          "y": 764.0,
+          "w": 48,
+          "h": 60
+        },
+        {
+          "id": "solid-11",
+          "type": "solid",
+          "x": 0.0,
+          "y": 1344.0,
+          "w": 256,
+          "h": 128
+        },
+        {
+          "id": "solid-12",
+          "type": "solid",
+          "x": 0.0,
+          "y": 1472.0,
+          "w": 2560,
+          "h": 64
+        },
+        {
+          "id": "floor-0",
           "type": "floor",
-          "x": 589,
-          "y": 396,
-          "w": 12,
-          "h": 12
+          "x": 1984.0,
+          "y": 562.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-1",
+          "type": "floor",
+          "x": 1664.0,
+          "y": 690.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-2",
+          "type": "floor",
+          "x": 1344.0,
+          "y": 818.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-3",
+          "type": "floor",
+          "x": 1024.0,
+          "y": 946.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-4",
+          "type": "floor",
+          "x": 1792.0,
+          "y": 946.0,
+          "w": 128,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-5",
+          "type": "floor",
+          "x": 704.0,
+          "y": 1074.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-6",
+          "type": "floor",
+          "x": 384.0,
+          "y": 1202.0,
+          "w": 192,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "floor-7",
+          "type": "floor",
+          "x": 1088.0,
+          "y": 1202.0,
+          "w": 128,
+          "h": 12,
+          "oneWay": true
+        },
+        {
+          "id": "hazard-0",
+          "type": "event",
+          "x": 586.24,
+          "y": 1405.44,
+          "w": 107.52,
+          "h": 64.0,
+          "hazard": true
+        },
+        {
+          "id": "hazard-1",
+          "type": "event",
+          "x": 1098.24,
+          "y": 1405.44,
+          "w": 107.52,
+          "h": 64.0,
+          "hazard": true
+        },
+        {
+          "id": "hazard-2",
+          "type": "event",
+          "x": 1674.24,
+          "y": 1405.44,
+          "w": 107.52,
+          "h": 64.0,
+          "hazard": true
+        },
+        {
+          "id": "hazard-3",
+          "type": "event",
+          "x": 2122.24,
+          "y": 1405.44,
+          "w": 107.52,
+          "h": 64.0,
+          "hazard": true
         }
       ],
       "lighting": {
-        "darkness": 0.48,
+        "darkness": 0.12,
         "lampFlag": "lampara_encendida",
-        "fadeTo": {
-          "x": 1200,
-          "darkness": 0.08
-        }
+        "lights": []
       },
       "events": [
         {
@@ -1181,7 +2020,35 @@
             "primer_ascenso_completado"
           ]
         }
-      ]
+      ],
+      "height": 1536,
+      "tilemap": {
+        "src": "maps/plato/ascenso.tmj",
+        "assets": [
+          "map-276e9977d5ddbd2ac1fe",
+          "map-4094530b500bd2c3d7f7",
+          "map-457eede1d55c68710ce7",
+          "map-4aeb161ed2cfb87a52af",
+          "map-4fa57ae6e7568eb7dd82",
+          "map-7b6b1c9f021a3f350426",
+          "map-85aa3aaeb9bb0c1ac42c",
+          "map-abc2ed5fb32d153560da",
+          "map-b82dfd051b656861716b",
+          "map-d9f7523736b7b28fbf5c",
+          "map-e6ede2e9dbd6beec89b2",
+          "map-eb5739c64f44c8a741c9",
+          "map-edc38726153392a10c0d",
+          "map-f3ff398c6f4a5a92c17d",
+          "map-f46025c057334e49d39b"
+        ],
+        "actorHeight": 118,
+        "jumpHeight": 300,
+        "airTime": 0.8,
+        "maxFall": 1800,
+        "speed": 280,
+        "revision": "kenney-original-1",
+        "cameraMinY": -112.0
+      }
     },
     "salida": {
       "viewport": {
@@ -1192,18 +2059,18 @@
       "name": "E · Salida luminosa",
       "subtitle": "Aventura de la caverna · adaptación narrativa",
       "background": "gdevelop-caverna-salida",
-      "width": 1280,
-      "floor": 560,
+      "width": 2560,
+      "floor": 448,
       "spawn": {
-        "x": 160,
-        "y": 560
+        "x": 96,
+        "y": 448
       },
       "items": [
         {
           "id": "salida-ascenso",
           "type": "door",
-          "x": 55,
-          "y": 560,
+          "x": 48,
+          "y": 448.0,
           "label": "Volver por el ascenso",
           "integrated": true,
           "behavior": "salida-ascenso",
@@ -1212,8 +2079,8 @@
         {
           "id": "salida-planeta",
           "type": "door",
-          "x": 1190,
-          "y": 560,
+          "x": 2240,
+          "y": 384,
           "label": "Salir de la caverna al planeta",
           "integrated": false,
           "behavior": "salida-planeta",
@@ -1223,8 +2090,8 @@
         {
           "id": "platon-salida",
           "type": "plato",
-          "x": 1030,
-          "y": 560,
+          "x": 1800,
+          "y": 384,
           "label": "Platón a la salida",
           "integrated": false,
           "behavior": "mentor",
@@ -1240,8 +2107,8 @@
         {
           "id": "prisionero-libre-salida",
           "type": "prisoner",
-          "x": 920,
-          "y": 560,
+          "x": 1660,
+          "y": 384,
           "label": "El prisionero en libertad",
           "characterId": "prisionero",
           "instanceId": "prisionero-libre-salida",
@@ -1254,16 +2121,83 @@
             ]
           },
           "asset": "prisoner"
+        },
+        {
+          "id": "kenney-coin-salida-1",
+          "type": "scroll",
+          "x": 296.0,
+          "y": 417.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-salida-1",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-salida-2",
+          "type": "scroll",
+          "x": 656.0,
+          "y": 417.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-salida-2",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-salida-3",
+          "type": "scroll",
+          "x": 1056.0,
+          "y": 417.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-salida-3",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-salida-4",
+          "type": "scroll",
+          "x": 1476.0,
+          "y": 352.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-salida-4",
+          "collectOnTouch": true
+        },
+        {
+          "id": "kenney-coin-salida-5",
+          "type": "scroll",
+          "x": 1986.0,
+          "y": 352.0,
+          "asset": "kenney-coin",
+          "label": "Moneda de exploración",
+          "behavior": "kenney-coin-salida-5",
+          "collectOnTouch": true
         }
       ],
       "regions": [
         {
-          "id": "floor",
-          "type": "floor",
-          "x": 0,
-          "y": 560,
-          "w": 1280,
-          "h": 35
+          "id": "solid-0",
+          "type": "solid",
+          "x": 896.0,
+          "y": 384.0,
+          "w": 1664,
+          "h": 64
+        },
+        {
+          "id": "solid-1",
+          "type": "solid",
+          "x": 0.0,
+          "y": 448.0,
+          "w": 2560,
+          "h": 704
+        },
+        {
+          "id": "rampa-exterior",
+          "type": "stairs",
+          "x": 832.0,
+          "y": 448.0,
+          "w": 64,
+          "h": 64,
+          "bottom": 384.0
         }
       ],
       "lighting": {
@@ -1295,7 +2229,30 @@
             "aventura_platon_completada"
           ]
         }
-      ]
+      ],
+      "height": 1152,
+      "tilemap": {
+        "src": "maps/plato/salida.tmj",
+        "assets": [
+          "map-36c7e5820a70d1022b38",
+          "map-4094530b500bd2c3d7f7",
+          "map-55ccb7de46809cdc96ea",
+          "map-9d50bfd0caa52ca46382",
+          "map-a4a045359d0f89b48776",
+          "map-c3edc09ffe6a2883fb2b",
+          "map-d3e3e6cfa8dd3840d318",
+          "map-d9f7523736b7b28fbf5c",
+          "map-e6ede2e9dbd6beec89b2",
+          "map-edc38726153392a10c0d"
+        ],
+        "actorHeight": 118,
+        "jumpHeight": 300,
+        "airTime": 0.8,
+        "maxFall": 1800,
+        "speed": 280,
+        "revision": "kenney-original-1",
+        "cameraMinY": -176
+      }
     },
     "agora": {
       "viewport": {
@@ -1571,10 +2528,9 @@
           ]
         }
       ],
-      "blockedText": "Necesitas encontrar la linterna en este primer recinto y volver a conversar con Platón antes de seguir hacia los prisioneros.",
+      "blockedText": "Recoge la linterna en este recinto y enciéndela con L o desde Inventario para continuar.",
       "requires": [
-        "lampara_encendida",
-        "caverna_acceso_autorizado"
+        "lampara_encendida"
       ]
     },
     "encender-lampara": {
@@ -1786,6 +2742,195 @@
               "lampara_encendida"
             ]
           }
+        }
+      ]
+    },
+    "kenney-coin-entrada-1": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-entrada-2": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-entrada-3": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-entrada-4": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-prisioneros-1": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-prisioneros-2": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-prisioneros-3": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-fuego-1": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-fuego-2": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-fuego-3": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-1": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-2": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-3": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-4": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-5": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-ascenso-6": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-salida-1": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-salida-2": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-salida-3": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-salida-4": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
+        }
+      ]
+    },
+    "kenney-coin-salida-5": {
+      "actions": [
+        {
+          "type": "collect",
+          "item": "moneda-kenney",
+          "text": "Moneda recogida."
         }
       ]
     }
@@ -2899,7 +4044,7 @@
     {
       "flag": "caverna_acceso_autorizado",
       "title": "Una luz en la oscuridad",
-      "goal": "Busca la linterna en el primer escenario de la caverna y regresa con Platón.",
+      "goal": "Encuentra la linterna en el primer recinto, enciéndela y sigue hacia los prisioneros.",
       "requires": [
         "busqueda_linterna_iniciada"
       ],
@@ -2915,10 +4060,10 @@
         },
         {
           "id": "regresar-platon",
-          "title": "Regresa con Platón",
-          "goal": "Vuelve a la superficie y conversa con Platón junto a la entrada.",
+          "title": "Enciende y continúa",
+          "goal": "Enciende la linterna y avanza a la sala de los prisioneros.",
           "completeWhen": [
-            "permiso_platon"
+            "linterna_utilizada"
           ],
           "item": "linterna-sofia"
         }
@@ -3111,6 +4256,13 @@
       "missions": [
         "prisionero_liberado"
       ]
+    },
+    "moneda-kenney": {
+      "name": "Monedas de exploración",
+      "asset": "kenney-coin",
+      "description": "Monedas encontradas al recorrer las habitaciones.",
+      "category": "coleccion",
+      "functionality": "Recuerdo de exploración; no sustituye los objetivos de aprendizaje."
     }
   },
   "mechanics": {

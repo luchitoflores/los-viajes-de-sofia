@@ -46,6 +46,12 @@
     {
       "id": "kenney",
       "entry": "public/lab/gdevelop/kenney-5-niveles.json"
+    },
+    {
+      "id": "mapas-phaser",
+      "entry": "index.html",
+      "route": "#/edicion?world=plato&scene=entrada",
+      "mode": "Probar escena, sin progreso real"
     }
   ],
   "content": {

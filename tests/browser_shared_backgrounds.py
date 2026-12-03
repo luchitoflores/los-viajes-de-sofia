@@ -11,7 +11,7 @@ with sync_playwright() as p:
   print('Probando '+room,flush=True)
   page.goto(os.environ.get('SOFIA_URL','http://127.0.0.1:4173/').rstrip('/')+'/#/edicion?world=plato&scene='+room,wait_until='domcontentloaded',timeout=45000)
   page.on('console',lambda m: print(m.text,flush=True) if m.type=='error' else None)
-  page.wait_for_function("id=>{const s=window.__sofiaGame?.scene.getScene('World');return s?.sys.isActive()&&s.backgroundView?.texture.key.includes('gdevelop-caverna-'+id)}",arg=room,timeout=45000)
+  page.wait_for_function("id=>{const s=window.__sofiaGame?.scene.getScene('World');return s?.sys.isActive()&&s.dataDef?.tilemap?.src.endsWith('/'+id+'.tmj')&&s.player?.active}",arg=room,timeout=45000)
   report[room]=page.evaluate("(()=>{const s=window.__sofiaGame.scene.getScene('World');return {background:s.backgroundView.texture.key,floor:s.dataDef.floor,playerY:s.player.y}})()")
   page.screenshot(path='captures/phaser-compartido-'+room+'.png')
  page.set_viewport_size({'width':932,'height':430});page.wait_for_timeout(500)

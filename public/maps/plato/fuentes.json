@@ -1,0 +1,183 @@
+{
+  "project": "propuesta-platon-parallax.json",
+  "sha256": "36f3595b84d158c88e5ae5ad7002e221568ec111786215806abbd1451b32f6bd",
+  "scenes": {
+    "entrada": {
+      "sourceScene": "Propuesta_Platon_A_Pozo",
+      "instances": 596,
+      "regions": 18,
+      "coins": 4
+    },
+    "prisioneros": {
+      "sourceScene": "Propuesta_Platon_B_Prisioneros",
+      "instances": 262,
+      "regions": 9,
+      "coins": 3
+    },
+    "fuego": {
+      "sourceScene": "Propuesta_Platon_C_Proyecciones",
+      "instances": 260,
+      "regions": 9,
+      "coins": 3
+    },
+    "ascenso": {
+      "sourceScene": "Propuesta_Platon_D_Escalada",
+      "instances": 423,
+      "regions": 25,
+      "coins": 6
+    },
+    "salida": {
+      "sourceScene": "Propuesta_Platon_E_Exterior",
+      "instances": 518,
+      "regions": 3,
+      "coins": 5
+    }
+  },
+  "assets": {
+    "map-abc2ed5fb32d153560da": {
+      "source": "assets/propuesta-platon-v2/cueva-capa-7.png",
+      "sha256": "abc2ed5fb32d153560da1f5e808d99fdc9c132d72048250a2390d92c261a6006",
+      "file": "assets/maps/plato/abc2ed5fb32d153560da.png"
+    },
+    "map-eb5739c64f44c8a741c9": {
+      "source": "assets/propuesta-platon-v2/cueva-capa-6.png",
+      "sha256": "eb5739c64f44c8a741c970f9ff93f3534287edf9c3843e0f16248ad43effaeb7",
+      "file": "assets/maps/plato/eb5739c64f44c8a741c9.png"
+    },
+    "map-f46025c057334e49d39b": {
+      "source": "assets/propuesta-platon-v2/cueva-capa-5.png",
+      "sha256": "f46025c057334e49d39b51c70cb4aec3d5c3769323834135aeff446c3c7d9aa0",
+      "file": "assets/maps/plato/f46025c057334e49d39b.png"
+    },
+    "map-f3ff398c6f4a5a92c17d": {
+      "source": "assets/propuesta-platon-v2/cueva-capa-3.png",
+      "sha256": "f3ff398c6f4a5a92c17d689a0c642ef89a7d2291a7aa3ffc6da1c09c93752748",
+      "file": "assets/maps/plato/f3ff398c6f4a5a92c17d.png"
+    },
+    "map-d9f7523736b7b28fbf5c": {
+      "source": "assets/kenney/tiles/terrain_stone_block_center.png",
+      "sha256": "d9f7523736b7b28fbf5c3e9d6694a8585ca4d443c4050fee89de85ccebade222",
+      "file": "assets/maps/plato/d9f7523736b7b28fbf5c.png"
+    },
+    "map-4aeb161ed2cfb87a52af": {
+      "source": "assets/propuesta-platon-v2/stoneCaveTop.png",
+      "sha256": "4aeb161ed2cfb87a52afbcd63da050b15b32521ddf40196ffc3b74bb0cb39cd6",
+      "file": "assets/maps/plato/4aeb161ed2cfb87a52af.png"
+    },
+    "map-276e9977d5ddbd2ac1fe": {
+      "source": "assets/propuesta-platon-v2/stoneCaveSpikeTop.png",
+      "sha256": "276e9977d5ddbd2ac1fe3e40db48e7df239e448bb08a05cdfb23a64434321cc7",
+      "file": "assets/maps/plato/276e9977d5ddbd2ac1fe.png"
+    },
+    "map-e6ede2e9dbd6beec89b2": {
+      "source": "assets/kenney/tiles/terrain_stone_block_top.png",
+      "sha256": "e6ede2e9dbd6beec89b2b4fc13f798183ad002e1c8a1eb6692192bcd5a161101",
+      "file": "assets/maps/plato/e6ede2e9dbd6beec89b2.png"
+    },
+    "map-7b6b1c9f021a3f350426": {
+      "source": "assets/kenney/tiles/terrain_stone_horizontal_left.png",
+      "sha256": "7b6b1c9f021a3f350426f1aa43c239bd7f5db4cf535af3da15579886d3b6f0e4",
+      "file": "assets/maps/plato/7b6b1c9f021a3f350426.png"
+    },
+    "map-85aa3aaeb9bb0c1ac42c": {
+      "source": "assets/kenney/tiles/terrain_stone_horizontal_middle.png",
+      "sha256": "85aa3aaeb9bb0c1ac42c07a72066eb0e8bf3edec589dcabd6ae1ae6bf2678a00",
+      "file": "assets/maps/plato/85aa3aaeb9bb0c1ac42c.png"
+    },
+    "map-457eede1d55c68710ce7": {
+      "source": "assets/kenney/tiles/terrain_stone_horizontal_right.png",
+      "sha256": "457eede1d55c68710ce7c0076707ed165d51191a5cd615f691e9ef30cc08f25d",
+      "file": "assets/maps/plato/457eede1d55c68710ce7.png"
+    },
+    "map-4fa57ae6e7568eb7dd82": {
+      "source": "assets/kenney-trampas/pinchos-metal-puntiagudos.png",
+      "sha256": "4fa57ae6e7568eb7dd82fff638fa3a4797fc36a0abaa47639abccd9acad3688c",
+      "file": "assets/maps/plato/4fa57ae6e7568eb7dd82.png"
+    },
+    "map-b82dfd051b656861716b": {
+      "source": "assets/propuesta-platon-v2/cristales-grupo-v1.png",
+      "sha256": "b82dfd051b656861716be169b523d3c2ed734bb40f2c60c84acbf29f39538b7a",
+      "file": "assets/maps/plato/b82dfd051b656861716b.png"
+    },
+    "map-edc38726153392a10c0d": {
+      "source": "assets/kenney/tiles/coin_gold.png",
+      "sha256": "edc38726153392a10c0ddd73a72aeef91bf41baf9b697fd334eb43f9ed12b56c",
+      "file": "assets/maps/plato/edc38726153392a10c0d.png"
+    },
+    "map-4094530b500bd2c3d7f7": {
+      "source": "assets/kenney/tiles/coin_gold_side.png",
+      "sha256": "4094530b500bd2c3d7f7a22ca05688ef99ff19b4a2b081928782ad9ff5a2cb53",
+      "file": "assets/maps/plato/4094530b500bd2c3d7f7.png"
+    },
+    "map-f093240a8d4bf65cdde3": {
+      "source": "assets/caverna-luz-v1/caballo-palo.png",
+      "sha256": "f093240a8d4bf65cdde3cb660e13550a0db4aad7bc6d0d9b225714779258ff54",
+      "file": "assets/maps/plato/f093240a8d4bf65cdde3.png"
+    },
+    "map-d57d8b4dd95925a2a63d": {
+      "source": "assets/caverna-luz-v1/cantaro-palo.png",
+      "sha256": "d57d8b4dd95925a2a63df2c83912d8e1fc895da7f9b0b1004e63ae23d79ed905",
+      "file": "assets/maps/plato/d57d8b4dd95925a2a63d.png"
+    },
+    "map-070174340ae4663ef638": {
+      "source": "assets/caverna-luz-v1/soldado-palo-v2.png",
+      "sha256": "070174340ae4663ef638816be215a1e1de45006d64379db5edd367a183a26ab4",
+      "file": "assets/maps/plato/070174340ae4663ef638.png"
+    },
+    "map-e9b65e23cb3bd93cdcb2": {
+      "source": "assets/caverna-luz-v1/fuego-0.png",
+      "sha256": "e9b65e23cb3bd93cdcb2f90079970bb3495317b1259945de5c242178237de48e",
+      "file": "assets/maps/plato/e9b65e23cb3bd93cdcb2.png"
+    },
+    "map-78edcdd0b12398bd5e44": {
+      "source": "assets/caverna-luz-v1/fuego-1.png",
+      "sha256": "78edcdd0b12398bd5e4444a9a4793b8da423e827c71767fb1b640b8fe06eacc0",
+      "file": "assets/maps/plato/78edcdd0b12398bd5e44.png"
+    },
+    "map-6f03a7b281c1d3abcbe3": {
+      "source": "assets/caverna-luz-v1/fuego-2.png",
+      "sha256": "6f03a7b281c1d3abcbe37f96918642a8b6c0383e3164b25b15d337644cee8b2d",
+      "file": "assets/maps/plato/6f03a7b281c1d3abcbe3.png"
+    },
+    "map-42076a27d65186b2bdfc": {
+      "source": "assets/caverna-luz-v1/fuego-3.png",
+      "sha256": "42076a27d65186b2bdfc67cf1cae054a5963e1bbaf524c96335116640eb86229",
+      "file": "assets/maps/plato/42076a27d65186b2bdfc.png"
+    },
+    "map-cfba129dbc273a1ffaf8": {
+      "source": "assets/propuesta-platon-v2/halo.png",
+      "sha256": "cfba129dbc273a1ffaf84d17ada5776b87eb98b43b87ecc7443a6bbf6f1d74f7",
+      "file": "assets/maps/plato/cfba129dbc273a1ffaf8.png"
+    },
+    "map-55ccb7de46809cdc96ea": {
+      "source": "assets/kenney/bg/background_solid_sky.png",
+      "sha256": "55ccb7de46809cdc96ea4453884c4fff29beaf21f8283e11339e406c88d3f5db",
+      "file": "assets/maps/plato/55ccb7de46809cdc96ea.png"
+    },
+    "map-c3edc09ffe6a2883fb2b": {
+      "source": "assets/kenney/bg/background_clouds.png",
+      "sha256": "c3edc09ffe6a2883fb2bdb3984e34d1d69ddcdc7f5253711b20c1ac4630551c3",
+      "file": "assets/maps/plato/c3edc09ffe6a2883fb2b.png"
+    },
+    "map-36c7e5820a70d1022b38": {
+      "source": "assets/propuesta-platon-v2/terrain_stone_ramp_short_b.png",
+      "sha256": "36c7e5820a70d1022b38b7c70f2fd539646649a440862b16cc9defdf249f1ff6",
+      "file": "assets/maps/plato/36c7e5820a70d1022b38.png"
+    },
+    "map-a4a045359d0f89b48776": {
+      "source": "assets/propuesta-platon-v2/pointy_mountains.png",
+      "sha256": "a4a045359d0f89b487760af1b9f56c8a1df1cb596108911ee9dcbf0cdfc8d6c5",
+      "file": "assets/maps/plato/a4a045359d0f89b48776.png"
+    },
+    "map-d3e3e6cfa8dd3840d318": {
+      "source": "assets/propuesta-platon-v2/treePine.png",
+      "sha256": "d3e3e6cfa8dd3840d3185d5068a448352379f2c325485544df023cfea837c6ce",
+      "file": "assets/maps/plato/d3e3e6cfa8dd3840d318.png"
+    },
+    "map-9d50bfd0caa52ca46382": {
+      "source": "assets/propuesta-platon-v2/templo-atenea-marmol-v2.png",
+      "sha256": "9d50bfd0caa52ca463821f20c893d08b62a6d85d76306eeaad726902603b48ce",
+      "file": "assets/maps/plato/9d50bfd0caa52ca46382.png"
+    }
+  }
+}

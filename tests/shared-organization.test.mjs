@@ -12,8 +12,8 @@ test('La ruta compatible conserva la misma implementación compartida',()=>{
   assert.doesNotMatch(text,/from ['"](?:phaser|.*src\/engine)/);
  }
 });
-test('Los cinco fondos compartidos conservan geometría y fuentes comprobables',()=>{
- const w=JSON.parse(fs.readFileSync('public/worlds/plato.json','utf8'));
+test('La variante de rampas respaldada conserva geometría y fuentes comprobables',()=>{
+ const w=JSON.parse(fs.readFileSync('art-source/variantes/platon-rampas-2026-12-02/plato.json','utf8'));
  const m=JSON.parse(fs.readFileSync('public/assets/compartidos/platon/fuentes.json','utf8'));
  for(const [id,room] of Object.entries(m.rooms)){
   const r=w.interiors[id];assert.deepEqual(r.regions,room.regions);assert.equal(r.floor,room.floor);

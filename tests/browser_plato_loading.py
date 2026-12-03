@@ -17,7 +17,7 @@ with sync_playwright() as pw:
  requests.clear();start=time.monotonic();page.reload(wait_until='domcontentloaded',timeout=120000)
  for room in ['prisioneros','entrada','fuego','ascenso','salida']:
   if room!='prisioneros':page.goto(URL+'#/edicion?world=plato&scene='+room,wait_until='domcontentloaded',timeout=120000)
-  page.wait_for_function("id=>{const s=window.__sofiaGame?.scene.getScene('World');return s?.sys.isActive()&&s.backgroundView?.texture.key.includes('gdevelop-caverna-'+id)}",arg=room,timeout=60000)
+  page.wait_for_function("id=>{const s=window.__sofiaGame?.scene.getScene('World');return s?.sys.isActive()&&s.dataDef?.tilemap?.src.endsWith('/'+id+'.tmj')&&s.player?.active}",arg=room,timeout=60000)
   if room=='prisioneros':report['coldOldDraftSeconds']=round(time.monotonic()-start,2)
   report[room]=page.evaluate("(()=>{const s=window.__sofiaGame.scene.getScene('World');return {background:s.dataDef.background,feet:s.player.y,floor:s.dataDef.floor}})()")
   page.screenshot(path='captures/plato-tiles-'+room+'.png')

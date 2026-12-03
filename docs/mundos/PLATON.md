@@ -54,3 +54,11 @@ Ataque básico de Sofía sin usar linterna; acción exacta aún por definir, usa
 
 ## Implementación y validación
 Prioridad: conservar las cinco habitaciones y flujo existente, corregir inicio con linterna, implementar combate común y encuentro, conectar minijuegos reutilizables, cierre ERCA y bloqueo de portal, capítulos del pergamino, luego guiones y puertas 2–5. El código vigente puede diferir de este diseño. Revisar README, docs/CAVERNA-JUGABLE.md, docs/GAMEPLAY-CORE-SOFIA.md, docs/CONTROLES-Y-EQUIPAMIENTO.md, docs/ARQUITECTURA-MOTOR.md y descriptor; conservar historial de Git como referencia de documentación anterior. Probar guardados nuevos y antiguos, ambos desenlaces, no saltarse pruebas, recompensas idempotentes, móvil y escritorio, editor y otras escenas. No declarar como implementado lo que solo está especificado.
+
+## Caverna Kenney trasladada a Phaser — 3-dic-2026
+
+Se utiliza el recorrido de `propuesta-platon-parallax.json`, no la composición de rampas de la entrega anterior. Mapas Tiled: A 2560×1728, B/C 1280×1152, D 2560×1536 y E 2560×1152. Conserva caída A, saltos entre plataformas D, monedas 4/3/3/6/5, cristales, trampas, capas de caverna, fuego animado y exterior con templo. NPC, diálogos y progreso conservan sus IDs; el escenario visual y sus colisiones son datos importables.
+
+El primer recinto contiene la linterna; encenderla permite continuar directamente a B. Se retira del recorrido la antigua obligación de volver a Platón para pedir permiso. Se conservan llave, rescate y los dos ascensos de la experiencia narrativa. Los pasos laterales son bidireccionales; los portales siguen siendo interacciones explícitas.
+
+La variante anterior está respaldada en `art-source/variantes/platon-rampas-2026-12-02/`: JSON y cinco PNG. No es un mapa Tiled. El respaldo no introduce otro planeta canónico y sus recursos públicos permanecen. Los nuevos TMJ están en `public/maps/plato/`.
