@@ -146,6 +146,6 @@ Agrupación temática transversal dentro de la filosofía contemporánea; no dup
 
 Para cada imagen utilizar la fila correspondiente y las reglas comunes. Las texturas no implican geometría física ni colisiones. Conservar las imágenes originales y comprobar transparencia, circularidad y radio antes de reemplazar el arte. Los 93 diseños de este catálogo son referencias, no mundos ya implementados. Las láminas visuales son selecciones ilustrativas; Duns Escoto aparece en algunas, pero no pertenece al inventario textual aprobado en esta conversación. El catálogo puede ampliarse.
 
-Documentos relacionados: [Plan maestro](PLAN-MAESTRO-FILOSOFOS-Y-AVENTURAS.md), [Currículo maestro](CURRICULO-MAESTRO-FILOSOFIA-INEVAL-2026.md), [GDevelop](GDEVELOP-MUNDOS-EDITABLES.md), [Índice de planetas](../public/worlds/index.json).
+Documentos relacionados: [Plan maestro](PLAN-MAESTRO-FILOSOFOS-Y-AVENTURAS.md), [Currículo maestro](CURRICULO-MAESTRO-FILOSOFIA-INEVAL-2026.md), [GDevelop](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/GDEVELOP-MUNDOS-EDITABLES.md), [Índice de planetas](../public/worlds/index.json).
 
 No modifica código, imágenes, escenas ni conexiones. Las doctrinas deben ampliarse y matizarse en los guiones pedagógicos.

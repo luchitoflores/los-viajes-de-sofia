@@ -56,7 +56,7 @@ Tiled para terrenos, pinceles y geometría; GDevelop para actores, cámaras, ilu
 
 **ID:** plato. **Corriente:** filosofía clásica griega. **Problema central:** distinguir apariencia, realidad, conocimiento, formación del alma y justicia. **Cobertura curricular:** 07; vínculos 54, 55, 56 y 52 según contenido. **Obras de referencia para desarrollo:** República (especialmente IV, VI–VII), Fedro para el carro alado. La alegoría se sitúa en República VII, 514a–521b. Las escenas con Sofía, la linterna y el encapuchado son adaptaciones, no personajes del texto original.
 
-Fuentes de proyecto: [diseño rector aprobado, 24-11](mundos/PLATON.md), [corrección de linterna](INTRODUCCION-PLATON-SOLICITUD.md), [llave y caída, 28-11](PLATON-LLAVE-Y-CAIDA.md), [decisiones](DECISIONES-DE-DISENO.md) y [descriptor](../public/worlds/plato.json). El plan de expansión del 23-11 con ocho capítulos era propuesta previa; no sustituye las cinco entradas aprobadas.
+Fuentes de proyecto: [diseño rector aprobado, 24-11](mundos/PLATON.md), [corrección de linterna](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/INTRODUCCION-PLATON-SOLICITUD.md), [llave y caída, 28-11](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/PLATON-LLAVE-Y-CAIDA.md), [decisiones](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/DECISIONES-DE-DISENO.md) y [descriptor](../public/worlds/plato.json). El plan de expansión del 23-11 con ocho capítulos era propuesta previa; no sustituye las cinco entradas aprobadas.
 
 ## 1.1. Ejes temáticos y entradas [Aprobado: temas y nombres]
 
@@ -235,7 +235,7 @@ Las posiciones siguientes provienen del plano previo; son anclajes de diseño, n
 
 # 3. Immanuel Kant
 
-**ID:** kant. **Corriente:** criticismo. **Cobertura:** 18, 51; vínculos 54–57 según actividades. **Problema:** condiciones y límites del conocer, examen de máximas y autonomía moral. **Obras de referencia para ampliación [Propuesta]:** Crítica de la razón pura, Fundamentación de la metafísica de las costumbres, Crítica de la razón práctica. [Datos](../public/worlds/kant.json), [prototipos](MUNDOS-GENERICOS.md), [blueprints](../public/worlds/blueprints.json).
+**ID:** kant. **Corriente:** criticismo. **Cobertura:** 18, 51; vínculos 54–57 según actividades. **Problema:** condiciones y límites del conocer, examen de máximas y autonomía moral. **Obras de referencia para ampliación [Propuesta]:** Crítica de la razón pura, Fundamentación de la metafísica de las costumbres, Crítica de la razón práctica. [Datos](../public/worlds/kant.json), [prototipos](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/MUNDOS-GENERICOS.md), [blueprints](../public/worlds/blueprints.json).
 
 | Eje [clasificación propuesta] | Contenidos registrados / ampliación | Entrada y tamaño propuestos |
 |---|---|---|
@@ -348,8 +348,8 @@ Los grupos no obligan a crear planetas colectivos; cada filósofo tiene identida
 
 - [Catálogo publicado de planetas](../public/worlds/index.json): seis pensadores prototipo y Tierra.
 - [Currículo de 57 contenidos](CURRICULO-MAESTRO-FILOSOFIA-INEVAL-2026.md).
-- [Platón aprobado](mundos/PLATON.md), [actualización de llave](PLATON-LLAVE-Y-CAIDA.md), [decisiones](DECISIONES-DE-DISENO.md).
-- [Sartre](SARTRE-DISENO.md), [mundos genéricos](MUNDOS-GENERICOS.md), [blueprints](../public/worlds/blueprints.json).
+- [Platón aprobado](mundos/PLATON.md), [actualización de llave](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/PLATON-LLAVE-Y-CAIDA.md), [decisiones](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/DECISIONES-DE-DISENO.md).
+- [Sartre](SARTRE-DISENO.md), [mundos genéricos](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/MUNDOS-GENERICOS.md), [blueprints](../public/worlds/blueprints.json).
 - [Dimensiones y tilemaps](ESTANDAR-DIMENSIONES-Y-TILEMAPS.md).
 - [Framework de preguntas](https://github.com/luchitoflores/framework-preguntas).
 

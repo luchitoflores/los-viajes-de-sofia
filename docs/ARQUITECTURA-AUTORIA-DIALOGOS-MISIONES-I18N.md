@@ -183,7 +183,7 @@ Al escoger [+ Añadir resultado] → [El prisionero acepta salir]
 - Los cambios de autoría se guardan en navegador; para escribir en GitHub se usa exportación/aplicación/commit, o una futura integración autenticada explícita.
 - Cada mundo documentará personajes, escenas, misiones, conversaciones, acciones y enseñanzas; el **pergamino** consume evidencias de misiones y actividades, no el texto libre de diálogo como «aprobado».
 
-**Fuentes en repo:** [Diálogos por escena](DIALOGOS-POR-ESCENA.md), [Diálogos y niveles](DIALOGOS-Y-NIVELES.md), [Editor y acontecimientos](EDITOR-Y-ACONTECIMIENTOS.md), [Motor y rutas](MOTOR-Y-RUTAS.md), [Evolución modular](EVOLUCION-MODULAR.md). Referencia externa de UX: TyranoBuilder (componentes de diálogo/variables), GDevelop (eventos con condiciones y acciones), Ren'Py (separación de guion y traducciones), **sin adoptarlos como motores**.
+**Fuentes en repo:** [Diálogos por escena](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/DIALOGOS-POR-ESCENA.md), [Diálogos y niveles](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/DIALOGOS-Y-NIVELES.md), [Editor y acontecimientos](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/EDITOR-Y-ACONTECIMIENTOS.md), [Motor y rutas](MOTOR-Y-RUTAS.md), [Evolución modular](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/EVOLUCION-MODULAR.md). Referencia externa de UX: TyranoBuilder (componentes de diálogo/variables), GDevelop (eventos con condiciones y acciones), Ren'Py (separación de guion y traducciones), **sin adoptarlos como motores**.
 
 
 ## 9. Decisión confirmada: «Genially para crear mundos jugables»
@@ -256,3 +256,18 @@ Sin editar manualmente ningún archivo TS, desde el editor visual el autor debe 
 - **Autor:** probar cómodamente en móvil y decidir si el editor realmente se siente como Genially.
 
 **No son exactamente lo mismo:** ambos pueden razonar y producir código, pero para una tarea de implementación y validación continua en el repositorio suele convenir Codex; para visión de producto, pedagogía, documento completo y revisión crítica es útil empezar en conversación. La implementación debe verificarse, nunca darse por terminada solo por existir una especificación.
+
+
+## Prioridad posterior: framework de diálogos independiente (2-dic-2026)
+
+Dirección propuesta en conversación: crear primero un banco de pruebas aislado, reutilizable en Phaser/GDevelop, antes de extender aventuras. Esta sección sintetiza la propuesta reciente; no sustituye automáticamente el intérprete existente ni declara nuevas funciones implementadas.
+
+- **Editor:** modo lineal rápido y grafo visual avanzado; biblioteca por mundo/aventura/escena/NPC/momento, duplicación, orden de turnos, enlaces explícitos, deshacer, búsqueda y simulación sin progreso real.
+- **Tipos de diálogo:** lineal, ramificado, decisión swipe izquierda/derecha inspirada en Lapse, pedagógico con refuerzo/reorientación, monólogo, narración, observación y variante condicionada. La clasificación no obliga a crear un intérprete por tipo.
+- **Nodos propuestos:** inicio, línea, narración/monólogo, opciones, condición, feedback, acción, actividad, salto, espera y final. El swipe es una presentación de decisión de dos alternativas. Feedback positivo explica por qué; ante error, orientar con ejemplo y contrapregunta/reintento, convergiendo al concepto cuando corresponda. No puntuar como error dilemas genuinos con varias decisiones válidas.
+- **Presentación independiente:** Pergamino y Tinta (Phaser existente), bocadillo contextual y tarjeta swipe (propuestas), retrato y nombre, tipografía, dimensiones, posición, aparición progresiva, paginación, voz y sonido opcionales. Ocultar controles de exploración; Enter/toque avanza, selección explícita para alternativas.
+- **Condiciones y acciones tipadas:** flags, inventario, objetivos, misión, diálogo previo, abrir puerta, recoger/entregar objeto, activar NPC/acompañante, cambiar escena, mostrar/ocultar objeto, combate, actividad por ID, recompensa/folio, audio y animación. No ejecutar código arbitrario; adaptadores conectan las acciones reales. Mantener estado compartido, IDs estables y retorno seguro.
+- **Actividades externas:** invocar framework de preguntas por ID, esperar resultado, aplicar feedback o reintentar; no reconstruir minijuegos dentro del editor. Evidencias desbloquean el pergamino, no solo leer una línea.
+- **Simulador/validador:** probar nodo y rama aislados, modificar flags temporales, historial, reinicio, móvil/escritorio; detectar destinos ausentes, IDs duplicados, variables no definidas, referencias, caminos sin salida y condiciones incompatibles. No confundir advertencia estática con prueba exhaustiva de alcanzabilidad.
+- **Datos y compatibilidad:** separar lógica, textos/idiomas, estilos y adaptadores. JSON común y adaptador Yarn cuando sea necesario; conservar los recursos Yarn reales de GDevelop y la exportación Phaser `sofia-dialogues`. Yarn no es YAML. Validar ida/vuelta sin perder ramas, condiciones, efectos ni IDs.
+- **Secuencia de desarrollo propuesta:** runtime lineal/ramificado → editor → simulador → swipe/feedback → condiciones/acciones → estilos → importación/exportación → minijuegos → escenas/misiones → localización/audio. La integración Tiled se desarrolla separadamente; no reescribir mundos completos para probar una conversación.

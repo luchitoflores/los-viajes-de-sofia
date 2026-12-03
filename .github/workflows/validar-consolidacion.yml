@@ -1,0 +1,65 @@
+name: Validar consolidación sin publicar
+on:
+  push:
+    branches: [consolidacion-documentos-recursos]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run recursos:preparar
+      - run: npm run recursos:verificar
+      - run: npm test
+      - run: npm run build
+      - run: npm run recursos:verificar
+      - name: Exportar laboratorio Godot
+        id: lab_godot
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=4.4.1
+          release="https://github.com/godotengine/godot-builds/releases/download/${version}-stable"
+          work="$(mktemp -d)"
+          curl --fail --location --retry 3 "$release/Godot_v${version}-stable_linux.x86_64.zip" -o "$work/editor.zip"
+          curl --fail --location --retry 3 "$release/Godot_v${version}-stable_export_templates.tpz" -o "$work/templates.tpz"
+          unzip -q "$work/editor.zip" -d "$work/editor"
+          godot="$work/editor/Godot_v${version}-stable_linux.x86_64"
+          chmod +x "$godot"
+          dest="$HOME/.local/share/godot/export_templates/${version}.stable"
+          mkdir -p "$dest"
+          unzip -q -j "$work/templates.tpz" 'templates/web_nothreads_release.zip' 'templates/version.txt' -d "$dest"
+          cp -r public/lab/godot "$work/project"
+          mkdir -p "$work/output"
+          "$godot" --headless --path "$work/project" --editor --import
+          "$godot" --headless --path "$work/project" --export-release Web "$work/output/index.html"
+          test -s "$work/output/index.html"
+          test -s "$work/output/index.wasm"
+          test -s "$work/output/index.pck"
+          mkdir -p dist/lab/play-godot
+          cp -a "$work/output/." dist/lab/play-godot/
+      - name: Exportar laboratorio GDevelop
+        id: lab_gdevelop
+        timeout-minutes: 12
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=5.6.287
+          work="$(mktemp -d)"
+          curl --fail --location --retry 3 "https://github.com/4ian/GDevelop/releases/download/v${version}/GDevelop-5-${version}.AppImage" -o "$work/gdevelop.AppImage"
+          echo "a22cbaf1ee27b082724f16f40220ebda816c4e660442edc96c2836d5b66f8d22  $work/gdevelop.AppImage" | sha256sum -c -
+          chmod +x "$work/gdevelop.AppImage"
+          (cd "$work" && ./gdevelop.AppImage --appimage-extract >/dev/null)
+          cp -r public/lab/gdevelop "$work/project"
+          APPDIR="$work/squashfs-root" APPIMAGE="$work/gdevelop.AppImage" xvfb-run -a "$work/squashfs-root/AppRun" --no-sandbox --disable-update-check --run-command EXPORT_HTML5_EXTERNAL "$work/project/propuesta-platon-parallax.json"
+          test -s "$work/project/build/index.html"
+          mkdir -p dist/lab/play-gdevelop
+          cp -a "$work/project/build/." dist/lab/play-gdevelop/

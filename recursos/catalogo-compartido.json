@@ -1,0 +1,533 @@
+{
+  "schema": 1,
+  "baseCommit": "619397ac92ca9704e711837b2a6da289fcd5526e",
+  "policy": "One tracked canonical file per identical runtime group; generated paths are derived, not editing sources.",
+  "groups": [
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-aris.png",
+      "aliases": [
+        "public/assets/cast-aris.png"
+      ],
+      "gitBlob": "7bb9b1effce827f2938009d41e6d78686bb5bc09",
+      "bytes": 99743
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-beau.png",
+      "aliases": [
+        "public/assets/cast-beau.png"
+      ],
+      "gitBlob": "c46e791eac6459251eb87e8dbf2680b466aa8d8f",
+      "bytes": 79378
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-camus.png",
+      "aliases": [
+        "public/assets/cast-camus.png"
+      ],
+      "gitBlob": "6e651f0fb188241f66ea3a7e5cb63c20bb9d7a7b",
+      "bytes": 78822
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-desc.png",
+      "aliases": [
+        "public/assets/cast-desc.png"
+      ],
+      "gitBlob": "d6048714e0beebc6ba9f7189e989593ec765863f",
+      "bytes": 98737
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-kant.png",
+      "aliases": [
+        "public/assets/cast-kant.png"
+      ],
+      "gitBlob": "4aa090e744d684e58a6e0541078a4631b040df94",
+      "bytes": 81214
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-plat.png",
+      "aliases": [
+        "public/assets/cast-plat.png"
+      ],
+      "gitBlob": "6d69a46f665eb662a1219b311e5119b3fc3fa18d",
+      "bytes": 103246
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-sartre.png",
+      "aliases": [
+        "public/assets/cast-sartre.png"
+      ],
+      "gitBlob": "64c133cd8a6af657b9f1ef9ccda7cc40770bad1f",
+      "bytes": 88951
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cast-socr.png",
+      "aliases": [
+        "public/assets/cast-socr.png"
+      ],
+      "gitBlob": "739103274d0924e19999807885b6a4db73aae0ce",
+      "bytes": 110695
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cave-lamp.png",
+      "aliases": [
+        "public/assets/cave-lamp.png"
+      ],
+      "gitBlob": "1407d45745253233c99df7307f85f53adc95fe68",
+      "bytes": 286040
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisioneros.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/cave-prisoners/shadow-room-v2.png",
+        "public/assets/cave-prisoners/shadow-room-v2.png",
+        "public/lab/godot/assets/prisioneros.png"
+      ],
+      "gitBlob": "9e71446fddc483e31c451ba6619e27ab9ae36e7f",
+      "bytes": 1820518
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cave-prisoners/surface-portal-blue.png",
+      "aliases": [
+        "public/assets/cave-prisoners/surface-portal-blue.png"
+      ],
+      "gitBlob": "ad9debddc90da7d83e5da34139c4eb79d7d8b638",
+      "bytes": 1876277
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/enemy.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/cave-warden.png",
+        "public/assets/cave-warden.png"
+      ],
+      "gitBlob": "cb4c138b752b990cb85172960c643411b0d8edef",
+      "bytes": 288149
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/cmid.webp",
+      "aliases": [
+        "public/assets/cmid.webp"
+      ],
+      "gitBlob": "8296f178a105fd235f4f9b5d4d4ea906b53de36c",
+      "bytes": 281378
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/companion-idle.png",
+      "aliases": [
+        "public/assets/companion-idle.png"
+      ],
+      "gitBlob": "8222f4dc46c3df7839dbc5ed8c03c7f70621cdf8",
+      "bytes": 75053
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/exterior.webp",
+      "aliases": [
+        "public/assets/exterior.webp"
+      ],
+      "gitBlob": "3581e8d75c806a5419348c6c3ced3812cbda24ab",
+      "bytes": 138376
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/galaxy.jpg",
+      "aliases": [
+        "public/assets/galaxy.jpg",
+        "public/lab/godot/assets/galaxy.jpg"
+      ],
+      "gitBlob": "632aa359a92b46d8890ab4472bdc1ad5d35a4774",
+      "bytes": 136339
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/entrada.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/imported/0f07cf58-90f6-4279-8848-c231d2032118-Entrada-de-cueva-con-ruinas-antiguas.png",
+        "public/assets/imported/0f07cf58-90f6-4279-8848-c231d2032118-Entrada-de-cueva-con-ruinas-antiguas.png",
+        "public/assets/imported/bbb40b06-5c0b-4aa5-b3a3-2b9b387b6719-Entrada-de-cueva-con-ruinas-antiguas.png",
+        "public/lab/godot/assets/entrada.png"
+      ],
+      "gitBlob": "c286569e12bf2aebeec9ed0a55ce009ff527c752",
+      "bytes": 2014580
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/arena.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/imported/5995cdba-b539-4162-8527-577ed2a3d117-Caverna-de-fuego-y-piedra.png",
+        "public/assets/imported/452ffd62-8455-4ca4-b9f6-f55f69e916b6-Caverna-de-fuego-y-piedra.png",
+        "public/assets/imported/5995cdba-b539-4162-8527-577ed2a3d117-Caverna-de-fuego-y-piedra.png",
+        "public/assets/imported/a5a4c0f3-5758-4119-981a-ae37de16badb-Caverna-de-fuego-y-piedra.png"
+      ],
+      "gitBlob": "6ba3da139054e14eeb41b1b48fa35a8718944693",
+      "bytes": 2024569
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/salida.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/imported/98cdd8cc-1b4b-406f-98c3-46286eff0b16-Paisaje-Griego-Soleado-desde-la-Cueva.png",
+        "public/assets/imported/98cdd8cc-1b4b-406f-98c3-46286eff0b16-Paisaje-Griego-Soleado-desde-la-Cueva.png"
+      ],
+      "gitBlob": "9e821b563b6c3f4c90e2ae4e1b11bbfdf5d56826",
+      "bytes": 2163068
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/imported/bc8220f3-6eed-42e0-bae2-aadfe8bb8796-Ascenso-entre-ruinas-y-antorchas.png",
+      "aliases": [
+        "public/assets/imported/bc8220f3-6eed-42e0-bae2-aadfe8bb8796-Ascenso-entre-ruinas-y-antorchas.png"
+      ],
+      "gitBlob": "e157f8a930e07e583339b5739d2e507545700824",
+      "bytes": 2023366
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/planet-earth-v1.png",
+      "aliases": [
+        "public/assets/planet-earth-v1.png"
+      ],
+      "gitBlob": "d4593878e1e2f93aa356a88e2836578dff2e115e",
+      "bytes": 2630911
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/planet-plato-stone.png",
+      "aliases": [
+        "public/assets/planet-plato-stone.png"
+      ],
+      "gitBlob": "2717cebe7f24251ea51f739f50c65b879f242dc7",
+      "bytes": 2729527
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/planet-terrain.png",
+      "aliases": [
+        "public/assets/planet-terrain.png"
+      ],
+      "gitBlob": "44b39687e7cb72d70535675e3d4a9acc391afdf0",
+      "bytes": 2384547
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-ascent-v2.png",
+      "aliases": [
+        "public/assets/polis-ascent-v2.png"
+      ],
+      "gitBlob": "bac38485ac24b42bee5b61587fdb53278a3a1046",
+      "bytes": 2974005
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/cave.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/polis-cave.png",
+        "public/assets/polis-cave.png",
+        "public/lab/godot/assets/cave.png"
+      ],
+      "gitBlob": "d7a17fb465419224ae5f3a1bd5ef42d262622a36",
+      "bytes": 222704
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-door.png",
+      "aliases": [
+        "public/assets/polis-door.png"
+      ],
+      "gitBlob": "d30f4ff9cc8bc36966d109a39c595a1525adf611",
+      "bytes": 236819
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-house.png",
+      "aliases": [
+        "public/assets/polis-house.png"
+      ],
+      "gitBlob": "fd0292a13fe3a721fe7d8b1a49b78fc92e7a7ca7",
+      "bytes": 278212
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-library-v2.png",
+      "aliases": [
+        "public/assets/polis-library-v2.png"
+      ],
+      "gitBlob": "44a4d93add46a5b781fc83588c035a7424e40c17",
+      "bytes": 2989577
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-rock.png",
+      "aliases": [
+        "public/assets/polis-rock.png"
+      ],
+      "gitBlob": "3acb6d0d855137ab3870cee6005dc196f3e09fde",
+      "bytes": 195938
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/scroll.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/polis-scroll.png",
+        "public/assets/polis-scroll.png"
+      ],
+      "gitBlob": "8dd1b8b0e24abc3bea104d16c85171beb594a561",
+      "bytes": 116451
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-ship.png",
+      "aliases": [
+        "public/assets/polis-ship.png"
+      ],
+      "gitBlob": "27b20327861cb9fb32adbaf98ddda49bad0f4007",
+      "bytes": 170320
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-temple.png",
+      "aliases": [
+        "public/assets/polis-temple.png"
+      ],
+      "gitBlob": "ac60a034b0312aace41d772bf470b04bfc719ef9",
+      "bytes": 215736
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-tree.png",
+      "aliases": [
+        "public/assets/polis-tree.png"
+      ],
+      "gitBlob": "7e7816b9ba5a5d89e4fea4f08b863e2bd5d9d371",
+      "bytes": 285322
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/imported/polis-vase.png",
+      "aliases": [
+        "public/assets/polis-vase.png"
+      ],
+      "gitBlob": "25dd1d908a6724c2f34dc35b38cab42fc8f96a31",
+      "bytes": 167747
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/escenarios/sombra-horse.webp",
+      "aliases": [
+        "public/assets/shadow_horse.webp"
+      ],
+      "gitBlob": "fa8b24564e200e004c123a093fe1b2c0bf407d32",
+      "bytes": 21010
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/escenarios/sombra-tree.webp",
+      "aliases": [
+        "public/assets/shadow_tree.webp"
+      ],
+      "gitBlob": "853a12d1ea95b4fbb1d2635a93f9676c5bdb5bd7",
+      "bytes": 20342
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/escenarios/sombra-warrior.webp",
+      "aliases": [
+        "public/assets/shadow_warrior.webp"
+      ],
+      "gitBlob": "002959a6670a35d35ebd513b7349f3ad52735b8c",
+      "bytes": 17342
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/flashlight.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/imported/sofia-actions/flashlight.png",
+        "public/assets/sofia-actions/flashlight.png",
+        "public/lab/godot/assets/flashlight.png"
+      ],
+      "gitBlob": "730e0a5af94b91160be72a1afb65ffc330314013",
+      "bytes": 1192864
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/caverna-cristal/ladder.webp",
+      "aliases": [
+        "public/lab/gdevelop/assets/caverna-cristal/ladder_top.webp"
+      ],
+      "gitBlob": "6298da7807f9c0fda3bc77215c8e60b83ba9f257",
+      "bytes": 3350
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/caverna-luz-v1/soldado-palo.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/caverna-luz-v1/soldado-palo-v2.png"
+      ],
+      "gitBlob": "99e9094d8dbd4503c3b089cdbdd53c40c05a6971",
+      "bytes": 1288849
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/combate-sofia/boca-luz-0.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/combate-sofia/boca-luz-1.png",
+        "public/lab/gdevelop/assets/combate-sofia/boca-luz-2.png",
+        "public/lab/gdevelop/assets/combate-sofia/boca-luz-3.png"
+      ],
+      "gitBlob": "48ef1aa618480e4b3cb87abed43cdb4431e8908c",
+      "bytes": 659
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/combate-sofia/boca-sombra-0.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/combate-sofia/boca-sombra-1.png",
+        "public/lab/gdevelop/assets/combate-sofia/boca-sombra-2.png",
+        "public/lab/gdevelop/assets/combate-sofia/boca-sombra-3.png"
+      ],
+      "gitBlob": "d9f6a0cfae2165675cf30a6456e8e1f21b2752e2",
+      "bytes": 659
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/combate-sofia/pulso-luz-2.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/combate-sofia/pulso-luz-3.png"
+      ],
+      "gitBlob": "a2466478fab8635f6ecb66040b2e06fa808e86ac",
+      "bytes": 1033
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/kenney-ambientes/volcan-borde.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/kenney-caverna-remastered/stoneMid.png"
+      ],
+      "gitBlob": "c52d204e39111e559c2509c8235afed90b56a6f5",
+      "bytes": 947
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/kenney-ambientes/volcan-repisa.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/kenney-caverna-remastered/stoneHalf_mid.png"
+      ],
+      "gitBlob": "00283b0c3931a6ca2ca3e5dd023a95ab141d22d5",
+      "bytes": 735
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/kenney-ambientes/volcan-roca.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/kenney-caverna-remastered/stoneCenter.png"
+      ],
+      "gitBlob": "4b33cde1a6d44d77e72a46983f3cfe91cba3407c",
+      "bytes": 787
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/kenney/tiles/terrain_stone_block_top.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/propuesta-platon-v2/terrain_stone_block_top.png"
+      ],
+      "gitBlob": "13c2c9968700281ae3f9774d210b1c99bdab4827",
+      "bytes": 556
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/kenney/tiles/terrain_stone_horizontal_middle.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/propuesta-platon-v2/terrain_stone_horizontal_middle.png"
+      ],
+      "gitBlob": "c793fb2dc56899dda507e5f2560719a56573b2a0",
+      "bytes": 540
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/planet.png",
+      "aliases": [
+        "public/lab/godot/assets/planet.png"
+      ],
+      "gitBlob": "e4c9230f263a852ef3945184fbf7c15033682327",
+      "bytes": 2869531
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/plato.png",
+      "aliases": [
+        "public/lab/godot/assets/plato.png"
+      ],
+      "gitBlob": "950cca05322a08f3c08458709625b59b9b391c95",
+      "bytes": 69751
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/portal.png",
+      "aliases": [
+        "public/lab/godot/assets/portal.png"
+      ],
+      "gitBlob": "2e7a08b87ed5ae2cc4d2ff242231d6c2c3ded7d1",
+      "bytes": 453395
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner.png",
+      "aliases": [
+        "public/lab/gdevelop/assets/prisoner-0.png",
+        "public/lab/godot/assets/prisoner.png",
+        "public/lab/godot/assets/prisoner-0.png"
+      ],
+      "gitBlob": "e842178ed330c35b15de4f325a0fa20b1281877b",
+      "bytes": 70083
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner-1.png",
+      "aliases": [
+        "public/lab/godot/assets/prisoner-1.png"
+      ],
+      "gitBlob": "21dd07e6301cfa6533410aa378f149b2f5e3ea0e",
+      "bytes": 71799
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner-2.png",
+      "aliases": [
+        "public/lab/godot/assets/prisoner-2.png"
+      ],
+      "gitBlob": "76ac3c3db87833dcba57e80dbc1030efb39fc7dc",
+      "bytes": 72346
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner-3.png",
+      "aliases": [
+        "public/lab/godot/assets/prisoner-3.png"
+      ],
+      "gitBlob": "744480df013c566c56bce9b28eba6ac0241ce003",
+      "bytes": 71285
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner-4.png",
+      "aliases": [
+        "public/lab/godot/assets/prisoner-4.png"
+      ],
+      "gitBlob": "26d633cfdda9ac0aa020beb8de538ad9fa6d6d25",
+      "bytes": 69622
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/prisoner-5.png",
+      "aliases": [
+        "public/lab/godot/assets/prisoner-5.png"
+      ],
+      "gitBlob": "beade851f9bc7cb9677125b53536d5ca0474d30a",
+      "bytes": 69866
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-0.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-0.png"
+      ],
+      "gitBlob": "8b2b27402bce7681018fd717b6f89cb534ec8e36",
+      "bytes": 68170
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-1.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-1.png"
+      ],
+      "gitBlob": "30d63664a377cb92609d51ac4ab6cf0d6bc72536",
+      "bytes": 67139
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-2.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-2.png"
+      ],
+      "gitBlob": "57920818c668f07f037b06e964aa13a4758bc666",
+      "bytes": 74330
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-3.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-3.png"
+      ],
+      "gitBlob": "bfac92089b9b1c3aa9b071aa20786c02617917c2",
+      "bytes": 75123
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-4.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-4.png"
+      ],
+      "gitBlob": "adfe2421fbb417092050cec3f198e661cf544a76",
+      "bytes": 73487
+    },
+    {
+      "canonical": "public/lab/gdevelop/assets/sofia-5.png",
+      "aliases": [
+        "public/lab/godot/assets/sofia-5.png"
+      ],
+      "gitBlob": "9131335e24cfa4a99016295af19ccd980f167615",
+      "bytes": 64568
+    }
+  ]
+}

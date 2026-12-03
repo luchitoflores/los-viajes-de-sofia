@@ -133,4 +133,4 @@ En `/#/edicion`, la sección **Herramientas del escenario** reúne los controles
 
 
 ### Textos de conversación y aspecto separados
-`/#/dialogos` organiza los textos por mundo y escena e incluye eventos de regreso y versiones condicionadas. `/#/apariencia` se dedica a tema, tipografía y posición global, con un texto de muestra. Desde cada escena del editor se abre directamente su lista de diálogos. Guía: [Diálogos por escena](DIALOGOS-POR-ESCENA.md).
+`/#/dialogos` organiza los textos por mundo y escena e incluye eventos de regreso y versiones condicionadas. `/#/apariencia` se dedica a tema, tipografía y posición global, con un texto de muestra. Desde cada escena del editor se abre directamente su lista de diálogos. Guía: [Diálogos por escena](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/DIALOGOS-POR-ESCENA.md).
