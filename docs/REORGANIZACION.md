@@ -106,3 +106,10 @@ Validación del taller: 168 pruebas automatizadas pasan y TypeScript/Vite compil
 La plantilla vigente usa las hojas originales `spritesheet-tiles-default.png` (64×64, separación 1) y `spritesheet-tiles-double.png` (128×128, separación 1) con TSX externos. `public/maps/taller/atlas/rampas-*.tmx` son cinco adaptaciones a la cuadrícula, pintables por tiles; ya no son recortes gráficos grandes. Los respaldos previos se conservan. El taller ofrece estas plantillas y el generador exporta TMX/TSX con una imagen de terreno compartida. El importador y renderizador conservan el atlas entero y sus fotogramas, sin generar imágenes por bloque/tile.
 
 Validación: 171 pruebas automatizadas; compilación; Tiled nativo abre/exporta la plantilla y el paquete generado; el probador vuelve a importar TMX, TSX y PNG; rampas caminables, tres temas, tres pisos, teclado y toque emulado. La prueba aislada del importador conservó exactamente 1 atlas de terreno y 3 fondos. No se modificaron los mundos activos ni los diálogos. La alternativa double no cambia automáticamente la escala lógica de los mapas de 64.
+
+
+### Daño y derrota visibles antes de reaparecer
+
+Los peligros y caídas de los mapas ya no devuelven inmediatamente al inicio: muestran una reacción al golpe, los seis fotogramas alineados existentes de `assets/sofia-derrota/` y una pausa en el último fotograma. Duración total 1,6 s, controles bloqueados y cámara estable hasta volver al punto inicial; protección breve al reaparecer. El probador conserva monedas al morir y las reinicia solo con Reiniciar prueba. El adaptador gráfico se comparte con los mapas de la aventura Phaser; no cambia diálogos ni progreso ni el flujo de reintento de combates narrativos.
+
+Prueba reproducible: `tests/browser_map_defeat.py`, recorrido con teclado hasta los pinchos en el probador y en una prueba de escena de la aventura. Se comprobaron al menos cinco texturas distintas durante la caída, el último fotograma, inmovilidad y regreso a (128,1344), sin errores JavaScript. Capturas locales en `captures/derrota/`. No se sustituyó la animación por una imagen estática ni se generó arte nuevo.
