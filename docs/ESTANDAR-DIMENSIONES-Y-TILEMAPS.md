@@ -122,6 +122,6 @@ El autor debe poder dibujar, duplicar o ampliar una zona, colocar objetos inteli
 
 - [Prototipo Kenney](../public/lab/gdevelop/kenney-5-niveles.json)
 - [Guía Kenney](../public/lab/gdevelop/GUIA-KENNEY.md)
-- [Demo vertical anterior](GDEVELOP-CAVERNA-VERTICAL.md)
+- [Demo vertical anterior](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/docs/GDEVELOP-CAVERNA-VERTICAL.md)
 - [Documentación de Tiled](https://doc.mapeditor.org/)
 - [Tilemap de GDevelop](https://wiki.gdevelop.io/gdevelop5/objects/tilemap/)
