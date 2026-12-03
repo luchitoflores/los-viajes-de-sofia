@@ -37,3 +37,7 @@ Verificar-Proyectos.cmd comprueba referencias locales de los JSON GDevelop conoc
 6. Revisar diff y fusionar rama. Evitar automatizar push/overwrite de trabajo no revisado.
 
 Esta rama instala una primera capa de organización sin mover ni eliminar los recursos originales. No declara implementada la sincronización automática entre motores ni GDevelop Cloud.
+
+## Segunda fase (2-dic-2026)
+
+Base actual: 619397ac92ca9704e711837b2a6da289fcd5526e. Propuesta de rama: 63 documentos archivados mediante referencias a su commit íntegro; conservar guías principales, licencias y notas de recursos. Nuevo índice temático, instrucciones raíz simplificadas y sección del framework de diálogos. La [biblioteca](../recursos/README.md) conserva 63 fuentes únicas y prepara 85 rutas derivadas; no altera JSON de GDevelop. Los originales Tiled permanecen. Pendiente comprobar ejecución de herramientas, referencias y exportaciones en rama antes de fusionar.

@@ -26,6 +26,8 @@ El [catálogo de proyectos](public/lab/gdevelop/CATALOGO-PROYECTOS.json) y las [
 
 ## Herramientas de mantenimiento
 
+**Antes de abrir GDevelop o Godot:** ejecutar `Preparar-Recursos-Compartidos.cmd` (o `npm run recursos:preparar`). [Biblioteca común](recursos/README.md).
+
 En Windows, con Node.js instalado: Auditar-Recursos.cmd, Preparar-Biblioteca.cmd y Verificar-Proyectos.cmd. Son herramientas de lectura y preparación; no eliminan recursos ni sobrescriben escenas. La biblioteca generada es de revisión, no una migración final.
 
-La documentación anterior de Phaser queda preservada en [README-PHASER-HISTORICO.md](README-PHASER-HISTORICO.md). No sustituir el proyecto local/Cloud del autor por un JSON antiguo.
+La documentación anterior de Phaser queda preservada en [README-PHASER-HISTORICO.md](https://github.com/luchitoflores/los-viajes-de-sofia/blob/619397ac92ca9704e711837b2a6da289fcd5526e/README-PHASER-HISTORICO.md). No sustituir el proyecto local/Cloud del autor por un JSON antiguo.
