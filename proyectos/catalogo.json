@@ -35,6 +35,11 @@
       "id": "tiled",
       "entry": "frameworks/tiled/src/index.ts",
       "status": "lector, geometria y generador de presets; herramientas de importacion en frameworks/tiled/tools"
+    },
+    {
+      "id": "parallax",
+      "entry": "frameworks/parallax/src/compositor.mjs",
+      "status": "compositor reutilizable; prototipo independiente pendiente de prueba en navegador"
     }
   ],
   "playgrounds": [
@@ -62,6 +67,11 @@
       "id": "tiled-phaser",
       "entry": "mapas.html",
       "mode": "independiente; sin partidas; importar, probar, generar y exportar Tiled"
+    },
+    {
+      "id": "parallax-phaser",
+      "entry": "parallax.html",
+      "mode": "composición de cuatro capas y prueba visual; sin partidas"
     }
   ],
   "content": {
