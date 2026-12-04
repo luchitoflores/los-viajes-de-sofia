@@ -1,4 +1,6 @@
 import Phaser from 'phaser';
+import {SOFIA_CROPS} from '../../src/sofia.ts';
+import {runtimeAssetUrl} from '../../src/engine/runtime-assets.ts';
 import {defaults,normalize,ROLES,WIDTH,HEIGHT,drawLayer,chroma} from '../../frameworks/parallax/src/compositor.mjs';
 const $=id=>document.getElementById(id);
 const labels=['Fondo lejano','Plano medio','Suelo visual','Primer plano'];
@@ -8,6 +10,8 @@ const image=src=>new Promise((resolve,reject)=>{const i=new Image();i.onload=()=
 const sourceOf=c=>c.toDataURL('image/png');
 let project=defaults(), selected=0, images=[], originals=[], camera={x:0,y:0}, player={x:260,y:0,vy:0}, test=false, game,scene, dirty=true, busy=false;
 const held=new Set();
+let heroFrames=[],walkTime=0,facing=1,moving=false;
+Promise.all(SOFIA_CROPS.map((_,i)=>image(runtimeAssetUrl('assets/sofia_'+i+'.png')))).then(frames=>{heroFrames=frames;dirty=true}).catch(()=>status('Sprite no disponible; se mantiene el personaje provisional'));
 const status=t=>{$('status').textContent=t};
 const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
 function sayError(e){status(e.message||String(e))}
@@ -28,16 +32,16 @@ function download(url,name){const a=document.createElement('a');a.href=url;a.dow
 async function importProject(raw){const n=normalize(raw);const loaded=await Promise.all(n.layers.map(l=>l.source?image(l.source):null));project=n;images=loaded;originals=n.layers.map(l=>l.source);camera={x:0,y:0};player={x:260,y:0,vy:0};controls();status('Proyecto cargado')}
 function draw(ctx,showTest){ctx.clearRect(0,0,WIDTH,HEIGHT);ctx.fillStyle='#121827';ctx.fillRect(0,0,WIDTH,HEIGHT);ctx.imageSmoothingEnabled=!project.pixelated;
  for(let i=0;i<3;i++)drawLayer(ctx,project.layers[i],images[i],camera,project);
- if(showTest){const y=project.floorY-camera.y-player.y,x=player.x-camera.x;ctx.fillStyle='#e7d5ab';ctx.fillRect(x-15,y-68,30,43);ctx.fillStyle='#b7484b';ctx.fillRect(x-19,y-63,38,13);ctx.fillStyle='#e9b98b';ctx.beginPath();ctx.arc(x,y-86,19,0,Math.PI*2);ctx.fill();ctx.fillStyle='#614235';ctx.beginPath();ctx.arc(x,y-90,20,Math.PI,Math.PI*2);ctx.fill();ctx.fillStyle='#533f39';ctx.fillRect(x-13,y-25,10,25);ctx.fillRect(x+3,y-25,10,25)}
+ if(showTest){const y=project.floorY-camera.y-player.y,x=player.x-camera.x;if(heroFrames.length===6){const frame=moving&&player.y===0?2+Math.floor(walkTime*7)%4:0;const [sx,sy,sw,sh]=SOFIA_CROPS[frame];const h=117,w=sw*h/sh;ctx.save();ctx.translate(x,y);ctx.scale(facing,1);ctx.drawImage(heroFrames[frame],sx,sy,sw,sh,-w/2,-h,w,h);ctx.restore()}else{ctx.fillStyle='#e7d5ab';ctx.fillRect(x-15,y-68,30,43);ctx.fillStyle='#b7484b';ctx.fillRect(x-19,y-63,38,13);ctx.fillStyle='#e9b98b';ctx.beginPath();ctx.arc(x,y-86,19,0,Math.PI*2);ctx.fill();ctx.fillStyle='#614235';ctx.beginPath();ctx.arc(x,y-90,20,Math.PI,Math.PI*2);ctx.fill();ctx.fillStyle='#533f39';ctx.fillRect(x-13,y-25,10,25);ctx.fillRect(x+3,y-25,10,25)}}
  drawLayer(ctx,project.layers[3],images[3],camera,project);
  if(showTest){ctx.strokeStyle='#bb91f280';ctx.setLineDash([8,8]);ctx.beginPath();ctx.moveTo(0,project.floorY-camera.y);ctx.lineTo(WIDTH,project.floorY-camera.y);ctx.stroke();ctx.setLineDash([])}}
-class Lab extends Phaser.Scene{create(){scene=this;this.tex=this.textures.createCanvas('parallaxPreview',WIDTH,HEIGHT);this.add.image(0,0,'parallaxPreview').setOrigin(0);this.keys=this.input.keyboard.addKeys('LEFT,RIGHT,UP,DOWN,A,D,W,S,SPACE');dirty=true;status('Phaser listo');preset('bosque')}update(_,delta){const dt=Math.min(delta,40)/1000;if(test){const k=this.keys;const active=(name,...keys)=>held.has(name)||keys.some(v=>v.isDown);const dx=(Number(active('right',k.RIGHT,k.D))-Number(active('left',k.LEFT,k.A)))*280*dt;player.x=clamp(player.x+dx,20,project.worldWidth-20);camera.x=clamp(player.x-260,0,project.worldWidth-WIDTH);camera.y=clamp(camera.y+(Number(active('down',k.DOWN,k.S))-Number(active('up',k.UP,k.W)))*360*dt,0,project.worldHeight-HEIGHT);if(active('jump',k.SPACE)&&player.y<=0)player.vy=650;player.vy-=1500*dt;player.y=Math.max(0,player.y+player.vy*dt);if(player.y===0&&player.vy<0)player.vy=0;syncCamera();dirty=true}if(dirty){draw(this.tex.getContext(),test);this.tex.refresh();dirty=false}}}
+class Lab extends Phaser.Scene{create(){scene=this;this.tex=this.textures.createCanvas('parallaxPreview',WIDTH,HEIGHT);this.add.image(0,0,'parallaxPreview').setOrigin(0);this.keys=this.input.keyboard.addKeys('LEFT,RIGHT,UP,DOWN,A,D,W,S,SPACE');dirty=true;status('Phaser listo');preset('bosque')}update(_,delta){const dt=Math.min(delta,40)/1000;if(test){const k=this.keys;const active=(name,...keys)=>held.has(name)||keys.some(v=>v.isDown);const dx=(Number(active('right',k.RIGHT,k.D))-Number(active('left',k.LEFT,k.A)))*280*dt;moving=Math.abs(dx)>0;if(moving){facing=Math.sign(dx);walkTime+=dt}else walkTime=0;player.x=clamp(player.x+dx,20,project.worldWidth-20);camera.x=clamp(player.x-260,0,project.worldWidth-WIDTH);camera.y=clamp(camera.y+(Number(active('down',k.DOWN,k.S))-Number(active('up',k.UP,k.W)))*360*dt,0,project.worldHeight-HEIGHT);if(active('jump',k.SPACE)&&player.y<=0)player.vy=650;player.vy-=1500*dt;player.y=Math.max(0,player.y+player.vy*dt);if(player.y===0&&player.vy<0)player.vy=0;syncCamera();dirty=true}if(dirty){draw(this.tex.getContext(),test);this.tex.refresh();dirty=false}}}
 game=new Phaser.Game({type:Phaser.CANVAS,parent:'stage',width:WIDTH,height:HEIGHT,backgroundColor:'#121827',scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},scene:Lab,input:{keyboard:{capture:[]}},audio:{noAudio:true}});
 $('loadPreset').onclick=()=>preset($('preset').value);$('name').oninput=()=>project.name=$('name').value;
 $('floor').oninput=()=>{project.floorY=Number($('floor').value);$('floorValue').value=project.floorY;dirty=true};$('pixel').onchange=()=>{project.pixelated=$('pixel').checked;dirty=true};
 for(const [id,key] of [['camX','x'],['camY','y']])$(id).oninput=()=>{camera[key]=Number($(id).value);if(key==='x')player.x=camera.x+260;dirty=true};
 $('resetCamera').onclick=()=>{camera={x:0,y:0};player={x:260,y:0,vy:0};syncCamera();dirty=true};
-$('test').onclick=()=>{test=!test;$('test').textContent=test?'■ Salir de la prueba':'▶ Probar personaje';$('touch').hidden=!test;held.clear();dirty=true};
+$('test').onclick=()=>{test=!test;moving=false;walkTime=0;$('test').textContent=test?'■ Salir de la prueba':'▶ Probar personaje';$('touch').hidden=!test;held.clear();dirty=true};
 for(const b of document.querySelectorAll('[data-key]')){const key=b.dataset.key;b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);held.add(key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>held.delete(key)}
 window.addEventListener('blur',()=>held.clear());
 $('tol').oninput=()=>$('tolVal').value=$('tol').value;
