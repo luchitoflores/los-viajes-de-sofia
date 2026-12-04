@@ -43,3 +43,5 @@ La documentación anterior de Phaser queda preservada en [README-PHASER-HISTORIC
 Ejecutar `npm run proyectos:listar` para localizar cada proyecto y `npm run proyectos:verificar` para comprobar las rutas. Las fuentes ejecutables conservan sus rutas compatibles; ver el estado real y pendientes en [Reorganización](docs/REORGANIZACION.md).
 
 Taller de mapas independiente: [mapas.html](mapas.html), también desde «Mapas y Tiled» en el motor. Importar y probar Tiled, generar con Kenney y descargar copias editables con rampas. [Guía](frameworks/tiled/README.md). No modifica partidas ni reemplaza la aventura.
+
+Laboratorio visual de parallax: [parallax.html](parallax.html). Componer cuatro capas, ajustar posición, velocidad y repetición X/Y, importar PNG, probar un personaje provisional y exportar proyecto o imágenes. [Guía y límites](docs/ESTANDAR-DIMENSIONES-Y-TILEMAPS.md#laboratorio-parallax-independiente). Prototipo aislado: no sustituye escenas ni mapas.
