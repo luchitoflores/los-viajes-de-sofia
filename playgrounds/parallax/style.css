@@ -84,3 +84,25 @@ html,body,.workspace,#cards,#inspectorDetails{overflow-anchor:none}
 .layerQuick>button[aria-pressed=true]{border-color:#a767ed;background:#30213d;color:#e8cfff}main.playing #inspectorDetails,main.focusPreview #inspectorDetails{display:none!important}
 @media (pointer:coarse){#cards{grid-template-columns:repeat(4,minmax(0,1fr))}.layerSelect strong{white-space:normal;min-height:2.4em;font-size:10px}.layerSelect small{font-size:9px}.layerQuick{padding:4px}.layerQuick button,.layerActions button{font-size:10px;padding:3px;min-height:30px}.lightPicker{flex:2}.playToolbar{gap:6px}.playToolbar>#test{flex:.85;min-width:72px}.lightHeading span{font-size:9px}.layerHeading small{display:none}}
 @media (max-height:550px) and (orientation:landscape){#lightLevel button{min-height:30px}.lightHeading{font-size:10px}.lightHeading span{font-size:9px}}
+
+.layerWorkspace{display:contents}
+.layerSliders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;margin:8px 0}
+#inspector .layerSliders .layerAdjustment{margin:0;min-width:0}
+#inspector .layerSliders .adjustRow{grid-template-columns:minmax(0,1fr) 56px;gap:6px}
+@media (max-width:360px){
+ #inspector .layerSliders .adjustRow{grid-template-columns:minmax(0,1fr) 48px}
+}
+@media (orientation:portrait) and (max-width:1050px),(max-width:550px),(pointer:coarse){
+ main:not(.playing):not(.focusPreview) .layerWorkspace:has(#inspectorDetails.editingLayer[open]){
+  display:flex;flex-direction:column;gap:8px;flex-shrink:0;
+ }
+ main:not(.playing):not(.focusPreview) .layerWorkspace:has(#inspectorDetails.editingLayer[open]) .previewShell{
+  position:sticky;top:0;z-index:2;
+  width:min(100%,calc(38dvh * 16 / 9));
+ }
+}
+@media (orientation:portrait) and (max-width:1050px),(max-width:550px){
+ main:not(.playing):not(.focusPreview) .layerWorkspace:has(#inspectorDetails.editingLayer[open]) .previewShell{
+  top:var(--topbar-height,var(--bar));
+ }
+}

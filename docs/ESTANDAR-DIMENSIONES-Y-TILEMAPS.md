@@ -152,3 +152,7 @@ En horizontal se mantienen tres columnas compactas (proyecto/croma, vista previa
 ### Muestra Caverna de Platón · Cristales violetas
 
 Disponible en el selector de muestras del laboratorio. Carga `public/parallax/presets/caverna-violeta.json` mediante el importador v1 existente. Incluye fondo lejano, plano intermedio y primer plano a escala 2/3 (originales 1920×1080), velocidades 0,12 / 0,35 / 1,20; deja la capa jugable vacía para cargar arte propio. El overlay independiente y los recursos opcionales del kit no se incluyen aún en esta muestra de cuatro capas. No modifica mapas ni escenas de Platón. Pendiente comprobar las uniones de las texturas en movimiento y el aspecto en navegador.
+
+### Ajustes de capa con vista previa en móvil
+
+Al tocar una miniatura o «Editar», el inspector abre los deslizadores de escala, desplazamiento, parallax y opacidad. La vista previa permanece visible mientras se recorren los ajustes de la capa y se actualiza al mover cada deslizador.
