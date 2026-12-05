@@ -18,7 +18,7 @@ export const MODES = Object.freeze({
   fallacies: {
     id:'fallacies', title:'Cazar falacias', philosopher:'Laboratorio de lógica',
     action:'Disparo de análisis',
-    instruction:'Dispara solamente contra afirmaciones falaces. No destruyas los razonamientos fundamentados.',
+    instruction:'Rompe los soportes agrietados. Conserva las estructuras que se sostienen con varias conexiones.',
     background:'galaxy', projectile:'pulse', targetSpeed:74,
     targets:[
       {id:'ad-populum',label:'Todos lo creen; por eso es verdad',valid:true,tag:'AD POPULUM',explanation:'La popularidad no demuestra que una proposición sea verdadera.'},
@@ -31,7 +31,7 @@ export const MODES = Object.freeze({
   },
   shadows: {
     id:'shadows',title:'Iluminar las sombras',philosopher:'Platón · La caverna',
-    action:'Haz de luz',instruction:'Ilumina las sombras para reconocer sus fuentes. No son enemigos.',
+    action:'Haz de luz',instruction:'Apunta la luz a las siluetas para descubrir qué figura está proyectando cada sombra.',
     background:'cave',projectile:'light',targetSpeed:55,
     targets:[
       {id:'horse',label:'Sombra del caballo',valid:true,sprite:'horse',tag:'CABALLO',explanation:'La sombra depende del caballo y de la luz; no es el caballo mismo.'},
@@ -42,7 +42,7 @@ export const MODES = Object.freeze({
   },
   badFaith: {
     id:'badFaith',title:'Desmontar la mala fe',philosopher:'Sartre · Libertad situada',
-    action:'Pulso de reflexión',instruction:'Cuestiona excusas que ocultan elecciones. No confundas límites reales con mala fe.',
+    action:'Pulso de reflexión',instruction:'Rompe las ataduras de las máscaras. Las puertas abiertas representan opciones que ya puedes ver.',
     background:'galaxy',projectile:'pulse',targetSpeed:68,
     targets:[
       {id:'rol',label:'Soy solo mi cargo; no puedo elegir',valid:true,tag:'MALA FE',explanation:'Reducirse por completo a un rol puede ocultar la libertad situada.'},
