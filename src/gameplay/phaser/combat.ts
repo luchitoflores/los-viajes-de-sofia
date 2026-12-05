@@ -4,7 +4,7 @@ import {meets} from '../conditions';
 import './combat.css';
 interface CombatHost {
  hero:()=>{x:number;y:number;facing:1|-1};flags:()=>string[];record:(id:string)=>CombatRecord|undefined;
- asset:(id:string)=>string;blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
+ asset:(id:string)=>string;enemyAnimation?:(id:string)=>string|undefined;blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
  push:(dx:number)=>void;checkpoint:(x:number,y:number)=>void;approach:(x:number)=>void;
  begin:(id:string,ready:()=>void)=>void;victory:(id:string)=>void;defeat:(id:string,retry:()=>void)=>void;
 }
@@ -16,9 +16,20 @@ export class PhaserCombat {
  constructor(private scene:Phaser.Scene,raw:CombatEncounter[],private host:CombatHost){
   this.configs=raw.map(parseCombatEncounter);this.hud=document.createElement('div');this.hud.className='combat-hud';this.hud.hidden=true;(document.getElementById('stage')??document.getElementById('arena')??document.body).append(this.hud);this.outline=scene.add.graphics().setDepth(120);
   for(const c of this.configs){this.models.set(c.id,createCombat(c));const key=host.asset(c.asset);let view:any;
-   if(scene.textures.exists(key)){view=scene.add.image(c.x,c.y,key).setOrigin(.5,1);const source=view.texture.getSourceImage(),height=118*scene.scale.height/540*c.scale;view.setDisplaySize(height*source.width/source.height,height)}
+   if(scene.textures.exists(key)){
+    const animation=host.enemyAnimation?.(c.asset),height=118*scene.scale.height/540*c.scale;
+    if(animation&&scene.anims.exists(animation)){
+     const sprite=scene.add.sprite(c.x,c.y,key,0).setOrigin(.5,1);
+     sprite.setDisplaySize(height*sprite.width/sprite.height,height).play(animation);
+     view=sprite;
+    }else{
+     view=scene.add.image(c.x,c.y,key).setOrigin(.5,1);
+     const source=view.texture.getSourceImage();
+     view.setDisplaySize(height*source.width/source.height,height);
+    }
+   }
    else view=scene.add.rectangle(c.x,c.y,60*c.scale,120*c.scale,0x62556f).setOrigin(.5,1).setData('provisional','Recurso de enemigo pendiente');
-   view.setDepth(14).setData('combatEnemy',c.id).setInteractive({useHandCursor:true});view.on('pointerup',()=>{if(host.blocked()||host.editing())return;const state=this.models.get(c.id)!;if(state.status==='active'){const hero=(scene as any).player??(scene as any).ship;hero?.setFlipX?.(state.enemyX<host.hero().x);this.attack()}else{this.requested.add(c.id);host.approach(state.enemyX)}});this.views.set(c.id,view);
+   view.setDepth(14).setData('combatEnemy',c.id).setInteractive({useHandCursor:true});view.on('pointerup',()=>{if(host.blocked()||host.editing())return;const state=this.models.get(c.id)!;if(state.status==='active'){const hero=(scene as any).player??(scene as any).ship;hero?.setFlipX?.(state.enemyX<host.hero().x);this.attack()}else if(state.status==='inactive'&&meets(host.flags(),c)){this.requested.add(c.id);host.approach(state.enemyX)}});this.views.set(c.id,view);
   }
   scene.input.keyboard?.on('keydown-F',this.keyDown);scene.input.keyboard?.on('keyup-F',this.keyUp);window.addEventListener('blur',this.keyUp);scene.events.once('shutdown',this.destroy,this);
  }

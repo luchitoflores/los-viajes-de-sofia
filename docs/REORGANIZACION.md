@@ -113,3 +113,7 @@ Validación: 171 pruebas automatizadas; compilación; Tiled nativo abre/exporta 
 Los peligros y caídas de los mapas ya no devuelven inmediatamente al inicio: muestran una reacción al golpe, los seis fotogramas alineados existentes de `assets/sofia-derrota/` y una pausa en el último fotograma. Duración total 1,6 s, controles bloqueados y cámara estable hasta volver al punto inicial; protección breve al reaparecer. El probador conserva monedas al morir y las reinicia solo con Reiniciar prueba. El adaptador gráfico se comparte con los mapas de la aventura Phaser; no cambia diálogos ni progreso ni el flujo de reintento de combates narrativos.
 
 Prueba reproducible: `tests/browser_map_defeat.py`, recorrido con teclado hasta los pinchos en el probador y en una prueba de escena de la aventura. Se comprobaron al menos cinco texturas distintas durante la caída, el último fotograma, inmovilidad y regreso a (128,1344), sin errores JavaScript. Capturas locales en `captures/derrota/`. No se sustituyó la animación por una imagen estática ni se generó arte nuevo.
+
+### Sombras de la ignorancia en el laboratorio de Mecánicas
+
+En `playground.html?mode=ignorance` se prueban dos sombras originales con animaciones de seis fotogramas. La Rastreadora persigue a Sofía y hace daño por contacto. La Veladora patrulla y lanza ecos oscuros después de que Sofía disipe a la primera. F o el botón Pulso permiten responder. El encuentro utiliza el controlador de combate común, incluido el reintento, y su estado dura solo durante la prueba.
