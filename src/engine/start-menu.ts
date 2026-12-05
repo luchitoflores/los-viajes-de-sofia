@@ -14,13 +14,13 @@ export function startMenu(host:MenuHost){
   try{
    if(!host.save())return;setProgressWrites(false);const library=readLibrary(localStorage),active=library.entries.find(s=>s.id===library.active[PLAY_MODE]);
    if(!localStorage.getItem('sofia-play-mode-v1')&&!library.entries.length){chooseMode();return}
-   host.show(header('Tu próximo viaje')+`<div class="main-menu-buttons">${active?button('continue','<strong>Continuar</strong>'+describe(active)):''}${button('load','Cargar partida')}${button('new','Nueva partida')}${button('mode','Cambiar modo')}</div><p class="menu-footnote">Cada partida conserva su propio guardado automático.</p></div>`);
+   host.show(header('Tu próximo viaje')+`<div class="main-menu-buttons">${active?button('continue','<strong>Continuar</strong>'+describe(active)):''}${button('load','Cargar partida')}${button('new','Nueva partida')}${button('mode','Cambiar modo')}</div><p class="menu-footnote">Cada partida conserva su propio guardado automático.</p><a class="dev-center-link" href="./laboratorios.html" target="_blank" rel="noopener">⚒ Centro de desarrollo · Laboratorios y frameworks</a></div>`);
    on('continue',host.resume);on('load',loadMenu);on('new',()=>nameForm(false));on('mode',chooseMode);
   }catch(e){error(e)}
  };
  const chooseMode=()=>{
   if(!host.save())return;setProgressWrites(false);
-  host.show(`<div class="start-screen"><div class="eyebrow">SOFÍA Y LOS MUNDOS DE LAS IDEAS</div><h2>Elige cómo viajar</h2><div class="play-modes">${button('story','<strong>Historia</strong><span>Recorre una ruta y descubre los planetas paso a paso.</span>')}${button('free','<strong>Libre</strong><span>Elige cualquier mundo y explora a tu ritmo.</span>')}</div>${localStorage.getItem('sofia-play-mode-v1')?button('back','Volver al menú'):''}</div>`);
+  host.show(`<div class="start-screen"><div class="eyebrow">SOFÍA Y LOS MUNDOS DE LAS IDEAS</div><h2>Elige cómo viajar</h2><div class="play-modes">${button('story','<strong>Historia</strong><span>Recorre una ruta y descubre los planetas paso a paso.</span>')}${button('free','<strong>Libre</strong><span>Elige cualquier mundo y explora a tu ritmo.</span>')}</div>${localStorage.getItem('sofia-play-mode-v1')?button('back','Volver al menú'):''}<a class="dev-center-link" href="./laboratorios.html" target="_blank" rel="noopener">⚒ Centro de desarrollo · Laboratorios y frameworks</a></div>`);
   const choose=(mode:PlayMode)=>{try{selectMode(mode);if(mode===PLAY_MODE)open();else host.reload(false)}catch(e){error(e)}};
   on('story',()=>choose('story'));on('free',()=>choose('free'));on('back',open);
  };
