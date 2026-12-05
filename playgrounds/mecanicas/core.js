@@ -4,6 +4,11 @@
  */
 export const MODES = Object.freeze({
   combat:{id:'combat',title:'Combate común',philosopher:'Laboratorio aislado',action:'Pulso de energía',instruction:'F o botón Pulso. Tres impactos por enemigo. Prueba derrota y reintento; no se guardan partidas. El encapuchado y la vasija de prueba usan el mismo controlador.',background:'cave',projectile:'pulse',targetSpeed:0,targets:[]},
+  ignorance:{
+    id:'ignorance',title:'Sombras de la ignorancia',philosopher:'Sofía · Conocimiento y filosofía',
+    action:'Pulso de claridad',instruction:'La Rastreadora persigue a Sofía y la Veladora lanza ecos oscuros. Defiende la sabiduría con F o Pulso y avanza hacia la segunda sombra.',
+    background:'cave',projectile:'pulse',targetSpeed:0,targets:[]
+  },
   movement: {
     id:'movement', title:'Mecánicas de Sofía', philosopher:'Laboratorio de movimiento',
     action:'Movimiento lateral 2D',

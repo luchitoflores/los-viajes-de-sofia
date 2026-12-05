@@ -1,5 +1,6 @@
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
+import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
 import {controlIcon} from '../../src/gameplay/control-icons.ts';
 import {RoomLight} from '../../src/engine/room-lighting.ts';
@@ -43,12 +44,12 @@ function modeInfo(modeId){
 }
 class MechanicsPlayground extends Phaser.Scene {
   constructor(){super('MechanicsPlayground')}
-  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);
+  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);preloadShadows(this);
     for(const [key,file] of Object.entries(ASSETS))this.load.image(key,'./assets/'+file);
     for(let i=0;i<6;i++)this.load.image('sofia_'+i+'.png','./assets/sofia_'+i+'.png');
   }
   create(){
-    prepareSofia(this);prepareSofiaActions(this);
+    prepareSofia(this);prepareSofiaActions(this);registerShadowAnimations(this);
     this.keys=this.input.keyboard.addKeys({
       left:Phaser.Input.Keyboard.KeyCodes.LEFT,right:Phaser.Input.Keyboard.KeyCodes.RIGHT,
       up:Phaser.Input.Keyboard.KeyCodes.UP,down:Phaser.Input.Keyboard.KeyCodes.DOWN,
@@ -73,10 +74,9 @@ class MechanicsPlayground extends Phaser.Scene {
     this.actor=createActor(390,H-80);this.held=attachHeldLamp(this,this.ship,()=>toolConfig.lamp,()=>lampState(toolProgress,toolConfig),()=>avatarKind!=='foot');
     this.labLighting={darkness:.72};this.roomLight=new RoomLight(this,this.labLighting,()=>toolProgress.flags,()=>({on:avatarKind==='foot'&&this.modeId==='movement'&&lampState(toolProgress,toolConfig).on,radius:toolConfig.lamp.radius,intensity:1,focused:true,facing:this.ship.flipX?-1:1}));
     activeScene=this;window.__mechanicsScene=this;
-    this.setMode('movement');
-    // Abrir mostrando la animación real de Sofía, no la nave.
-    const requested=new URLSearchParams(location.search).get('actor');
-    this.setAvatar(requested==='ship'?'ship':'foot');
+    const requested=new URLSearchParams(location.search);
+    this.modeId=requested.get('mode')==='ignorance'?'ignorance':'movement';
+    this.setAvatar(requested.get('actor')==='ship'?'ship':'foot');
   }
   setAvatar(kind){
     if(kind!=='foot'&&kind!=='ship')return;
@@ -92,7 +92,7 @@ class MechanicsPlayground extends Phaser.Scene {
     this.glow.setVisible(!foot);this.thruster.setVisible(!foot);
     this.floor.setVisible(foot);this.floorEdge.setVisible(foot);
     document.querySelectorAll('[data-avatar]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.avatar===kind)));
-    this.setMode(this.modeId);this.controlsVisibility();
+    this.setMode(this.modeId);
   }
   controlsVisibility(){
     const foot=avatarKind==='foot',movement=this.modeId==='movement';
@@ -101,10 +101,12 @@ class MechanicsPlayground extends Phaser.Scene {
     document.querySelector('[data-dir=run]').hidden=false;document.querySelector('[data-dir=run]').disabled=!foot||!profile.run;
     document.querySelector('[data-dir=crouch]').hidden=false;document.querySelector('[data-dir=crouch]').disabled=!foot||!profile.crouch;
     document.getElementById('tool-light').hidden=!foot||!movement;
+    document.querySelector('[data-avatar=ship]').disabled=this.modeId==='ignorance';
     document.querySelector('.right-actions').classList.toggle('movement-controls',foot&&movement);
   }
   setMode(id){
     if(!MODES[id])return;
+    if(id==='ignorance'&&avatarKind!=='foot'){this.modeId=id;this.setAvatar('foot');return}
     this.combat?.destroy();this.combat=null;this.combatPaused=false;this.modeId=id;this.mode=MODES[id];this.sequence=makeSequence(id);
     this.index=0;this.score=0;this.hits=0;this.elapsed=0;this.lastShot=-10000;
     for(const obj of [...this.targets,...this.bullets])obj.view.destroy();
@@ -113,11 +115,16 @@ class MechanicsPlayground extends Phaser.Scene {
     if(this.shade)this.shade.destroy();
     this.background=this.add.image(W/2,H/2,this.mode.background).setDisplaySize(W,H).setDepth(-40);
     this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,id==='shadows'?.37:.2).setDepth(-39);
-    if(id==='combat'){
-     const flags=[],records={};this.combat=new PhaserCombat(this,combatExamples,{
-      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
+    const encounters=id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
+    if(encounters){
+     const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
+      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>shadowAnimations[id],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,170,W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{this.actor.x=clamp(x-100,170,W-210)},
-      begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(combatExamples.find(c=>c.id===id).victoryFlag);$('learning-log').textContent='Enemigo vencido. Camina hacia la derecha para probar el siguiente aspecto.'},
+      begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
+       const log=$('learning-log');
+       if(this.modeId==='ignorance'){
+        log.textContent=flags.length===encounters.length?'La luz vuelve al laboratorio. Las dos sombras se han disipado.':'La Rastreadora se disipó. Camina hacia la derecha para encontrar a la Veladora.';
+       }else log.textContent='Enemigo vencido. Camina hacia la derecha para probar el siguiente aspecto.'},
       defeat:(id,retry)=>{this.combatPaused=true;const b=document.createElement('button');b.textContent='Reintentar encuentro';b.id='lab-combat-retry';$('learning-log').replaceChildren(b);b.onclick=()=>{records[id]={state:'active',attempts:(records[id]?.attempts??0)+1};this.combatPaused=false;retry();b.remove()}}
      });
     }
@@ -235,6 +242,7 @@ document.querySelectorAll('[data-dir]').forEach(button=>{
   const name=button.dataset.dir;
   button.addEventListener('pointerdown',e=>{
     e.preventDefault();touch[name]=true;button.classList.add('pressed');
+    if(name==='fire'&&activeScene?.combat)activeScene.fire();
     button.setPointerCapture?.(e.pointerId);
   });
   const stop=e=>{e.preventDefault();touch[name]=false;button.classList.remove('pressed')};
