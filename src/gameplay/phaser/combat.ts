@@ -29,7 +29,7 @@ export class PhaserCombat {
     }
    }
    else view=scene.add.rectangle(c.x,c.y,60*c.scale,120*c.scale,0x62556f).setOrigin(.5,1).setData('provisional','Recurso de enemigo pendiente');
-   view.setDepth(14).setData('combatEnemy',c.id).setInteractive({useHandCursor:true});view.on('pointerup',()=>{if(host.blocked()||host.editing())return;const state=this.models.get(c.id)!;if(state.status==='active'){const hero=(scene as any).player??(scene as any).ship;hero?.setFlipX?.(state.enemyX<host.hero().x);this.attack()}else{this.requested.add(c.id);host.approach(state.enemyX)}});this.views.set(c.id,view);
+   view.setDepth(14).setData('combatEnemy',c.id).setInteractive({useHandCursor:true});view.on('pointerup',()=>{if(host.blocked()||host.editing())return;const state=this.models.get(c.id)!;if(state.status==='active'){const hero=(scene as any).player??(scene as any).ship;hero?.setFlipX?.(state.enemyX<host.hero().x);this.attack()}else if(state.status==='inactive'&&meets(host.flags(),c)){this.requested.add(c.id);host.approach(state.enemyX)}});this.views.set(c.id,view);
   }
   scene.input.keyboard?.on('keydown-F',this.keyDown);scene.input.keyboard?.on('keyup-F',this.keyUp);window.addEventListener('blur',this.keyUp);scene.events.once('shutdown',this.destroy,this);
  }
