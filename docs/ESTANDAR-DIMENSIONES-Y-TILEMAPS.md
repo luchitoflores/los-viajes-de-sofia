@@ -148,3 +148,7 @@ Prototipo solicitado el 4-dic-2026, inspirado en la distribución de Sorceress, 
 ### Interfaz adaptable a tablet
 
 En horizontal se mantienen tres columnas compactas (proyecto/croma, vista previa y cuatro miniaturas, prompts/inspector), con desplazamiento interno. Las miniaturas permiten escala, altura, visibilidad y restablecimiento sin abrir el inspector avanzado. La barra superior permite ocultar cada lateral y ampliar la vista; Escape restaura la vista normal. En vertical la composición se coloca arriba y los paneles debajo. La resolución lógica de la escena sigue en 1280×720; no cambian el compositor, los formatos guardados ni la física. Los prompts siguen siendo texto para generación externa, no un servicio de IA. Validación de sintaxis JS y estructura de controles realizada; pendiente comprobación visual en tablet y publicación.
+
+### Muestra Caverna de Platón · Cristales violetas
+
+Disponible en el selector de muestras del laboratorio. Carga `public/parallax/presets/caverna-violeta.json` mediante el importador v1 existente. Incluye fondo lejano, plano intermedio y primer plano a escala 2/3 (originales 1920×1080), velocidades 0,12 / 0,35 / 1,20; deja la capa jugable vacía para cargar arte propio. El overlay independiente y los recursos opcionales del kit no se incluyen aún en esta muestra de cuatro capas. No modifica mapas ni escenas de Platón. Pendiente comprobar las uniones de las texturas en movimiento y el aspecto en navegador.
