@@ -117,3 +117,7 @@ Prueba reproducible: `tests/browser_map_defeat.py`, recorrido con teclado hasta 
 ### Sombras de la ignorancia en el laboratorio de Mecánicas
 
 En `playground.html?mode=ignorance` se prueban dos sombras originales con animaciones de seis fotogramas. La Rastreadora persigue a Sofía y hace daño por contacto. La Veladora patrulla y lanza ecos oscuros después de que Sofía disipe a la primera. F o el botón Pulso permiten responder. El encuentro utiliza el controlador de combate común, incluido el reintento, y su estado dura solo durante la prueba.
+
+### Pruebas visuales de lógica, Sartre y Platón
+
+En Mecánicas, la lógica se prueba con soportes quebrados y estructuras reforzadas; Sartre, con máscaras atadas y puertas abiertas. Las siluetas de Platón son cuatro PNG transparentes que revelan su figura al iluminarlas. Los objetivos ocupan posiciones separadas y se reponen después de mostrar el resultado. Se apunta hacia cualquier ángulo al arrastrar el botón Pulso, al tocar el escenario o con I/J/K/L. F y Espacio disparan. El pulso de Sofía sale del emisor de su mano y el de la nave, de su proa. La representación material de los proyectiles se aplica al laboratorio, incluido el combate.

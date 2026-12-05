@@ -2,6 +2,7 @@ import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
 import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
+import {preloadVisuals,createTarget,shotPose,laboratoryProjectile} from './visuals.js';
 import {controlIcon} from '../../src/gameplay/control-icons.ts';
 import {RoomLight} from '../../src/engine/room-lighting.ts';
 import Phaser from 'phaser';
@@ -20,7 +21,6 @@ const settings={...DEFAULT_SETTINGS};
 let activeScene=null,feedbackTimer=null,avatarKind='foot';
 const ASSETS={
   ship:'polis-ship.png',galaxy:'galaxy.jpg',cave:'plato-03_fuego_y_sombras.png',
-  horse:'shadow_horse.webp',tree:'shadow_tree.webp',warrior:'shadow_warrior.webp',
   vase:'polis-vase.png',warden:'cave-warden.png'
 };
 
@@ -38,13 +38,14 @@ function modeInfo(modeId){
   $('mode-label').textContent=m.title;
   $('lesson-title').textContent=m.philosopher;
   $('lesson-instruction').textContent=m.instruction;
-  $('lesson-action').textContent=m.action+'. El movimiento, el proyectil, las colisiones y el resultado son reutilizables.';
+  $('lesson-action').textContent=m.action;
   document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===modeId)));
+  $('walk-hint').textContent=modeId==='movement'?'Joystick o A/D para caminar. Shift corre y ↑ salta.':`Arrastra el botón ${modeId==='shadows'?'Luz':'Pulso'} para apuntar. En teclado usa I/J/K/L y dispara con F o Espacio.`;
   document.querySelector('.fire').innerHTML=controlIcon('fire')+'<small>'+(modeId==='shadows'?'Luz':'Pulso')+'</small>';
 }
 class MechanicsPlayground extends Phaser.Scene {
   constructor(){super('MechanicsPlayground')}
-  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);preloadShadows(this);
+  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);preloadShadows(this);preloadVisuals(this);
     for(const [key,file] of Object.entries(ASSETS))this.load.image(key,'./assets/'+file);
     for(let i=0;i<6;i++)this.load.image('sofia_'+i+'.png','./assets/sofia_'+i+'.png');
   }
@@ -55,27 +56,41 @@ class MechanicsPlayground extends Phaser.Scene {
       up:Phaser.Input.Keyboard.KeyCodes.UP,down:Phaser.Input.Keyboard.KeyCodes.DOWN,
       a:Phaser.Input.Keyboard.KeyCodes.A,d:Phaser.Input.Keyboard.KeyCodes.D,
       w:Phaser.Input.Keyboard.KeyCodes.W,s:Phaser.Input.Keyboard.KeyCodes.S,
-      fire:Phaser.Input.Keyboard.KeyCodes.SPACE,run:Phaser.Input.Keyboard.KeyCodes.SHIFT,crouch:Phaser.Input.Keyboard.KeyCodes.C
+      aimLeft:Phaser.Input.Keyboard.KeyCodes.J,aimRight:Phaser.Input.Keyboard.KeyCodes.L,
+      aimUp:Phaser.Input.Keyboard.KeyCodes.I,aimDown:Phaser.Input.Keyboard.KeyCodes.K,
+      pulse:Phaser.Input.Keyboard.KeyCodes.F,fire:Phaser.Input.Keyboard.KeyCodes.SPACE,run:Phaser.Input.Keyboard.KeyCodes.SHIFT,crouch:Phaser.Input.Keyboard.KeyCodes.C
     });
     this.input.keyboard.addCapture(['LEFT','RIGHT','UP','DOWN','SPACE']);
+    const fireFromKeyboard=event=>{
+      if(event.ctrlKey||event.metaKey||document.activeElement?.matches('input,textarea,select'))return;
+      this.fire();
+    };
+    this.input.keyboard.on('keydown-F',event=>{if(!this.combat)fireFromKeyboard(event)});
+    this.input.keyboard.on('keydown-SPACE',fireFromKeyboard);
     this.targets=[];this.bullets=[];
-    this.background=null;this.shade=null;this.elapsed=0;this.lastShot=-10000;
+    this.background=null;this.shade=null;this.lastShot=-10000;
     this.glow=this.add.circle(390,H/2,56,0x67dff3,.18).setDepth(9);
     this.ship=this.add.sprite(390,H/2,'ship').setDisplaySize(113,105).setDepth(10);
-    this.thruster=this.add.circle(335,H/2,15,0xffb067,.7).setDepth(8);
+    this.thruster=this.add.circle(335,H/2,11,0xffb067,.6).setDepth(8);
+    this.emitter=this.add.image(0,0,'lab-emitter').setDisplaySize(27,12).setDepth(12).setVisible(false);
+    this.aimLine=this.add.graphics().setDepth(13);
     this.floor=this.add.rectangle(W/2,H-40,W,80,0x304254,.95).setDepth(1).setVisible(false);
     this.floorEdge=this.add.rectangle(W/2,H-80,W,5,0xc6c5b0,.95).setDepth(2).setVisible(false);
     this.grounded=true;this.verticalVelocity=0;this.wasJump=false;
-    this.tooltip=this.add.text(470,215,'◀ Camina ▶ · ▲ Salta',{
-      fontFamily:'system-ui',fontSize:'14px',color:'#f4f4ff',
-      backgroundColor:'#10152cbb',padding:{x:11,y:7}
-    }).setOrigin(.5).setDepth(19);
-    this.tweens.add({targets:this.tooltip,alpha:0,delay:3500,duration:650});
     this.actor=createActor(390,H-80);this.held=attachHeldLamp(this,this.ship,()=>toolConfig.lamp,()=>lampState(toolProgress,toolConfig),()=>avatarKind!=='foot');
     this.labLighting={darkness:.72};this.roomLight=new RoomLight(this,this.labLighting,()=>toolProgress.flags,()=>({on:avatarKind==='foot'&&this.modeId==='movement'&&lampState(toolProgress,toolConfig).on,radius:toolConfig.lamp.radius,intensity:1,focused:true,facing:this.ship.flipX?-1:1}));
     activeScene=this;window.__mechanicsScene=this;
     const requested=new URLSearchParams(location.search);
-    this.modeId=requested.get('mode')==='ignorance'?'ignorance':'movement';
+    const mode=requested.get('mode');
+    this.modeId=Object.hasOwn(MODES,mode)?mode:'movement';
+    const aimAtPointer=pointer=>{
+      if(pointer.event.target!==this.game.canvas||this.modeId==='movement')return false;
+      const pose=this.pose();
+      this.setAim(pointer.x-pose.x,pointer.y-pose.y);
+      return true;
+    };
+    this.input.on('pointermove',pointer=>{if(!pointer.wasTouch)aimAtPointer(pointer)});
+    this.input.on('pointerdown',pointer=>{if(aimAtPointer(pointer))this.fire()});
     this.setAvatar(requested.get('actor')==='ship'?'ship':'foot');
   }
   setAvatar(kind){
@@ -101,14 +116,19 @@ class MechanicsPlayground extends Phaser.Scene {
     document.querySelector('[data-dir=run]').hidden=false;document.querySelector('[data-dir=run]').disabled=!foot||!profile.run;
     document.querySelector('[data-dir=crouch]').hidden=false;document.querySelector('[data-dir=crouch]').disabled=!foot||!profile.crouch;
     document.getElementById('tool-light').hidden=!foot||!movement;
-    document.querySelector('[data-avatar=ship]').disabled=this.modeId==='ignorance';
+    document.querySelector('[data-avatar=ship]').disabled=this.modeId==='ignorance'||this.modeId==='combat';
     document.querySelector('.right-actions').classList.toggle('movement-controls',foot&&movement);
   }
   setMode(id){
     if(!MODES[id])return;
-    if(id==='ignorance'&&avatarKind!=='foot'){this.modeId=id;this.setAvatar('foot');return}
+    if((id==='ignorance'||id==='combat')&&avatarKind!=='foot'){this.modeId=id;this.setAvatar('foot');return}
     this.combat?.destroy();this.combat=null;this.combatPaused=false;this.modeId=id;this.mode=MODES[id];this.sequence=makeSequence(id);
-    this.index=0;this.score=0;this.hits=0;this.elapsed=0;this.lastShot=-10000;
+    if(id==='fallacies'||id==='badFaith'){
+      const firstAlternative=this.sequence.findIndex(target=>!target.valid);
+      const [alternative]=this.sequence.splice(firstAlternative,1);
+      this.sequence.splice(2,0,alternative);
+    }
+    this.index=0;this.score=0;this.hits=0;this.lastShot=-10000;this.aim=null;
     for(const obj of [...this.targets,...this.bullets])obj.view.destroy();
     this.targets=[];this.bullets=[];
     if(this.background)this.background.destroy();
@@ -118,7 +138,8 @@ class MechanicsPlayground extends Phaser.Scene {
     const encounters=id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
-      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>shadowAnimations[id],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
+      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>shadowAnimations[id],
+      shot:()=>this.muzzle(),projectileTexture:p=>laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,170,W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
@@ -128,109 +149,134 @@ class MechanicsPlayground extends Phaser.Scene {
       defeat:(id,retry)=>{this.combatPaused=true;const b=document.createElement('button');b.textContent='Reintentar encuentro';b.id='lab-combat-retry';$('learning-log').replaceChildren(b);b.onclick=()=>{records[id]={state:'active',attempts:(records[id]?.attempts??0)+1};this.combatPaused=false;retry();b.remove()}}
      });
     }
+    if(this.sequence.length){
+      const positions=id==='shadows'?[[220,309],[575,411],[763,273]]:[[233,350],[595,411],[761,255]];
+      this.slots=positions.map(([x,y])=>({x,y}));
+      for(const slot of this.slots)this.spawnTarget(slot);
+    }else this.slots=[];
     modeInfo(id);this.controlsVisibility();this.updateHud();
     $('learning-log').textContent=this.mode.instruction;
     $('feedback').classList.remove('show');clearTimeout(feedbackTimer);
   }
   updateHud(){$('points').textContent=String(this.score);$('hits').textContent=String(this.hits)}
+  setAim(x,y){
+    const length=Math.hypot(x,y);
+    if(length>0)this.aim={x:x/length,y:y/length};
+  }
+  pose(){return shotPose(this.ship,avatarKind==='foot',this.aim)}
+  muzzle(){
+    const {x,y,dx,dy,barrel}=this.pose();
+    return {x:x+dx*barrel,y:y+dy*barrel,dx,dy};
+  }
+  showAim(show){
+    const {x,y,dx,dy,barrel}=this.pose();
+    const angle=Math.atan2(dy,dx);
+    if(avatarKind==='ship'){
+      this.ship.setRotation(angle+Math.PI/2);
+      this.thruster.setPosition(x-dx*50,y-dy*50);
+    }
+    this.emitter.setVisible(avatarKind==='foot'&&this.modeId!=='movement');
+    if(this.emitter.visible)this.emitter.setPosition(x+dx*8,y+dy*8).setRotation(angle);
+    this.aimLine.clear();
+    if(!show)return;
+    const endX=x+dx*(barrel+42),endY=y+dy*(barrel+42);
+    this.aimLine.lineStyle(2,0xfde1ad,.7).strokeLineShape(new Phaser.Geom.Line(x+dx*(barrel+12),y+dy*(barrel+12),endX,endY));
+    this.aimLine.strokeCircle(endX,endY,5);
+  }
   fire(){
+    if(this.modeId==='movement'||this.combatPaused)return;
     if(this.combat){this.combat.attack();return}
     if(!shotReady(this.time.now,this.lastShot,settings.cadence))return;
     this.lastShot=this.time.now;
+    const {x,y,dx,dy}=this.muzzle();
     const light=this.mode.projectile==='light';
-    const view=this.add.container(this.ship.x+(avatarKind==='foot'?42:65),this.ship.y-(avatarKind==='foot'?48:0)).setDepth(14);
-    view.add([
-      this.add.circle(0,0,light?17:11,light?0xffea92:0x5fe5ff,.28),
-      this.add.rectangle(-16,0,24,4,light?0xffe9bb:0xaff4ff,.7),
-      this.add.ellipse(0,0,light?31:23,9,light?0xffed85:0x84edff)
-    ]);
-    this.bullets.push({view,speed:690});
+    const view=this.add.image(x,y,light?'lab-light':'lab-bolt')
+      .setDisplaySize(light?51:40,light?20:16).setRotation(Math.atan2(dy,dx)).setDepth(14);
+    this.bullets.push({view,velocity:{x:dx*690,y:dy*690}});
   }
-  spawnTarget(){
-    if(this.targets.length>=6)return;
+  spawnTarget(slot){
     const definition=nextTarget(this.sequence,this.index++);
-    const lane=avatarKind==='foot'?H-128:[115,205,301,391][(this.index*3)%4];
-    const view=this.add.container(1060,lane+(Math.random()-.5)*23).setDepth(5);
-    const shadow=this.modeId==='shadows';
-    if(shadow){
-      const sprite=this.add.image(0,-5,definition.sprite).setDisplaySize(105,100).setAlpha(.9);
-      if(definition.sprite==='vase')sprite.setTint(0x353449);
-      view.add([
-        this.add.circle(0,-3,56,0xffd590,.17),
-        sprite,
-        this.add.rectangle(0,54,174,26,0x10182f,.91).setStrokeStyle(1,0xbfa98f,.6),
-        this.add.text(0,54,definition.label,{fontFamily:'system-ui',fontSize:'13px',color:'#fff2d3'}).setOrigin(.5)
-      ]);
-    }else{
-      const color=definition.valid?0x68538f:0x376b74;
-      view.add([
-        this.add.rectangle(4,5,236,84,0x080b19,.58),
-        this.add.rectangle(0,0,236,84,color,.95).setStrokeStyle(2,0xece0ff,.87),
-        this.add.text(0,0,definition.label,{
-          fontFamily:'system-ui',fontSize:'17px',color:'#fff',align:'center',fontStyle:'bold',
-          wordWrap:{width:215}
-        }).setOrigin(.5)
-      ]);
-    }
-    this.targets.push({view,definition,speed:this.mode.targetSpeed,rx:shadow?68:123,ry:shadow?60:49});
+    const view=createTarget(this,definition,this.modeId,slot.x,slot.y);
+    this.targets.push({view,definition,slot,rx:36,ry:36});
   }
   impact(bullet,target){
     const x=target.view.x,y=target.view.y;
     const decision=scoreImpact(target.definition);
-    bullet.view.destroy();target.view.destroy();
+    bullet.view.destroy();
     this.bullets.splice(this.bullets.indexOf(bullet),1);
-    this.targets.splice(this.targets.indexOf(target),1);
+    if(target.revealed)return;
     this.score+=decision.points;if(decision.kind==='correct')this.hits++;
     this.updateHud();notice(decision);
-    const halo=this.add.circle(x,y,16,decision.kind==='correct'?0xffde9d:0xff8181,.72).setDepth(20);
-    this.tweens.add({targets:halo,scale:5,alpha:0,duration:440,onComplete:()=>halo.destroy()});
+    if(this.modeId==='shadows'){
+      target.revealed=true;target.view.setTexture('lab-'+target.definition.sprite).setDisplaySize(96,96);
+      target.replaceAt=this.time.now+1300;
+      const glow=this.add.circle(x,y,46,0xffd587,.2).setDepth(4);
+      this.tweens.add({targets:glow,alpha:0,duration:1100,onComplete:()=>glow.destroy()});
+    }else{
+      target.revealed=true;target.replaceAt=this.time.now+1050;
+      if(!target.definition.valid){
+        this.tweens.add({targets:target.view,angle:{from:-6,to:6},duration:65,yoyo:true,repeat:1,onComplete:()=>target.view.setAngle(0)});
+        target.view.setTint(0xa2d9e5);
+      }else{
+        if(this.modeId==='badFaith')target.view.setTexture('lab-open').setDisplaySize(96,96);
+        this.tweens.add({targets:target.view,y:y-20,alpha:0,duration:650});
+        for(let i=0;i<5;i++){
+          const chip=this.add.image(x,y,'lab-ember').setDisplaySize(13,10).setDepth(20);
+          const angle=(i+.5)*Math.PI*2/5;
+          this.tweens.add({targets:chip,x:x+Math.cos(angle)*58,y:y+Math.sin(angle)*58,angle:160,alpha:0,duration:380,onComplete:()=>chip.destroy()});
+        }
+      }
+    }
   }
   update(time,delta){
     const dt=clamp(delta/1000,0,.04),k=this.keys;
     const typing=document.activeElement?.matches('input,textarea,select');
     const x=typing?0:stick.x||Number(k.right.isDown||k.d.isDown||touch.right)-Number(k.left.isDown||k.a.isDown||touch.left);
     const y=typing?0:stick.y||Number(k.down.isDown||k.s.isDown||touch.down)-Number(k.up.isDown||k.w.isDown||touch.up);
+    const ax=Number(k.aimRight.isDown)-Number(k.aimLeft.isDown),ay=Number(k.aimDown.isDown)-Number(k.aimUp.isDown);
+    if(!typing&&(ax||ay)&&this.modeId!=='movement')this.setAim(ax,ay);
     const direction=normalizedAxis(x,y);if(this.combatPaused){this.combat?.update(dt);return}
     if(avatarKind==='foot'){
       stepActor(this.actor,{axis:x,run:!typing&&(k.run.isDown||touch.run),crouch:!typing&&(k.crouch.isDown||k.down.isDown||touch.crouch),jump:!typing&&(k.up.isDown||k.w.isDown||touch.jump||this.modeId==='movement'&&k.fire.isDown)},profile,dt,{minX:170,maxX:W-210,floorAt:()=>H-80});
-      this.ship.setPosition(this.actor.x,this.actor.y).setAngle(0).setFlipX(this.actor.facing<0);
+      this.ship.setPosition(this.actor.x,this.actor.y).setAngle(0)
+        .setFlipX(this.aim&&Math.abs(this.aim.x)>.12?this.aim.x<0:this.actor.facing<0);
       animateActor(this.ship,this.actor.motion);
       $('actor-state').textContent=({idle:'Quieta',walk:'Caminando',run:'Corriendo',crouch:'Agachada',rise:'Saltando · sube',apex:'Salto · punto alto',fall:'Saltando · baja'})[this.actor.motion];
       const light=lampState(toolProgress,toolConfig);$('tool-light').setAttribute('aria-pressed',String(light.on));
     }else{
       this.ship.x=clamp(this.ship.x+direction.x*dt*settings.speed,80,W-80);
       this.ship.y=clamp(this.ship.y+direction.y*dt*settings.speed,70,H-68);
-      this.ship.setAngle(90+direction.y*8);
+      if(this.modeId==='movement'&&(direction.x||direction.y))this.setAim(direction.x,direction.y);
       this.glow.setPosition(this.ship.x,this.ship.y);
-      this.thruster.setPosition(this.ship.x-54,this.ship.y+8);
       $('actor-state').textContent='Vuelo · 2 ejes';
     }
     this.labLighting.darkness=avatarKind==='foot'&&this.modeId==='movement'?.72:0;this.roomLight.update(time,this.ship);
-    if(!typing&&(k.fire.isDown||touch.fire)&&this.modeId!=='movement')this.fire();
+    this.showAim(Boolean(this.aim)&&this.modeId!=='movement');
+    if(!typing&&(k.fire.isDown||(!this.combat&&k.pulse.isDown)||touch.fire))this.fire();
     if(this.combat){this.combat.update(dt);return}
-    this.elapsed+=delta;
-    if(this.elapsed>=settings.spawnInterval){this.elapsed=0;if(this.sequence.length)this.spawnTarget()}
+
     for(const bullet of [...this.bullets]){
-      advanceProjectile(bullet.view,{x:bullet.speed,y:0},dt);
-      if(bullet.view.x>W+60){
+      advanceProjectile(bullet.view,bullet.velocity,dt);
+      if(bullet.view.x<-60||bullet.view.x>W+60||bullet.view.y<-60||bullet.view.y>H+60){
         bullet.view.destroy();this.bullets.splice(this.bullets.indexOf(bullet),1);continue;
       }
       for(const target of [...this.targets]){
-        if(insideTarget(bullet.view,{x:target.view.x,y:target.view.y,rx:target.rx,ry:target.ry})){
+        if(!target.revealed&&insideTarget(bullet.view,{x:target.view.x,y:target.view.y,rx:target.rx,ry:target.ry})){
           this.impact(bullet,target);break;
         }
       }
     }
     for(const target of [...this.targets]){
-      target.view.x-=target.speed*dt;
-      if(target.view.x < -160){
-        target.view.destroy();this.targets.splice(this.targets.indexOf(target),1);
+      if(target.revealed&&time>=target.replaceAt){
+        target.view.destroy();
+        this.targets.splice(this.targets.indexOf(target),1);
+        this.spawnTarget(target.slot);
       }
     }
   }
 }
 new Phaser.Game({
-  type:Phaser.AUTO,parent:'arena',width:W,height:H,
+  type:Phaser.AUTO,parent:'arena-stage',width:W,height:H,
   backgroundColor:'#151b36',
   render:{pixelArt:false,antialias:true},
   scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH,width:W,height:H},
@@ -240,9 +286,9 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',(
 document.querySelectorAll('[data-avatar]').forEach(b=>b.addEventListener('click',()=>activeScene?.setAvatar(b.dataset.avatar)));
 document.querySelectorAll('[data-dir]').forEach(button=>{
   const name=button.dataset.dir;
+  if(name==='fire')return;
   button.addEventListener('pointerdown',e=>{
     e.preventDefault();touch[name]=true;button.classList.add('pressed');
-    if(name==='fire'&&activeScene?.combat)activeScene.fire();
     button.setPointerCapture?.(e.pointerId);
   });
   const stop=e=>{e.preventDefault();touch[name]=false;button.classList.remove('pressed')};
@@ -250,6 +296,36 @@ document.querySelectorAll('[data-dir]').forEach(button=>{
   button.addEventListener('pointercancel',stop);
   button.addEventListener('lostpointercapture',()=>{touch[name]=false;button.classList.remove('pressed')});
 });
+const fireControl=document.querySelector('[data-dir=fire]');
+let firePointer=null;
+fireControl.addEventListener('pointerdown',event=>{
+  if(!activeScene||firePointer)return;
+  event.preventDefault();
+  fireControl.setPointerCapture(event.pointerId);
+  const origin={id:event.pointerId,x:event.clientX,y:event.clientY,timer:0};
+  firePointer=origin;
+  fireControl.classList.add('pressed');
+  origin.timer=setTimeout(()=>{if(firePointer===origin)touch.fire=true},200);
+});
+fireControl.addEventListener('pointermove',event=>{
+  if(event.pointerId!==firePointer?.id)return;
+  const dx=event.clientX-firePointer.x,dy=event.clientY-firePointer.y;
+  if(Math.hypot(dx,dy)<9)return;
+  activeScene?.setAim(dx,dy);
+  touch.fire=true;
+});
+function endAim(event){
+  if(event&&event.pointerId!==firePointer?.id)return;
+  if(event?.type==='pointerup')activeScene?.fire();
+  clearTimeout(firePointer?.timer);
+  firePointer=null;touch.fire=false;
+  fireControl.classList.remove('pressed');
+}
+for(const event of ['pointerup','pointercancel','lostpointercapture'])fireControl.addEventListener(event,endAim);
+fireControl.addEventListener('keydown',event=>{
+  if(event.key==='Enter'){event.preventDefault();activeScene?.fire()}
+});
+window.addEventListener('blur',()=>endAim());
 window.addEventListener('blur',()=>{for(const key of Object.keys(touch))touch[key]=false});
 $('speed').addEventListener('input',e=>{settings.speed=Number(e.target.value);profile.speed=settings.speed;$('speed-label').textContent=String(settings.speed)});
 $('cadence').addEventListener('input',e=>{settings.cadence=Number(e.target.value);$('cadence-label').textContent=String(settings.cadence)});
@@ -265,7 +341,7 @@ $('preset-import').onchange=async e=>{try{const f=e.target.files?.[0];if(!f)retu
 $('preset-default').onclick=()=>{profile=structuredClone(explorationProfile);displayProfile()};
 displayProfile();
 
-document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='l'&&!e.repeat&&!document.activeElement?.matches('input,textarea,select'))commandLamp(toolProgress,toolConfig,'toggle')});
+document.addEventListener('keydown',e=>{if(activeScene?.modeId==='movement'&&e.key.toLowerCase()==='l'&&!e.repeat&&!document.activeElement?.matches('input,textarea,select'))commandLamp(toolProgress,toolConfig,'toggle')});
 
 for(const [key,label] of [['jump','Saltar'],['run','Correr'],['crouch','Agacharse']])document.querySelector('[data-dir='+key+']').innerHTML=controlIcon(key)+'<small>'+label+'</small>';
 $('tool-light').innerHTML=controlIcon('flashlight')+'<small>Linterna</small>';
