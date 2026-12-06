@@ -36,3 +36,23 @@ test('Investigation gates, migration and defeated saves retain the previous adve
  const old=structuredClone(w);delete old.interiors.fuego.encounters;delete old.dialogues['encapuchado-inicio'];const pack=JSON.parse(fs.readFileSync('public/worlds/plato-combat.json','utf8'));const migrated=restoreCombatContent(old,pack);assert.equal(migrated.interiors.fuego.encounters.length,1);assert.equal(restoreCombatContent(migrated,pack),migrated);migrated.interiors.fuego.encounters=[];assert.equal(restoreCombatContent(migrated,pack).interiors.fuego.encounters.length,0,'An explicitly deleted encounter must not reappear');
  const advanced=restoreProgress(w,{flags:['fuego_observado']});assert.equal(advanced.combats['caverna-encapuchado'].state,'defeated');
 });
+
+test('Practice orbs alternate between dodge heights and require distance',()=>{
+ const c=config();
+ const enemyLanes={high:105,low:43,minDistance:170};
+ const run=(hero,seconds)=>{
+  const state=createCombat(c,true);
+  for(let elapsed=0;elapsed<seconds;elapsed+=.02)stepCombat(c,state,typeof hero==='function'?hero(elapsed):hero,.02,{attack:false,enemyLanes},floor);
+  return state;
+ };
+ const hero={x:220,y:560,facing:1};
+ assert.equal(run({...hero,height:118},4).heroHp,2);
+ assert.equal(run({...hero,height:86},4).heroHp,3);
+ assert.equal(run({...hero,height:86},6.4).heroHp,2);
+ assert.equal(run(t=>t<4?{...hero,height:86}:{...hero,y:463,height:118},6.4).heroHp,3);
+ assert.equal(run({...hero,x:390,height:118},7).enemyShots,0);
+ const first=run({...hero,height:86},2.14).projectiles[0];
+ assert.equal(first.lane,'high');
+ assert.equal(first.y,455);
+ assert.equal(first.vy,0);
+});

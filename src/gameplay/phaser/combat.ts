@@ -1,11 +1,12 @@
 import type Phaser from 'phaser';
-import {combatPreset,parseCombatEncounter,createCombat,stepCombat,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile} from '../combat';
+import {combatPreset,parseCombatEncounter,createCombat,stepCombat,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes} from '../combat';
 import {meets} from '../conditions';
 import './combat.css';
 interface CombatHost {
- hero:()=>{x:number;y:number;facing:1|-1};flags:()=>string[];record:(id:string)=>CombatRecord|undefined;
+ hero:()=>CombatHero;flags:()=>string[];record:(id:string)=>CombatRecord|undefined;
  asset:(id:string)=>string;enemyAnimation?:(id:string)=>string|undefined;
  shot?:()=>{x:number;y:number;dx:number;dy:number};
+ enemyLanes?:EnemyShotLanes;
  projectileTexture?:(projectile:CombatProjectile)=>string;
  blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
  push:(dx:number)=>void;checkpoint:(x:number,y:number)=>void;approach:(x:number)=>void;
@@ -15,9 +16,21 @@ interface CombatHost {
 export class PhaserCombat {
  readonly configs:CombatEncounter[];readonly models=new Map<string,CombatState>();
  private views=new Map<string,any>();private projectiles=new Map<string,any>();private pending=new Set<string>();private finishing=new Set<string>();
- private requested=new Set<string>();private held=false;private queued=false;private destroyed=false;private hud:HTMLDivElement;private outline:Phaser.GameObjects.Graphics;
+ private requested=new Set<string>();private held=false;private queued=false;private destroyed=false;private hud:HTMLDivElement;
+ private bars?:{hero:HTMLProgressElement;enemy:HTMLProgressElement;heroText:HTMLSpanElement;enemyText:HTMLSpanElement};
+ private outline:Phaser.GameObjects.Graphics;
  constructor(private scene:Phaser.Scene,raw:CombatEncounter[],private host:CombatHost){
   this.configs=raw.map(parseCombatEncounter);this.hud=document.createElement('div');this.hud.className='combat-hud';this.hud.hidden=true;(document.getElementById('stage')??document.getElementById('arena')??document.body).append(this.hud);this.outline=scene.add.graphics().setDepth(120);
+  if(host.enemyLanes){
+   this.hud.classList.add('combat-bars');
+   const makeBar=(kind:string)=>{
+    const row=document.createElement('div'),text=document.createElement('span'),bar=document.createElement('progress');
+    row.className='combat-bar '+kind;row.append(text,bar);this.hud.append(row);
+    return {text,bar};
+   };
+   const hero=makeBar('hero'),enemy=makeBar('enemy');
+   this.bars={hero:hero.bar,heroText:hero.text,enemy:enemy.bar,enemyText:enemy.text};
+  }
   for(const c of this.configs){this.models.set(c.id,createCombat(c));const key=host.asset(c.asset);let view:any;
    if(scene.textures.exists(key)){
     const animation=host.enemyAnimation?.(c.asset),height=118*scene.scale.height/540*c.scale;
@@ -51,7 +64,7 @@ export class PhaserCombat {
    if(s.status==='inactive'&&record?.state==='active'){this.activate(c,true);break}
    if(s.status==='inactive'&&(c.trigger!=='interact'||this.requested.has(c.id))&&!this.pending.has(c.id)&&Math.abs(hero.x-s.enemyX)<=c.triggerRadius&&Math.abs(hero.y-s.enemyY)<180){this.requested.delete(c.id);this.pending.add(c.id);this.host.begin(c.id,()=>{if(!this.destroyed)this.activate(c)});break}
   }
-  for(const c of this.configs){const s=this.models.get(c.id)!;const result={heroPush:0,heroHit:false,enemyHit:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.()},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);
+  for(const c of this.configs){const s=this.models.get(c.id)!;const result={heroPush:0,heroHit:false,enemyHit:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.(),enemyLanes:this.host.enemyLanes},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);
    if(result.victory&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();const v=this.views.get(c.id);this.scene.tweens.add({targets:v,alpha:0,duration:250,onComplete:()=>v?.setVisible(false)});this.host.victory(c.id)}
    if(result.defeat&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();this.host.defeat(c.id,()=>{if(!this.destroyed)this.activate(c,true)})}
    const view=this.views.get(c.id);if(view?.active){view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
@@ -61,10 +74,29 @@ export class PhaserCombat {
  private paint(paused:boolean){const visible=new Set<string>();
   for(const c of this.configs){const s=this.models.get(c.id)!;for(const p of s.projectiles){const key=c.id+':'+p.id;visible.add(key);let view=this.projectiles.get(key);if(!view){const labTexture=this.host.projectileTexture?.(p);
    const asset=labTexture??(p.side==='enemy'&&c.attack.asset?this.host.asset(c.attack.asset):null);
-   view=asset&&this.scene.textures.exists(asset)?this.scene.add.image(p.x,p.y,asset).setDisplaySize(labTexture&&p.side==='sofia'?40:p.radius*2,labTexture&&p.side==='sofia'?16:p.radius*2).setRotation(labTexture?Math.atan2(p.vy,p.vx):0):this.scene.add.circle(p.x,p.y,p.radius,p.side==='enemy'?parseInt(c.attack.color.slice(1),16):0x68dcea,.95).setStrokeStyle(2,p.side==='enemy'?0x9d87bd:0xc7fcff);view.setDepth(60);this.projectiles.set(key,view)}view.setPosition(p.x,p.y)}}
+   view=asset&&this.scene.textures.exists(asset)?this.scene.add.image(p.x,p.y,asset).setDisplaySize(labTexture&&p.side==='sofia'?40:p.radius*(p.lane?3.25:2),labTexture&&p.side==='sofia'?16:p.radius*(p.lane?3.25:2)).setRotation(labTexture?Math.atan2(p.vy,p.vx):0):this.scene.add.circle(p.x,p.y,p.radius,p.side==='enemy'?parseInt(c.attack.color.slice(1),16):0x68dcea,.95).setStrokeStyle(2,p.side==='enemy'?0x9d87bd:0xc7fcff);view.setDepth(60);this.projectiles.set(key,view)}view.setPosition(p.x,p.y);if(p.lane)view.rotation+=.035;}}
   for(const [id,view] of this.projectiles)if(!visible.has(id)){view.destroy();this.projectiles.delete(id)}
   this.outline.clear();if(this.host.editing())for(const c of this.configs){this.outline.lineStyle(2,0xac91d5,.7).strokeRect(c.zone.min,c.y-c.hitbox.height,c.zone.max-c.zone.min,c.hitbox.height).lineStyle(2,0x80d6cf).strokeCircle(c.checkpoint.x,c.checkpoint.y,10)}
-  const active=this.active();this.hud.hidden=paused||!active;if(active){const s=this.models.get(active.id)!,text=`Vida: ${s.heroHp}/${active.sofia.hp} · ${active.name}: ${s.enemyHp}/${active.hp} · F / Pulso`;if(this.hud.textContent!==text)this.hud.textContent=text;const player=(this.scene as any).player??(this.scene as any).ship;if(player?.active)player.setAlpha(!paused&&s.time<s.invulnerableUntil ? .5+.5*Math.abs(Math.sin(s.time*24)):1)}
+  const active=this.active();
+  const lanes=this.host.enemyLanes;
+  if(active&&lanes&&!paused&&active.attack.type==='projectile'){
+   const state=this.models.get(active.id)!;
+   const dx=this.host.hero().x-state.enemyX,remaining=active.attack.interval-(state.time-state.lastEnemyShot);
+   if(Math.abs(dx)>=lanes.minDistance&&remaining<=.55){
+    const lane=state.enemyShots%2===0?'high':'low',x=state.enemyX+(Math.sign(dx)||-1)*active.hitbox.width*.42;
+    const y=this.host.floorAt(state.enemyX)-lanes[lane];
+    const color=lane==='high'?0x9bdbff:0xffc778;
+    this.outline.fillStyle(color,.25).fillCircle(x,y,16).lineStyle(2,color,.95).strokeCircle(x,y,9);
+   }
+  }
+  this.hud.hidden=paused||!active;if(active){const s=this.models.get(active.id)!,text=`Vida: ${s.heroHp}/${active.sofia.hp} · ${active.name}: ${s.enemyHp}/${active.hp} · F / Pulso`;if(this.bars){
+   this.paintBar(this.bars.hero,this.bars.heroText,'Sofía',s.heroHp,active.sofia.hp);
+   this.paintBar(this.bars.enemy,this.bars.enemyText,active.name,s.enemyHp,active.hp);
+  }else if(this.hud.textContent!==text)this.hud.textContent=text;const player=(this.scene as any).player??(this.scene as any).ship;if(player?.active)player.setAlpha(!paused&&s.time<s.invulnerableUntil ? .5+.5*Math.abs(Math.sin(s.time*24)):1)}
+ }
+ private paintBar(bar:HTMLProgressElement,text:HTMLSpanElement,name:string,hp:number,max:number){
+  bar.max=max;bar.value=hp;bar.setAttribute('aria-label','Vida de '+name);
+  const label=name+' · '+hp+'/'+max;if(text.textContent!==label)text.textContent=label;
  }
  private clearProjectiles(){for(const s of this.models.values())s.projectiles=[];for(const v of this.projectiles.values())v.destroy();this.projectiles.clear()}
  destroy(){if(this.destroyed)return;this.destroyed=true;this.scene.input.keyboard?.off('keydown-F',this.keyDown);this.scene.input.keyboard?.off('keyup-F',this.keyUp);window.removeEventListener('blur',this.cancelAttack);this.clearProjectiles();for(const v of this.views.values())v.destroy();this.views.clear();this.outline.destroy();this.hud.remove();const player=(this.scene as any).player??(this.scene as any).ship;if(player?.active)player.setAlpha(1)}

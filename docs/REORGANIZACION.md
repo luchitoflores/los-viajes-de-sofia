@@ -125,3 +125,5 @@ En Mecánicas, la lógica se prueba con soportes quebrados y estructuras reforza
 ### Bestiario 2D en el laboratorio
 
 La prueba `playground.html?mode=bestiary` incluye la Sombra de Platón, el Velo del Escepticismo y la Piedra del Estoico. Sus hojas PNG transparentes tienen seis fotogramas de 160 × 160. Se puede elegir rival y probar los mismos sprites y reglas de combate en la caverna o en un fondo de prueba iluminado inspirado en el Hiperuráneo. El escenario se cambia en el laboratorio, sin aplicar cambios a un mundo narrativo.
+
+El Bestiario inicia con Sofía a la izquierda y el rival a la derecha. Las barras aparecen al entrar en alcance. Sofía tiene 16 puntos de vida; los rivales tienen 16 o 20. La Sombra ataca por contacto; el Velo y la Piedra alternan orbes altos azules y bajos dorados desde lejos, con aviso antes del disparo. La colisión de Sofía se reduce al agacharse y el salto evita los orbes bajos.

@@ -22,33 +22,45 @@ export function parseCombatEncounter(raw:unknown):CombatEncounter{
  for(const list of [c.requires,c.excludes,c.reward?.flags,c.reward?.concepts,c.reward?.memories,c.reward?.items])if(list!==undefined&&(!Array.isArray(list)||list.length>50||!list.every(id)))throw Error('Condiciones o recompensa de combate inválidas.');
  return c;
 }
-export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:number;vx:number;vy:number;distance:number;radius:number;range:number;damage:number}
-export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastEnemyShot:number;patrol:1|-1;serial:number;projectiles:CombatProjectile[]}
-export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastEnemyShot:0,patrol:1,serial:0,projectiles:[]}}
-export interface CombatHero {x:number;y:number;facing:1|-1}
-export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number}},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
+export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:number;vx:number;vy:number;distance:number;radius:number;range:number;damage:number;lane?:'high'|'low'}
+export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastEnemyShot:number;patrol:1|-1;serial:number;enemyShots:number;projectiles:CombatProjectile[]}
+export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastEnemyShot:0,patrol:1,serial:0,enemyShots:0,projectiles:[]}}
+export interface CombatHero {x:number;y:number;facing:1|-1;height?:number}
+export interface EnemyShotLanes {high:number;low:number;minDistance:number}
+export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
  const result={heroPush:0,heroHit:false,enemyHit:false,victory:false,defeat:false};
  if(input.paused||s.status!=='active')return result;
  const dt=Math.max(0,Math.min(.04,delta));s.time+=dt;
  let direction=c.behavior==='patrol'?s.patrol:c.behavior==='chase'&&Math.abs(hero.x-s.enemyX)>60?Math.sign(hero.x-s.enemyX):0;
  if(c.behavior==='patrol'&&(s.enemyX>=c.zone.max||s.enemyX<=c.zone.min)){s.patrol=s.enemyX>=c.zone.max?-1:1;direction=s.patrol}
  const next=Math.max(c.zone.min,Math.min(c.zone.max,s.enemyX+direction*c.speed*dt));if(!ground.canMove||ground.canMove(s.enemyX,next))s.enemyX=next;if(c.grounded)s.enemyY=ground.floorAt(s.enemyX);
- const add=(side:'sofia'|'enemy',x:number,y:number,vx:number,vy:number,radius:number,range:number,damage:number)=>s.projectiles.push({id:++s.serial,side,x,y,vx,vy,radius,range,damage,distance:0});
+ const add=(side:'sofia'|'enemy',x:number,y:number,vx:number,vy:number,radius:number,range:number,damage:number,lane?:CombatProjectile['lane'])=>s.projectiles.push({id:++s.serial,side,x,y,vx,vy,radius,range,damage,distance:0,...(lane&&{lane})});
  if(input.attack&&shotReady(s.time,s.lastShot,c.sofia.interval)){s.lastShot=s.time;const shot=input.shot??{x:hero.x+hero.facing*28,y:hero.y-c.sofia.hitbox.height/2,dx:hero.facing,dy:0};add('sofia',shot.x,shot.y,shot.dx*c.sofia.speed,shot.dy*c.sofia.speed,9,c.sofia.range,c.sofia.damage)}
- if(c.attack.type==='projectile'&&Math.abs(hero.x-s.enemyX)<=c.attack.range&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){
-  s.lastEnemyShot=s.time;const dx=hero.x-s.enemyX,dy=hero.y-c.sofia.hitbox.height/2-(s.enemyY-c.hitbox.height/2),length=Math.hypot(dx,dy)||1;const vx=dx/length,vy=dy/length;
-  // El laboratorio muestra la salida del proyectil en el borde del cuerpo.
-  const muzzle=input.shot?Math.min(c.hitbox.width*.38,Math.hypot(dx,dy)*.4):0;
-  add('enemy',s.enemyX+vx*muzzle,s.enemyY-c.hitbox.height/2+vy*muzzle,vx*c.attack.speed,vy*c.attack.speed,c.attack.radius,c.attack.range,c.attack.damage);
+ const distanceX=Math.abs(hero.x-s.enemyX),heroHeight=hero.height??c.sofia.hitbox.height;
+ const lanes=input.enemyLanes;
+ if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){
+  s.lastEnemyShot=s.time;
+  const dx=hero.x-s.enemyX;
+  const lane=lanes?(s.enemyShots%2===0?'high':'low'):undefined;
+  const facing=Math.sign(dx)||-1;
+  if(lanes&&lane){
+   const y=ground.floorAt(s.enemyX)-lanes[lane];
+   add('enemy',s.enemyX+facing*c.hitbox.width*.42,y,facing*c.attack.speed,0,c.attack.radius,c.attack.range,c.attack.damage,lane);
+  }else{
+   const y=s.enemyY-c.hitbox.height/2,dy=hero.y-heroHeight/2-y,length=Math.hypot(dx,dy)||1;
+   const vx=dx/length,vy=dy/length,muzzle=input.shot?Math.min(c.hitbox.width*.38,Math.hypot(dx,dy)*.4):0;
+   add('enemy',s.enemyX+vx*muzzle,y+vy*muzzle,vx*c.attack.speed,vy*c.attack.speed,c.attack.radius,c.attack.range,c.attack.damage);
+  }
+  s.enemyShots++;
  }
  const damageHero=(damage:number,from:number)=>{if(s.time<s.invulnerableUntil)return;s.heroHp=Math.max(0,s.heroHp-damage);s.invulnerableUntil=s.time+c.sofia.invulnerability;result.heroHit=true;result.heroPush=(hero.x<from?-1:1)*c.sofia.knockback};
  const kept:CombatProjectile[]=[];
  for(const p of s.projectiles){advanceProjectile(p,{x:p.vx,y:p.vy},dt);p.distance+=Math.hypot(p.vx,p.vy)*dt;if(p.distance>p.range)continue;
   if(p.side==='sofia'&&insideTarget(p,{x:s.enemyX,y:s.enemyY-c.hitbox.height/2,rx:c.hitbox.width/2+p.radius,ry:c.hitbox.height/2+p.radius})){if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}continue}
-  if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-c.sofia.hitbox.height/2,rx:c.sofia.hitbox.width/2+p.radius,ry:c.sofia.hitbox.height/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
+  if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-heroHeight/2,rx:c.sofia.hitbox.width/2+p.radius,ry:heroHeight/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
  }
  s.projectiles=kept;
- if(c.attack.type==='contact'&&Math.abs(hero.x-s.enemyX)<(c.hitbox.width+c.sofia.hitbox.width)/2&&Math.abs(hero.y-s.enemyY)<80&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){s.lastEnemyShot=s.time;damageHero(c.attack.damage,s.enemyX)}
+ if(c.attack.type==='contact'&&Math.abs(hero.x-s.enemyX)<(c.hitbox.width+c.sofia.hitbox.width)/2&&(hero.height===undefined?Math.abs(hero.y-s.enemyY)<80:hero.y>s.enemyY-c.hitbox.height&&hero.y-heroHeight<s.enemyY)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){s.lastEnemyShot=s.time;damageHero(c.attack.damage,s.enemyX)}
  if(s.enemyHp<=0){s.status='defeated';s.projectiles=[];result.victory=true}else if(s.heroHp<=0){s.status='retry';s.projectiles=[];result.defeat=true}
  return result;
 }
