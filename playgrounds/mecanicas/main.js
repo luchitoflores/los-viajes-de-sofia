@@ -199,7 +199,7 @@ class MechanicsPlayground extends Phaser.Scene {
   }
   pose(){
     const pose=shotPose(this.ship,avatarKind==='foot',this.aim);
-    if(this.modeId==='bestiary')pose.barrel=24;
+    if(this.modeId==='bestiary')pose.barrel=14;
     const eye=this.bestiaryEye,state=this.combat?.models.get('lab-piedra-estoico');
     if(!eye||!state||!weakPointOpen(state,eye))return pose;
     const target=weakPointTarget(state,eye);
@@ -231,8 +231,9 @@ class MechanicsPlayground extends Phaser.Scene {
     this.emitter.setVisible(avatarKind==='foot'&&this.modeId!=='movement');
     if(this.emitter.visible){
       const bestiary=this.modeId==='bestiary';
-      this.emitter.setTexture(bestiary?'bestiario-lanzador':'lab-emitter').setDisplaySize(bestiary?34:27,bestiary?19:12);
-      this.emitter.setPosition(x+dx*8,y+dy*8).setRotation(angle);
+      this.emitter.setTexture(bestiary?'bestiario-emisor':'lab-emitter').setDisplaySize(bestiary?26:27,bestiary?24:12);
+      const mount=bestiary?1:8;
+      this.emitter.setPosition(x+dx*mount,y+dy*mount).setRotation(angle);
     }
     this.aimLine.clear();
     if(!show)return;

@@ -53,7 +53,7 @@ export function preloadBestiary(scene) {
     scene.load.spritesheet(asset,'./assets/'+asset+'.png',{frameWidth:160,frameHeight:160});
   }
   for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
-  for(const name of ['pulso','lanzador','corte'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
+  for(const name of ['pulso','emisor','corte'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
   scene.load.image('bestiario-suelo','./lab/gdevelop/assets/plantilla-suelo.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }

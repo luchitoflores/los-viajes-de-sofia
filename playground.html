@@ -47,8 +47,15 @@ aside{display:grid;gap:12px;align-content:start}section{background:#252c49;borde
   #arena .right-actions .ctrl.fire{width:58px;height:58px;order:1}
   #arena .right-actions .ctrl svg{width:20px;height:20px}
   #arena .right-actions .ctrl small{font-size:8px}
-  #arena:fullscreen{grid-template-rows:1fr auto;align-items:end}
-  #arena:fullscreen .touches{align-self:start;width:100%}
+  #arena:fullscreen{
+    --portrait-stage-height:min(56.25vw,calc(100dvh - 164px));
+    --portrait-stage-top:calc((100dvh - var(--portrait-stage-height)) / 2);
+  }
+  #arena:fullscreen #arena-stage{width:calc(var(--portrait-stage-height) * 16 / 9);height:var(--portrait-stage-height)}
+  #arena:fullscreen .overlay{top:calc(var(--portrait-stage-top) - 66px)}
+  #arena:fullscreen .combat-hud,#arena:fullscreen .combat-hud.combat-bars{top:calc(var(--portrait-stage-top) - 35px)}
+  #arena:fullscreen #feedback{top:calc(var(--portrait-stage-top) + 8px)}
+  #arena:fullscreen .touches{position:absolute;inset:auto 0 0;width:100%}
 }
 
 #bestiary-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:13px}
@@ -58,6 +65,13 @@ aside{display:grid;gap:12px;align-content:start}section{background:#252c49;borde
 @media (pointer:coarse) and (orientation:portrait),(max-width:600px) and (orientation:portrait){
  #arena .right-actions .melee{width:41px;height:41px}
  #arena .right-actions:has(.melee:not([hidden])){gap:4px}
+}
+@media (max-width:360px) and (orientation:portrait){
+ #arena .touches{padding-inline:7px}
+ #arena #analog-stick{width:56px;height:56px}
+ #arena #analog-stick span{top:13px;left:13px}
+ #arena .right-actions .ctrl{width:38px;height:38px}
+ #arena .right-actions .ctrl.fire{width:49px;height:49px}
 }
 </style></head>
 <body><div class="page">
