@@ -12,6 +12,17 @@
 - Mantener por separado guiones, contenido curricular, mapas, recursos y adaptadores de cada motor.
 - No reemplazar ni publicar la copia del autor sin recuperar primero su versión local/Cloud actual. GitHub y GDevelop Cloud no se sincronizan automáticamente.
 
+## Dirección pedagógica y artística acordada — 6-dic-2026
+
+Sofía es una **aventura narrativa educativa de filosofía con plataformas y elementos de RPG**, una evolución de los itinerarios de aprendizaje de Genially hacia mundos explorables. No es un metroidvania de combate al que se añade contenido curricular. Paper Mario es la referencia para el ritmo de aventura y conversaciones; Kaze and the Wild Masks para la estética, animación, monedas y plataformas; Socrates Jones: Pro Philosopher para la participación intelectual; Wordwall/Educaplay para las actividades reutilizables. Crear recursos originales y no copiar gráficos ni guiones de terceros.
+
+- El núcleo es dialogar, descubrir, responder, argumentar y aplicar filosofía. La estética de pixel art moderno, el parallax, saltos, monedas, obstáculos, secretos y enemigos sencillos son importantes para captar atención, divertir y alternar momentos de lectura con movimiento. No todo objeto o enemigo necesita un significado académico.
+- ERCA continúa siendo la metodología: experimentar, reflexionar, conceptualizar y aplicar. Intervenciones breves, preguntas antes de explicaciones, retroalimentación específica, reintento y pistas. Las decisiones narrativas legítimas y la reflexión abierta no tienen una única respuesta obligatoria. Mantener textos extensos opcionales en el pergamino.
+- Reutilizar los frameworks de diálogos, preguntas y actividades existentes; evitar un nuevo motor paralelo. Incorporar la presentación swipe como opción de interfaz, con botones/teclado equivalentes; evaluar primero su código y contrato. Las actividades deben iniciarse y devolver resultados a la misma misión, sin duplicar progreso.
+- **Monedas con letras:** repartir monedas especiales con las letras del nombre del filósofo por los recorridos. Cada moneda tiene ID único, letra y posición de la palabra; el HUD muestra las casillas en orden (p. ej., P L A T Ó N). Recogida en cualquier orden, persistente y sin doble recompensa al volver a una habitación. Completar el nombre concede un reconocimiento/bonificación coleccionable, distinto de aprobar la aventura. Por defecto no bloquear el aprendizaje por una letra perdida; admitir revisitas y nombres con tildes o letras repetidas. Especificación inicial, aún no implementada.
+- Prioridad inmediata: cerrar la caverna completa como plantilla maestra narrativa, pedagógica y técnica, antes de ampliar la cantidad de enemigos, motores o aventuras. Mantener las cinco habitaciones, IDs y decisiones de recorrido vigentes, incluyendo regreso obligatorio, segundo ascenso, llave y rescate. Ver [Platón](mundos/PLATON.md) y [arquitectura de diálogos](ARQUITECTURA-AUTORIA-DIALOGOS-MISIONES-I18N.md).
+- La dirección es independiente de motor. No cambia por sí misma la elección documentada de GDevelop como entorno de autoría, ni descarta Phaser o modifica las copias locales/Cloud. Confirmar el objetivo de integración ejecutable antes de migrar.
+
 ## Fuentes y precedencia
 
 Este documento es una síntesis de dirección de trabajo, no reemplaza especificaciones detalladas. Consultar [índice](INDICE.md). Si una instrucción histórica contradice una corrección explícita posterior, prevalece esta última. Las propuestas técnicas no son implementaciones. Validar cada modificación en los motores afectados.
