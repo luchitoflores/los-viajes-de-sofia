@@ -26,7 +26,7 @@ export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:num
 export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastMelee:number;lastEnemyShot:number;patrol:1|-1;serial:number;enemyShots:number;projectiles:CombatProjectile[]}
 export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastMelee:-1,lastEnemyShot:0,patrol:1,serial:0,enemyShots:0,projectiles:[]}}
 export interface CombatHero {x:number;y:number;facing:1|-1;height?:number}
-export interface EnemyShotLanes {high:number;low:number;minDistance:number;pattern?:Array<'high'|'low'>;fan?:number;fanUp?:boolean}
+export interface EnemyShotLanes {high:number;low:number;minDistance:number;pattern?:Array<'high'|'low'>;fan?:number;fanUp?:boolean;burst?:{count:number;gap:number}}
 export interface EnemyWeakPoint {height:number;halfWidth:number;halfHeight:number;cycle:number;closedFor:number}
 export function weakPointOpen(state:CombatState,eye:EnemyWeakPoint){
  return state.status==='active'&&state.time%eye.cycle>=eye.closedFor;
@@ -44,6 +44,10 @@ function sweptHit(fromX:number,fromY:number,p:CombatProjectile,target:ReturnType
   if(enter>leave)return false;
  }
  return true;
+}
+export function enemyShotInterval(c:CombatEncounter,state:CombatState,lanes?:EnemyShotLanes){
+ const burst=lanes?.burst;
+ return burst&&state.enemyShots%burst.count!==0?burst.gap:c.attack.interval;
 }
 export function nextShotLane(state:CombatState,lanes:EnemyShotLanes){
  const pattern=lanes.pattern??['high','low'];
@@ -68,7 +72,7 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
    s.enemyHp=Math.max(0,s.enemyHp-2);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true;
   }
  }
- if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){
+ if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,enemyShotInterval(c,s,lanes))){
   s.lastEnemyShot=s.time;
   const dx=hero.x-s.enemyX;
   const lane=lanes?nextShotLane(s,lanes):undefined;

@@ -135,3 +135,5 @@ La práctica añade Golpe cercano (G) y un lanzador 2D para Sofía. El Velo abre
 El Bestiario usa una plataforma de 192 px de alto cuya superficie coincide con el suelo de colisión, el punto de aparición y el de reintento. La colisión del ojo abierto de la Piedra recorre el trayecto del proyectil entre fotogramas. Un impacto válido muestra una chispa y quita dos puntos de vida.
 
 El emisor de Sofía en el Bestiario es compacto, angular y sujeto al antebrazo. En pantalla completa vertical, la arena conserva sus proporciones al centro de la pantalla y los controles táctiles quedan abajo.
+
+El laboratorio incorpora el Eco Susurrante (ráfaga de dos susurros altos y uno bajo), el Titiritero Sombrío (marioneta unida por un hilo y nudo vulnerable al iluminarse) y el Guardián Ciego de la Cima (onda baja precedida de una postura de carga). Los tres tienen hojas PNG animadas y se pueden probar en ambos escenarios del Bestiario.

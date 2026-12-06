@@ -121,3 +121,17 @@ test('An upward fan passes over a grounded crouching actor',()=>{
  assert.ok(state.projectiles.every(p=>p.vy<=0));
  assert.equal(state.heroHp,3);
 });
+
+test('A three-shot burst uses its short gap before returning to the normal cooldown',()=>{
+ const c=config(),state=createCombat(c,true),hero={x:220,y:560,facing:1};
+ c.attack.interval=3.4;
+ const lanes={high:110,low:42,minDistance:170,pattern:['high','high','low'],burst:{count:3,gap:.32}};
+ const launches=[];
+ for(let i=0;i<350;i++){
+  const before=state.enemyShots;
+  stepCombat(c,state,hero,.02,{attack:false,enemyLanes:lanes},floor);
+  if(state.enemyShots!==before)launches.push({time:state.time,lane:state.projectiles.at(-1)?.lane});
+ }
+ assert.deepEqual(launches.map(shot=>shot.lane),['high','high','low']);
+ for(let i=1;i<launches.length;i++)assert.ok(Math.abs(launches[i].time-launches[i-1].time-.32)<.021);
+});
