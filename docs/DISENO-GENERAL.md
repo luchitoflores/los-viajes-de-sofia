@@ -38,3 +38,29 @@ Este documento es una síntesis de dirección de trabajo, no reemplaza especific
 - D: tres pisos y tres puertas educativas, con iluminación creciente, plataformas, monedas y puntos seguros de conversación. Puerta 1: reconocer que el deslumbramiento no demuestra falsedad (diálogo y pregunta); puerta 2: distinguir opinión no examinada de investigación razonada, camino hacia la episteme (clasificación); puerta 3: comprender la educación como transformación de la manera de conocer (diálogo y pregunta de aplicación). Feedback explicativo y reintento local; puerta abre únicamente tras acreditar comprensión. Reusar condiciones/acciones de misiones; no implementar tres mecanismos distintos. Guardar apertura; regreso y segundo ascenso sin repetir pruebas superadas. El portal final sigue condicionado al regreso y cierre pedagógico.
 - Mantener los cinco mapas y ocho momentos de conversación, los tres encuentros socráticos, el regreso físico obligatorio y las dos decisiones legítimas del compañero. Las actividades y los diálogos enseñan antes de evaluar; no se requieren monedas, derrotar enemigos ni memorizar respuestas para aprobar. Distinguir la ficción de la alegoría original.
 - Los JSON de guion revisados deben conservar schemaVersion 2 y las otras colecciones del autor. Los metadatos de puertas y modalidad socrática requieren integración; no confundir el simulador con el juego. No eliminar sistemas o recursos existentes ni alterar guardados sin plan de migración y pruebas.
+
+
+## Planetas con experiencias de formato mixto — acuerdo del autor, 6-dic-2026
+
+**Dirección aprobada:** conservar la superficie radial explorable de cada planeta, la nave, los accesos temáticos y la identidad visual. Una puerta representa un itinerario de aprendizaje, no necesariamente un nivel de plataformas. El formato se elige por los objetivos filosóficos, la atención del estudiante y el coste de producción, sin obligar a todos los filósofos ni a todas sus puertas a tener la misma extensión.
+
+| Formato | Descripción | Recursos comunes |
+|---|---|---|
+| A — Aventura extensa | Varias habitaciones, exploración, plataformas, encuentros y actividades. Ejemplo: caverna. | Mapas, movimiento, NPC, diálogos, preguntas, progreso. |
+| B — Aventura narrativa breve | Una o dos salas, recorrido sencillo, NPC, decisiones y actividades. | Escenarios existentes y los mismos frameworks. |
+| C — Novela visual / debate | Escena ilustrada, interlocutores, diálogos socráticos, decisiones swipe, presentación de evidencias y actividades. | Dialogue Studio y QuestionFramework; no requiere física específica. |
+| D — Simulación / dilemas | Situaciones y consecuencias configuradas por datos, clasificación, deliberación y decisiones justificadas. | Los mismos diálogos y actividades; no crear un simulador complejo para cada doctrina. |
+
+Los formatos pueden combinarse dentro de una aventura. No construir cuatro motores: compartir el estado de misión, navegación de entrada y retorno a superficie, evidencias, pergaminos, recompensas, diálogos y actividades. El tipo de presentación y la cantidad de habitaciones son decisiones de autoría; el aprendizaje no depende de superar obstáculos físicos. Mantener controles y recursos existentes. Priorizar cerrar dos experiencias contrastantes, probarlas con estudiantes y medir comprensión, interés y horas reales de autoría antes de escalar el catálogo.
+
+### Aprendizaje progresivo y coherencia narrativa — corrección ratificada
+
+Introducir vocabulario y conceptos durante la aventura mediante familiarización opcional (p. ej., sopa de letras sin exigir comprensión previa), experiencia, reflexión, explicación breve y aplicación; recuperar los términos varias veces. No aplazar toda conceptualización al cierre. La única revelación reservada al final de la caverna es que Sofía ha vivido una adaptación de la alegoría; los personajes no saben que están representando una obra. Platón integra y profundiza al cierre. Mantener rigor: investigar objetos sensibles no equivale a alcanzar plenamente la episteme platónica; el Bien no se reduce a portarse bien. Sofía es aprendiz, no narradora omnisciente.
+
+### Marco narrativo y compañero — propuesta del autor para validar
+
+Tierra del año 3000 como hogar futurista de Sofía, exploradora que viaja en su nave por mundos inspirados en el pensamiento filosófico, no reconstrucciones históricas literales. Compañero robot asistente de IA ficticio, nombre/arte por decidir (NOUS es sugerencia, no nombre aprobado). Los filósofos pueden transferir un disco/archivo de su pensamiento al robot al llegar; es recurso narrativo de autoría, no objeto de búsqueda obligatorio. El robot ayuda a preguntar, ofrece pistas, explica términos con brevedad y registra ideas; no sustituye el razonamiento de Sofía ni revela anticipadamente el sentido de la aventura. Preferir diálogo determinista, retrato y panel del cuaderno existentes: no exigir IA generativa, API, nueva física de acompañante, inventario complejo ni seguimiento en tiempo real. Si se representa en pantalla, inicialmente aparición contextual o retrato. Platón y los otros filósofos conservan su autoridad narrativa y el cierre de sus enseñanzas. Pendiente ratificar año, nombre, origen y presentación del robot antes de escribirlo como canon.
+
+### Primer contraste de producción — propuesta
+
+Terminar la caverna como aventura extensa; después producir una experiencia de novela visual o narrativa breve con los frameworks existentes. La Ciudad Ideal de Platón permite probar el formato sin crear otro planeta completo; el caso Sartre ya configurado (Café de las Máscaras / Sala de los Dos Caminos) permite una segunda prueba en otro filósofo. Ver [Platón](mundos/PLATON.md) y [Sartre](SARTRE-DISENO.md). No exigir una aventura extensa por filósofo. Mantener cinco capítulos de Platón según diseño rector, sin dar por construidos sus accesos.
