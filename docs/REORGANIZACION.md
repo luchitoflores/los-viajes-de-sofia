@@ -137,3 +137,5 @@ El Bestiario usa una plataforma de 192 px de alto cuya superficie coincide con e
 El emisor de Sofía en el Bestiario es compacto, angular y sujeto al antebrazo. En pantalla completa vertical, la arena conserva sus proporciones al centro de la pantalla y los controles táctiles quedan abajo.
 
 El laboratorio incorpora el Eco Susurrante (ráfaga de dos susurros altos y uno bajo), el Titiritero Sombrío (marioneta unida por un hilo y nudo vulnerable al iluminarse) y el Guardián Ciego de la Cima (onda baja precedida de una postura de carga). Los tres tienen hojas PNG animadas y se pueden probar en ambos escenarios del Bestiario.
+
+El Eco, el Titiritero y el Guardián usan ilustraciones 2D con cuatro poses distintas: reposo, preparación, ataque y recuperación. Los fotogramas se sincronizan con la salida del proyectil. El Guardián alza ambos brazos antes del golpe y produce un temblor breve al lanzar la onda.

@@ -170,7 +170,7 @@ class MechanicsPlayground extends Phaser.Scene {
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
       hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
-      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,weakPointFrames:rules?.eyeFrames,projectileTether:rules?.tether,stompFrame:rules?.stompFrame,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
+      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,weakPointFrames:rules?.eyeFrames,projectileTether:rules?.tether,attackPoses:rules?.attackPoses,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
       projectileTexture:p=>{
         if(bestiaryMode&&p.side==='sofia')return 'bestiario-pulso';
         if(p.side==='enemy'&&rules?.projectile)return rules.projectile;

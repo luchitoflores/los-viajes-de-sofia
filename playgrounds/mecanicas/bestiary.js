@@ -6,16 +6,18 @@ export const bestiaryCombat={
   eco:{
     lanes:{high:110,low:42,minDistance:170,pattern:['high','high','low'],burst:{count:3,gap:.32}},
     projectile:'bestiario-susurro',
+    attackPoses:{windup:.66,strike:.16,recovery:.48,bob:4},
     hint:'El Eco lanza dos susurros altos seguidos y luego uno bajo. Agáchate para los dos primeros y salta el tercero.'
   },
   titiritero:{
-    eye:{height:49,halfWidth:19,halfHeight:14,cycle:5.8,closedFor:1.4},
+    eye:{height:38,halfWidth:19,halfHeight:14,cycle:5.8,closedFor:1.4},
     tether:true,projectile:'bestiario-marioneta',
+    attackPoses:{windup:.72,strike:.26,recovery:.62,bob:3},
     hint:'Esquiva la marioneta unida al hilo. Dispara al nudo del pecho cuando se ilumine.'
   },
   guardian:{
     lanes:{high:105,low:22,minDistance:0,pattern:['low']},
-    stompFrame:5,projectile:'bestiario-onda',
+    attackPoses:{windup:.82,strike:.23,recovery:.75,bob:0,groundImpact:true},projectile:'bestiario-onda',
     hint:'El Guardián se agacha antes de golpear el piso. Salta sobre la onda de piedra.'
   },
   piedra:{
@@ -55,8 +57,8 @@ export const bestiary = {
   eco: {
     ...practice,
     id:'lab-eco-susurrante',name:'Eco Susurrante',asset:'bestiario-eco',
-    y:practiceFloor-29,scale:1.05,grounded:false,behavior:'patrol',speed:28,
-    zone:{min:793,max:880},hitbox:{width:88,height:96},
+    y:practiceFloor-62,scale:1.05,grounded:false,behavior:'patrol',speed:28,
+    zone:{min:793,max:880},hitbox:{width:84,height:76},
     victoryFlag:'lab-eco-susurrante-won',
     attack:{...combatPreset.attack,interval:3.4,speed:222,radius:13,range:900}
   },
@@ -64,7 +66,7 @@ export const bestiary = {
     ...practice,
     id:'lab-titiritero-sombrio',name:'Titiritero Sombrío',asset:'bestiario-titiritero',
     y:practiceFloor,scale:1.18,behavior:'static',speed:0,
-    zone:{min:850,max:900},hitbox:{width:90,height:113},
+    zone:{min:850,max:900},hitbox:{width:76,height:90},
     victoryFlag:'lab-titiritero-sombrio-won',
     attack:{...combatPreset.attack,interval:3,speed:235,radius:16,range:900}
   },
@@ -100,9 +102,10 @@ export function preloadBestiary(scene) {
 
 export function registerBestiary(scene) {
   for(const {asset} of Object.values(bestiary)){
+    if(['bestiario-eco','bestiario-titiritero','bestiario-guardian'].includes(asset))continue;
     scene.anims.create({
       key:bestiaryAnimation(asset),
-      frames:scene.anims.generateFrameNumbers(asset,{start:0,end:asset==='bestiario-guardian'?4:5}),
+      frames:scene.anims.generateFrameNumbers(asset,{start:0,end:5}),
       frameRate:asset==='bestiario-piedra'?4:8,
       repeat:-1
     });
