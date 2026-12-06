@@ -1,5 +1,5 @@
 import type Phaser from 'phaser';
-import {combatPreset,parseCombatEncounter,createCombat,stepCombat,weakPointOpen,weakPointTarget,nextShotLane,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes,type EnemyWeakPoint} from '../combat';
+import {combatPreset,parseCombatEncounter,createCombat,stepCombat,weakPointOpen,weakPointTarget,nextShotLane,enemyShotInterval,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes,type EnemyWeakPoint} from '../combat';
 import {meets} from '../conditions';
 import './combat.css';
 interface CombatHost {
@@ -10,6 +10,9 @@ interface CombatHost {
  meleeEffect?:(hero:CombatHero)=>void;
  enemyLanes?:EnemyShotLanes;
  enemyWeakPoint?:EnemyWeakPoint;
+ weakPointFrames?:boolean;
+ projectileTether?:boolean;
+ stompFrame?:number;
  projectileTexture?:(projectile:CombatProjectile)=>string;
  blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
  push:(dx:number)=>void;checkpoint:(x:number,y:number)=>void;approach:(x:number)=>void;
@@ -73,7 +76,7 @@ export class PhaserCombat {
    if(result.defeat&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();this.host.defeat(c.id,()=>{if(!this.destroyed)this.activate(c,true)})}
    const view=this.views.get(c.id);if(view?.active){
     if(this.host.enemyWeakPoint&&view.anims){
-     view.anims.stop();view.setFrame(weakPointOpen(s,this.host.enemyWeakPoint)?1:0);
+     if(this.host.weakPointFrames){view.anims.stop();view.setFrame(weakPointOpen(s,this.host.enemyWeakPoint)?1:0)}
      if(!result.victory&&result.enemyHit){
       const target=weakPointTarget(s,this.host.enemyWeakPoint);
       const spark=this.scene.add.star(target.x,target.y,4,4,14,0xffdf9c).setDepth(121);
@@ -89,15 +92,28 @@ export class PhaserCombat {
  private paint(paused:boolean){const visible=new Set<string>();
   for(const c of this.configs){const s=this.models.get(c.id)!;for(const p of s.projectiles){const key=c.id+':'+p.id;visible.add(key);let view=this.projectiles.get(key);if(!view){const labTexture=this.host.projectileTexture?.(p);
    const asset=labTexture??(p.side==='enemy'&&c.attack.asset?this.host.asset(c.attack.asset):null);
-   view=asset&&this.scene.textures.exists(asset)?this.scene.add.image(p.x,p.y,asset).setDisplaySize(labTexture==='bestiario-pulso'?48:labTexture&&p.side==='sofia'?40:p.radius*(p.lane?3.25:2),labTexture==='bestiario-pulso'?24:labTexture&&p.side==='sofia'?16:p.radius*(p.lane?3.25:2)).setRotation(labTexture?Math.atan2(p.vy,p.vx):0):this.scene.add.circle(p.x,p.y,p.radius,p.side==='enemy'?parseInt(c.attack.color.slice(1),16):0x68dcea,.95).setStrokeStyle(2,p.side==='enemy'?0x9d87bd:0xc7fcff);view.setDepth(60);this.projectiles.set(key,view)}view.setPosition(p.x,p.y);if(p.lane)view.rotation+=.035;}}
+   view=asset&&this.scene.textures.exists(asset)?this.scene.add.image(p.x,p.y,asset).setDisplaySize(labTexture==='bestiario-pulso'?48:labTexture&&p.side==='sofia'?40:p.radius*(p.lane?3.25:2),labTexture==='bestiario-pulso'?24:labTexture&&p.side==='sofia'?16:p.radius*(p.lane?3.25:2)).setRotation(labTexture&&labTexture!=='bestiario-onda'?Math.atan2(p.vy,p.vx):0):this.scene.add.circle(p.x,p.y,p.radius,p.side==='enemy'?parseInt(c.attack.color.slice(1),16):0x68dcea,.95).setStrokeStyle(2,p.side==='enemy'?0x9d87bd:0xc7fcff);view.setDepth(60);this.projectiles.set(key,view)}view.setPosition(p.x,p.y);if(p.lane&&view.texture?.key!=='bestiario-onda')view.rotation+=.035;}}
   for(const [id,view] of this.projectiles)if(!visible.has(id)){view.destroy();this.projectiles.delete(id)}
   this.outline.clear();if(this.host.editing())for(const c of this.configs){this.outline.lineStyle(2,0xac91d5,.7).strokeRect(c.zone.min,c.y-c.hitbox.height,c.zone.max-c.zone.min,c.hitbox.height).lineStyle(2,0x80d6cf).strokeCircle(c.checkpoint.x,c.checkpoint.y,10)}
   const active=this.active();
+  if(active&&this.host.projectileTether){
+   const state=this.models.get(active.id)!;
+   this.outline.lineStyle(1.5,0xffdb9d,.65);
+   for(const p of state.projectiles){
+    if(p.side==='enemy')this.outline.lineBetween(state.enemyX,state.enemyY-94,p.x,p.y);
+   }
+  }
   const lanes=this.host.enemyLanes;
   if(active&&lanes&&!paused&&active.attack.type==='projectile'){
    const state=this.models.get(active.id)!;
-   const dx=this.host.hero().x-state.enemyX,remaining=active.attack.interval-(state.time-state.lastEnemyShot);
-   if(Math.abs(dx)>=lanes.minDistance&&remaining<=.55){
+   const dx=this.host.hero().x-state.enemyX,remaining=enemyShotInterval(active,state,lanes)-(state.time-state.lastEnemyShot);
+   const charging=Math.abs(dx)>=lanes.minDistance&&remaining<=.55;
+   if(this.host.stompFrame!==undefined){
+    const view=this.views.get(active.id);
+    view?.anims?.stop();
+    view?.setFrame(charging?this.host.stompFrame:0);
+   }
+   if(charging){
     const lane=nextShotLane(state,lanes),x=state.enemyX+(Math.sign(dx)||-1)*active.hitbox.width*.42;
     const y=this.host.floorAt(state.enemyX)-lanes[lane];
     const color=lane==='high'?0x9bdbff:0xffc778;

@@ -6,7 +6,7 @@ export const MODES = Object.freeze({
   combat:{id:'combat',title:'Combate común',philosopher:'Laboratorio aislado',action:'Pulso de energía',instruction:'F o botón Pulso. Tres impactos por enemigo. Prueba derrota y reintento; no se guardan partidas. El encapuchado y la vasija de prueba usan el mismo controlador.',background:'cave',projectile:'pulse',targetSpeed:0,targets:[]},
   bestiary:{
     id:'bestiary',title:'Bestiario 2D',philosopher:'Laboratorio de combate',
-    action:'Pulso de Sofía',instruction:'Elige un rival y acércate para iniciar. La Sombra ataca de cerca, el Velo abre un abanico de orbes y la Piedra rueda orbes dorados y protege su ojo.',
+    action:'Pulso de Sofía',instruction:'Elige un rival y acércate para iniciar. Cada rival tiene un ataque y una forma de esquivarlo.',
     background:'cave',projectile:'pulse',targetSpeed:0,targets:[]
   },
   ignorance:{

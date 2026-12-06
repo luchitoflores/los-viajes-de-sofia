@@ -165,12 +165,17 @@ class MechanicsPlayground extends Phaser.Scene {
     const rival=$('bestiary-enemy').value;
     const rules=bestiaryMode?bestiaryCombat[rival]:null;
     this.bestiaryEye=rules?.eye;
+    this.bestiaryEnemyId=bestiaryMode?bestiary[rival].id:null;
     const encounters=bestiaryMode?[bestiary[rival]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
       hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
-      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
-      projectileTexture:p=>bestiaryMode&&p.side==='sofia'?'bestiario-pulso':p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>this.floorY,canMove:()=>true,
+      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,weakPointFrames:rules?.eyeFrames,projectileTether:rules?.tether,stompFrame:rules?.stompFrame,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
+      projectileTexture:p=>{
+        if(bestiaryMode&&p.side==='sofia')return 'bestiario-pulso';
+        if(p.side==='enemy'&&rules?.projectile)return rules.projectile;
+        return p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side];
+      },blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>this.floorY,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,this.floorY)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
@@ -200,7 +205,7 @@ class MechanicsPlayground extends Phaser.Scene {
   pose(){
     const pose=shotPose(this.ship,avatarKind==='foot',this.aim);
     if(this.modeId==='bestiary')pose.barrel=14;
-    const eye=this.bestiaryEye,state=this.combat?.models.get('lab-piedra-estoico');
+    const eye=this.bestiaryEye,state=this.combat?.models.get(this.bestiaryEnemyId);
     if(!eye||!state||!weakPointOpen(state,eye))return pose;
     const target=weakPointTarget(state,eye);
     const x=target.x-pose.x,y=target.y-pose.y,distance=Math.hypot(x,y);

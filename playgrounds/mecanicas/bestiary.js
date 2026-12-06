@@ -3,8 +3,24 @@ import {combatPreset} from '../../src/gameplay/combat.ts';
 export const bestiaryCombat={
   sombra:{hint:'La Sombra persigue y golpea de cerca. Salta para esquivarla o usa Golpe (G) frente a ella.'},
   velo:{lanes:{high:112,low:43,minDistance:170,pattern:['high'],fan:.12,fanUp:true},hint:'El Velo abre un abanico de tres orbes azules. Agáchate para dejar que los tres pasen por encima.'},
+  eco:{
+    lanes:{high:110,low:42,minDistance:170,pattern:['high','high','low'],burst:{count:3,gap:.32}},
+    projectile:'bestiario-susurro',
+    hint:'El Eco lanza dos susurros altos seguidos y luego uno bajo. Agáchate para los dos primeros y salta el tercero.'
+  },
+  titiritero:{
+    eye:{height:49,halfWidth:19,halfHeight:14,cycle:5.8,closedFor:1.4},
+    tether:true,projectile:'bestiario-marioneta',
+    hint:'Esquiva la marioneta unida al hilo. Dispara al nudo del pecho cuando se ilumine.'
+  },
+  guardian:{
+    lanes:{high:105,low:22,minDistance:0,pattern:['low']},
+    stompFrame:5,projectile:'bestiario-onda',
+    hint:'El Guardián se agacha antes de golpear el piso. Salta sobre la onda de piedra.'
+  },
   piedra:{
     lanes:{high:105,low:39,minDistance:170,pattern:['low']},
+    eyeFrames:true,
     eye:{height:69,halfWidth:17,halfHeight:12,cycle:5.8,closedFor:1.4},
     hint:'Salta el orbe dorado. Cuando la Piedra abra el ojo, apunta al centro del ojo y dispara.'
   }
@@ -36,6 +52,30 @@ export const bestiary = {
     victoryFlag:'lab-velo-escepticismo-won',
     attack:{...combatPreset.attack,interval:2.15,speed:258,radius:13,range:900}
   },
+  eco: {
+    ...practice,
+    id:'lab-eco-susurrante',name:'Eco Susurrante',asset:'bestiario-eco',
+    y:practiceFloor-29,scale:1.05,grounded:false,behavior:'patrol',speed:28,
+    zone:{min:793,max:880},hitbox:{width:88,height:96},
+    victoryFlag:'lab-eco-susurrante-won',
+    attack:{...combatPreset.attack,interval:3.4,speed:222,radius:13,range:900}
+  },
+  titiritero: {
+    ...practice,
+    id:'lab-titiritero-sombrio',name:'Titiritero Sombrío',asset:'bestiario-titiritero',
+    y:practiceFloor,scale:1.18,behavior:'static',speed:0,
+    zone:{min:850,max:900},hitbox:{width:90,height:113},
+    victoryFlag:'lab-titiritero-sombrio-won',
+    attack:{...combatPreset.attack,interval:3,speed:235,radius:16,range:900}
+  },
+  guardian: {
+    ...practice,
+    id:'lab-guardian-ciego',name:'Guardián Ciego de la Cima',asset:'bestiario-guardian',
+    y:practiceFloor,scale:1.23,hp:20,behavior:'static',speed:0,
+    zone:{min:850,max:900},hitbox:{width:115,height:114},
+    victoryFlag:'lab-guardian-ciego-won',
+    attack:{...combatPreset.attack,interval:3.1,speed:265,radius:16,range:900}
+  },
   piedra: {
     ...practice,
     id:'lab-piedra-estoico', name:'Piedra del Estoico', asset:'bestiario-piedra',
@@ -53,7 +93,7 @@ export function preloadBestiary(scene) {
     scene.load.spritesheet(asset,'./assets/'+asset+'.png',{frameWidth:160,frameHeight:160});
   }
   for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
-  for(const name of ['pulso','emisor','corte'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
+  for(const name of ['pulso','emisor','corte','susurro','marioneta','onda'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
   scene.load.image('bestiario-suelo','./lab/gdevelop/assets/plantilla-suelo.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }
@@ -62,7 +102,7 @@ export function registerBestiary(scene) {
   for(const {asset} of Object.values(bestiary)){
     scene.anims.create({
       key:bestiaryAnimation(asset),
-      frames:scene.anims.generateFrameNumbers(asset,{start:0,end:5}),
+      frames:scene.anims.generateFrameNumbers(asset,{start:0,end:asset==='bestiario-guardian'?4:5}),
       frameRate:asset==='bestiario-piedra'?4:8,
       repeat:-1
     });
