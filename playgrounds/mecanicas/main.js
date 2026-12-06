@@ -1,3 +1,4 @@
+import {weakPointOpen} from '../../src/gameplay/combat.ts';
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
 import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,bestiaryCombat,practiceStart} from './bestiary.js';
@@ -68,6 +69,9 @@ class MechanicsPlayground extends Phaser.Scene {
     };
     this.input.keyboard.on('keydown-F',event=>{if(!this.combat)fireFromKeyboard(event)});
     this.input.keyboard.on('keydown-SPACE',fireFromKeyboard);
+    this.input.keyboard.on('keydown-G',event=>{
+      if(!event.repeat&&!event.ctrlKey&&!event.metaKey&&!document.activeElement?.matches('input,textarea,select'))this.strike();
+    });
     this.targets=[];this.bullets=[];
     this.background=null;this.shade=null;this.lastShot=-10000;
     this.glow=this.add.circle(390,H/2,56,0x67dff3,.18).setDepth(9);
@@ -115,6 +119,7 @@ class MechanicsPlayground extends Phaser.Scene {
   controlsVisibility(){
     const foot=avatarKind==='foot',movement=this.modeId==='movement';
     document.querySelector('[data-dir=fire]').hidden=foot&&movement;
+    document.querySelector('#melee-action').hidden=this.modeId!=='bestiary';
     document.querySelector('[data-dir=jump]').hidden=false;document.querySelector('[data-dir=jump]').disabled=!foot||!profile.jump;document.querySelector('[data-dir=jump]').title=foot?'Activar o desactivar desde Capacidades':'Selecciona Sofía a pie para saltar';
     document.querySelector('[data-dir=run]').hidden=false;document.querySelector('[data-dir=run]').disabled=!foot||!profile.run;
     document.querySelector('[data-dir=crouch]').hidden=false;document.querySelector('[data-dir=crouch]').disabled=!foot||!profile.crouch;
@@ -149,12 +154,13 @@ class MechanicsPlayground extends Phaser.Scene {
     this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,bright?0:id==='shadows'?.37:.2).setDepth(-39);
     const rival=$('bestiary-enemy').value;
     const rules=bestiaryMode?bestiaryCombat[rival]:null;
+    this.bestiaryEye=rules?.eye;
     const encounters=bestiaryMode?[bestiary[rival]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
       hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
-      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,
-      projectileTexture:p=>p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
+      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
+      projectileTexture:p=>bestiaryMode&&p.side==='sofia'?'bestiario-pulso':p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
@@ -172,7 +178,7 @@ class MechanicsPlayground extends Phaser.Scene {
     }else this.slots=[];
     modeInfo(id);this.controlsVisibility();this.updateHud();
     jumpRequested=false;
-    if(rules)$('walk-hint').textContent='Acércate para iniciar. '+rules.hint+' Arrastra Pulso para apuntar.';
+    if(rules)$('walk-hint').textContent='Acércate para iniciar. '+rules.hint+' Arrastra Pulso para apuntar. G o Golpe para atacar de cerca.';
     $('learning-log').textContent=this.mode.instruction;
     $('feedback').classList.remove('show');clearTimeout(feedbackTimer);
   }
@@ -181,7 +187,25 @@ class MechanicsPlayground extends Phaser.Scene {
     const length=Math.hypot(x,y);
     if(length>0)this.aim={x:x/length,y:y/length};
   }
-  pose(){return shotPose(this.ship,avatarKind==='foot',this.aim)}
+  pose(){
+    const pose=shotPose(this.ship,avatarKind==='foot',this.aim);
+    if(this.modeId==='bestiary')pose.barrel=24;
+    const eye=this.bestiaryEye,state=this.combat?.models.get('lab-piedra-estoico');
+    if(!eye||!state||!weakPointOpen(state,eye))return pose;
+    const x=state.enemyX-pose.x,y=state.enemyY-eye.height-pose.y,distance=Math.hypot(x,y);
+    // Corrige solo la puntería que ya está cerca del ojo, para que se pueda usar con el pulgar.
+    const nearEye=!this.aim||Math.abs(y-pose.dy/pose.dx*x)<=24;
+    if(distance>0&&nearEye&&(x*pose.dx+y*pose.dy)/distance>.983){
+      pose.dx=x/distance;pose.dy=y/distance;
+    }
+    return pose;
+  }
+  strike(){if(this.modeId==='bestiary')this.combat?.melee()}
+  showStrike(hero){
+    const arc=this.add.image(hero.x+hero.facing*56,hero.y-44,'bestiario-corte')
+      .setDisplaySize(102,85).setFlipX(hero.facing<0).setDepth(20);
+    this.tweens.add({targets:arc,x:arc.x+hero.facing*16,alpha:0,duration:185,onComplete:()=>arc.destroy()});
+  }
   muzzle(){
     const {x,y,dx,dy,barrel}=this.pose();
     return {x:x+dx*barrel,y:y+dy*barrel,dx,dy};
@@ -194,7 +218,11 @@ class MechanicsPlayground extends Phaser.Scene {
       this.thruster.setPosition(x-dx*50,y-dy*50);
     }
     this.emitter.setVisible(avatarKind==='foot'&&this.modeId!=='movement');
-    if(this.emitter.visible)this.emitter.setPosition(x+dx*8,y+dy*8).setRotation(angle);
+    if(this.emitter.visible){
+      const bestiary=this.modeId==='bestiary';
+      this.emitter.setTexture(bestiary?'bestiario-lanzador':'lab-emitter').setDisplaySize(bestiary?34:27,bestiary?19:12);
+      this.emitter.setPosition(x+dx*8,y+dy*8).setRotation(angle);
+    }
     this.aimLine.clear();
     if(!show)return;
     const endX=x+dx*(barrel+42),endY=y+dy*(barrel+42);
@@ -327,6 +355,8 @@ document.querySelectorAll('[data-dir]').forEach(button=>{
   button.addEventListener('pointercancel',stop);
   button.addEventListener('lostpointercapture',()=>{touch[name]=false;button.classList.remove('pressed')});
 });
+$('melee-action').addEventListener('pointerdown',e=>{e.preventDefault();activeScene?.strike()});
+$('melee-action').addEventListener('click',e=>{if(e.detail===0)activeScene?.strike()});
 const fireControl=document.querySelector('[data-dir=fire]');
 let firePointer=null;
 fireControl.addEventListener('pointerdown',event=>{

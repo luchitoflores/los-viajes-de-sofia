@@ -89,3 +89,29 @@ test('A fan launches three projectiles while a low-only pattern stays on the flo
  assert.equal(low.length,1);
  assert.equal(low[0].y,521);
 });
+
+test('Practice melee hits in front at short range, respects cadence and cannot bypass stone armor',()=>{
+ const c=config(),state=createCombat(c,true);
+ c.attack.type='none';
+ const swing=(x,facing=1,extra={})=>stepCombat(c,state,{x,y:560,facing},.02,{attack:false,melee:true,...extra},floor);
+ assert.equal(swing(384).meleeSwing,true);
+ assert.equal(state.enemyHp,1);
+ assert.equal(swing(384).meleeSwing,false);
+ state.time+=.5;
+ swing(384,-1);
+ state.time+=.5;
+ swing(310);
+ state.time+=.5;
+ swing(384,1,{enemyWeakPoint:{height:69,halfWidth:17,halfHeight:12,cycle:5.8,closedFor:1.4}});
+ assert.equal(state.enemyHp,1);
+});
+
+test('An upward fan passes over a grounded crouching actor',()=>{
+ const c=config(),state=createCombat(c,true);
+ const hero={x:220,y:560,facing:1,height:86};
+ const lanes={high:112,low:43,minDistance:170,pattern:['high'],fan:.12,fanUp:true};
+ for(let i=0;i<310;i++)stepCombat(c,state,hero,.02,{attack:false,enemyLanes:lanes},floor);
+ assert.ok(state.enemyShots>0);
+ assert.ok(state.projectiles.every(p=>p.vy<=0));
+ assert.equal(state.heroHp,3);
+});

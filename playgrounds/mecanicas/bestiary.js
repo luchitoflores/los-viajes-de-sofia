@@ -1,11 +1,11 @@
 import {combatPreset} from '../../src/gameplay/combat.ts';
 
 export const bestiaryCombat={
-  sombra:{hint:'La Sombra persigue y golpea de cerca. Salta para esquivarla.'},
-  velo:{lanes:{high:108,low:43,minDistance:170,pattern:['high'],fan:.17},hint:'El Velo abre un abanico de tres orbes azules. Agáchate o cambia de posición antes de que lleguen.'},
+  sombra:{hint:'La Sombra persigue y golpea de cerca. Salta para esquivarla o usa Golpe (G) frente a ella.'},
+  velo:{lanes:{high:112,low:43,minDistance:170,pattern:['high'],fan:.12,fanUp:true},hint:'El Velo abre un abanico de tres orbes azules. Agáchate para dejar que los tres pasen por encima.'},
   piedra:{
     lanes:{high:105,low:39,minDistance:170,pattern:['low']},
-    eye:{height:69,halfWidth:15,halfHeight:8,cycle:4.8,closedFor:1.7},
+    eye:{height:69,halfWidth:17,halfHeight:12,cycle:5.8,closedFor:1.4},
     hint:'Salta el orbe dorado. Cuando la Piedra abra el ojo, apunta al centro del ojo y dispara.'
   }
 };
@@ -51,6 +51,7 @@ export function preloadBestiary(scene) {
     scene.load.spritesheet(asset,'./assets/'+asset+'.png',{frameWidth:160,frameHeight:160});
   }
   for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
+  for(const name of ['pulso','lanzador','corte'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }
 

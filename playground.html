@@ -54,6 +54,11 @@ aside{display:grid;gap:12px;align-content:start}section{background:#252c49;borde
 #bestiary-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px;font-size:13px}
 #bestiary-controls[hidden]{display:none}
 #bestiary-controls select{background:#202a47;color:#f5edff;border:1px solid #8290b1;border-radius:8px;padding:8px;font:inherit}
+#arena .right-actions .melee{bottom:0;left:-60px;border-color:#ffd394}
+@media (pointer:coarse) and (orientation:portrait),(max-width:600px) and (orientation:portrait){
+ #arena .right-actions .melee{width:41px;height:41px}
+ #arena .right-actions:has(.melee:not([hidden])){gap:4px}
+}
 </style></head>
 <body><div class="page">
 <header><div><div class="brand">Sofía · Laboratorio de Mecánicas</div><div class="sub">Framework local de mecánicas · presets y animaciones · sin afectar tu partida</div></div><a class="back" href="./laboratorios.html">Centro de desarrollo</a><a class="back" href="./">Juego</a></header>
@@ -83,7 +88,7 @@ aside{display:grid;gap:12px;align-content:start}section{background:#252c49;borde
 <div class="overlay"><span class="pill" id="mode-label">Caminar y saltar</span><span class="pill"><span id="actor-state">Quieta</span> · <span id="points">0</span> puntos · <span id="hits">0</span> aciertos</span></div>
 <div id="feedback" role="status" aria-live="polite"><strong id="feedback-title"></strong><small id="feedback-text"></small></div>
 <div class="touches"><div id="analog-stick" role="slider" tabindex="0" aria-label="Joystick analógico de Sofía" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-<div class="right-actions"><button class="ctrl fire" data-dir="fire" aria-label="Disparar pulso" title="Toca para disparar o arrastra para apuntar">Pulso</button><button class="ctrl jump" data-dir="jump" aria-label="Saltar">↥<small>Saltar</small></button><button class="ctrl run" data-dir="run" aria-label="Correr">»<small>Correr</small></button><button class="ctrl crouch" data-dir="crouch" aria-label="Agacharse">↧<small>Agacharse</small></button><button id="tool-light" class="ctrl flashlight" aria-label="Alternar linterna">◉<small>Linterna</small></button></div></div></div>
+<div class="right-actions"><button id="melee-action" class="ctrl melee" type="button" aria-label="Golpe cercano" hidden>✦<small>Golpe</small></button><button class="ctrl fire" data-dir="fire" aria-label="Disparar pulso" title="Toca para disparar o arrastra para apuntar">Pulso</button><button class="ctrl jump" data-dir="jump" aria-label="Saltar">↥<small>Saltar</small></button><button class="ctrl run" data-dir="run" aria-label="Correr">»<small>Correr</small></button><button class="ctrl crouch" data-dir="crouch" aria-label="Agacharse">↧<small>Agacharse</small></button><button id="tool-light" class="ctrl flashlight" aria-label="Alternar linterna">◉<small>Linterna</small></button></div></div></div>
 <div class="foot" id="walk-hint">Joystick: caminar. Shift: correr · C/↓: agacharse · ↑/W/Espacio: saltar en Movimiento. Los botones de la derecha se mantienen pulsados salvo salto. Si estás en un teléfono, toca «Ampliar juego» y gíralo horizontalmente.</div></div>
 <aside>
 <section><h2 id="lesson-title">Laboratorio de lógica</h2><p id="lesson-instruction">Dispara a las falacias, no a los razonamientos válidos.</p><p id="lesson-action">Los modos comparten motor, cambian reglas y objetivos.</p></section>
