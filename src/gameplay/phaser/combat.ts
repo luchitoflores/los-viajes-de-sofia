@@ -1,12 +1,14 @@
 import type Phaser from 'phaser';
-import {combatPreset,parseCombatEncounter,createCombat,stepCombat,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes} from '../combat';
+import {combatPreset,parseCombatEncounter,createCombat,stepCombat,weakPointOpen,nextShotLane,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes,type EnemyWeakPoint} from '../combat';
 import {meets} from '../conditions';
 import './combat.css';
 interface CombatHost {
  hero:()=>CombatHero;flags:()=>string[];record:(id:string)=>CombatRecord|undefined;
  asset:(id:string)=>string;enemyAnimation?:(id:string)=>string|undefined;
  shot?:()=>{x:number;y:number;dx:number;dy:number};
+ practiceHud?:boolean;
  enemyLanes?:EnemyShotLanes;
+ enemyWeakPoint?:EnemyWeakPoint;
  projectileTexture?:(projectile:CombatProjectile)=>string;
  blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
  push:(dx:number)=>void;checkpoint:(x:number,y:number)=>void;approach:(x:number)=>void;
@@ -21,7 +23,7 @@ export class PhaserCombat {
  private outline:Phaser.GameObjects.Graphics;
  constructor(private scene:Phaser.Scene,raw:CombatEncounter[],private host:CombatHost){
   this.configs=raw.map(parseCombatEncounter);this.hud=document.createElement('div');this.hud.className='combat-hud';this.hud.hidden=true;(document.getElementById('stage')??document.getElementById('arena')??document.body).append(this.hud);this.outline=scene.add.graphics().setDepth(120);
-  if(host.enemyLanes){
+  if(host.practiceHud){
    this.hud.classList.add('combat-bars');
    const makeBar=(kind:string)=>{
     const row=document.createElement('div'),text=document.createElement('span'),bar=document.createElement('progress');
@@ -64,10 +66,15 @@ export class PhaserCombat {
    if(s.status==='inactive'&&record?.state==='active'){this.activate(c,true);break}
    if(s.status==='inactive'&&(c.trigger!=='interact'||this.requested.has(c.id))&&!this.pending.has(c.id)&&Math.abs(hero.x-s.enemyX)<=c.triggerRadius&&Math.abs(hero.y-s.enemyY)<180){this.requested.delete(c.id);this.pending.add(c.id);this.host.begin(c.id,()=>{if(!this.destroyed)this.activate(c)});break}
   }
-  for(const c of this.configs){const s=this.models.get(c.id)!;const result={heroPush:0,heroHit:false,enemyHit:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.(),enemyLanes:this.host.enemyLanes},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);
+  for(const c of this.configs){const s=this.models.get(c.id)!;const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.(),enemyLanes:this.host.enemyLanes,enemyWeakPoint:this.host.enemyWeakPoint},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.enemyBlocked||=r.enemyBlocked;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);
    if(result.victory&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();const v=this.views.get(c.id);this.scene.tweens.add({targets:v,alpha:0,duration:250,onComplete:()=>v?.setVisible(false)});this.host.victory(c.id)}
    if(result.defeat&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();this.host.defeat(c.id,()=>{if(!this.destroyed)this.activate(c,true)})}
-   const view=this.views.get(c.id);if(view?.active){view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
+   const view=this.views.get(c.id);if(view?.active){
+    if(this.host.enemyWeakPoint&&view.anims){
+     view.anims.stop();view.setFrame(weakPointOpen(s,this.host.enemyWeakPoint)?1:0);
+     if(result.enemyBlocked){this.scene.tweens.killTweensOf(view);view.setAlpha(.65);this.scene.tweens.add({targets:view,alpha:1,duration:130})}
+    }
+    view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
   }
   if(!this.active()){const player=(this.scene as any).player??(this.scene as any).ship;player?.setAlpha(1)}this.queued=false;this.paint(paused);if(!paused)for(const id of [...this.pending])if(this.host.record(id)?.state!=='active')this.pending.delete(id);
  }
@@ -83,10 +90,17 @@ export class PhaserCombat {
    const state=this.models.get(active.id)!;
    const dx=this.host.hero().x-state.enemyX,remaining=active.attack.interval-(state.time-state.lastEnemyShot);
    if(Math.abs(dx)>=lanes.minDistance&&remaining<=.55){
-    const lane=state.enemyShots%2===0?'high':'low',x=state.enemyX+(Math.sign(dx)||-1)*active.hitbox.width*.42;
+    const lane=nextShotLane(state,lanes),x=state.enemyX+(Math.sign(dx)||-1)*active.hitbox.width*.42;
     const y=this.host.floorAt(state.enemyX)-lanes[lane];
     const color=lane==='high'?0x9bdbff:0xffc778;
     this.outline.fillStyle(color,.25).fillCircle(x,y,16).lineStyle(2,color,.95).strokeCircle(x,y,9);
+   }
+  }
+  const eye=this.host.enemyWeakPoint;
+  if(active&&eye&&!paused){
+   const state=this.models.get(active.id)!;
+   if(weakPointOpen(state,eye)){
+    this.outline.lineStyle(1,0xffd795,.85).strokeEllipse(state.enemyX,state.enemyY-eye.height,26,13);
    }
   }
   this.hud.hidden=paused||!active;if(active){const s=this.models.get(active.id)!,text=`Vida: ${s.heroHp}/${active.sofia.hp} · ${active.name}: ${s.enemyHp}/${active.hp} · F / Pulso`;if(this.bars){

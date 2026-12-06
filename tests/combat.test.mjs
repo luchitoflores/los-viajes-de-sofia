@@ -56,3 +56,36 @@ test('Practice orbs alternate between dodge heights and require distance',()=>{
  assert.equal(first.y,455);
  assert.equal(first.vy,0);
 });
+
+test('A practice weak point rejects hits to the closed eye and to the body, and accepts an open eye hit',()=>{
+ const c=config(),hero={x:200,y:560,facing:1};
+ c.attack.type='none';
+ const eye={height:69,halfWidth:15,halfHeight:8,cycle:4.8,closedFor:1.7};
+ const hit=(time,y)=>{
+  const state=createCombat(c,true);
+  state.time=time;
+  state.projectiles.push({id:1,side:'sofia',x:c.x-45,y,vx:650,vy:0,distance:0,radius:9,range:850,damage:1});
+  for(let i=0;i<6;i++)stepCombat(c,state,hero,.02,{attack:false,enemyWeakPoint:eye},floor);
+  return state.enemyHp;
+ };
+ assert.equal(hit(.1,491),3);
+ assert.equal(hit(2,521),3);
+ assert.equal(hit(2,491),2);
+});
+
+test('A fan launches three projectiles while a low-only pattern stays on the floor lane',()=>{
+ const c=config(),hero={x:220,y:560,facing:1};
+ const shot=lanes=>{
+  const state=createCombat(c,true);
+  state.time=c.attack.interval;
+  stepCombat(c,state,hero,.02,{attack:false,enemyLanes:{high:108,low:39,minDistance:170,...lanes}},floor);
+  return state.projectiles;
+ };
+ const fan=shot({pattern:['high'],fan:.17});
+ assert.equal(fan.length,3);
+ assert.ok(fan.every(p=>p.lane==='high'&&p.vx<0));
+ assert.ok(fan[0].vy<0&&fan[1].vy===0&&fan[2].vy>0);
+ const low=shot({pattern:['low']});
+ assert.equal(low.length,1);
+ assert.equal(low[0].y,521);
+});

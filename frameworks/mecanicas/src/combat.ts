@@ -26,9 +26,17 @@ export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:num
 export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastEnemyShot:number;patrol:1|-1;serial:number;enemyShots:number;projectiles:CombatProjectile[]}
 export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastEnemyShot:0,patrol:1,serial:0,enemyShots:0,projectiles:[]}}
 export interface CombatHero {x:number;y:number;facing:1|-1;height?:number}
-export interface EnemyShotLanes {high:number;low:number;minDistance:number}
-export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
- const result={heroPush:0,heroHit:false,enemyHit:false,victory:false,defeat:false};
+export interface EnemyShotLanes {high:number;low:number;minDistance:number;pattern?:Array<'high'|'low'>;fan?:number}
+export interface EnemyWeakPoint {height:number;halfWidth:number;halfHeight:number;cycle:number;closedFor:number}
+export function weakPointOpen(state:CombatState,eye:EnemyWeakPoint){
+ return state.status==='active'&&state.time%eye.cycle>=eye.closedFor;
+}
+export function nextShotLane(state:CombatState,lanes:EnemyShotLanes){
+ const pattern=lanes.pattern??['high','low'];
+ return pattern[state.enemyShots%pattern.length];
+}
+export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes;enemyWeakPoint?:EnemyWeakPoint},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
+ const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,victory:false,defeat:false};
  if(input.paused||s.status!=='active')return result;
  const dt=Math.max(0,Math.min(.04,delta));s.time+=dt;
  let direction=c.behavior==='patrol'?s.patrol:c.behavior==='chase'&&Math.abs(hero.x-s.enemyX)>60?Math.sign(hero.x-s.enemyX):0;
@@ -41,11 +49,12 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
  if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){
   s.lastEnemyShot=s.time;
   const dx=hero.x-s.enemyX;
-  const lane=lanes?(s.enemyShots%2===0?'high':'low'):undefined;
+  const lane=lanes?nextShotLane(s,lanes):undefined;
   const facing=Math.sign(dx)||-1;
   if(lanes&&lane){
    const y=ground.floorAt(s.enemyX)-lanes[lane];
-   add('enemy',s.enemyX+facing*c.hitbox.width*.42,y,facing*c.attack.speed,0,c.attack.radius,c.attack.range,c.attack.damage,lane);
+   const angles=lanes.fan?[-lanes.fan,0,lanes.fan]:[0];
+   for(const angle of angles)add('enemy',s.enemyX+facing*c.hitbox.width*.42,y,facing*Math.cos(angle)*c.attack.speed,Math.sin(angle)*c.attack.speed,c.attack.radius,c.attack.range,c.attack.damage,lane);
   }else{
    const y=s.enemyY-c.hitbox.height/2,dy=hero.y-heroHeight/2-y,length=Math.hypot(dx,dy)||1;
    const vx=dx/length,vy=dy/length,muzzle=input.shot?Math.min(c.hitbox.width*.38,Math.hypot(dx,dy)*.4):0;
@@ -56,7 +65,19 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
  const damageHero=(damage:number,from:number)=>{if(s.time<s.invulnerableUntil)return;s.heroHp=Math.max(0,s.heroHp-damage);s.invulnerableUntil=s.time+c.sofia.invulnerability;result.heroHit=true;result.heroPush=(hero.x<from?-1:1)*c.sofia.knockback};
  const kept:CombatProjectile[]=[];
  for(const p of s.projectiles){advanceProjectile(p,{x:p.vx,y:p.vy},dt);p.distance+=Math.hypot(p.vx,p.vy)*dt;if(p.distance>p.range)continue;
-  if(p.side==='sofia'&&insideTarget(p,{x:s.enemyX,y:s.enemyY-c.hitbox.height/2,rx:c.hitbox.width/2+p.radius,ry:c.hitbox.height/2+p.radius})){if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}continue}
+  if(p.side==='sofia'){
+   const eye=input.enemyWeakPoint;
+   const eyeY=eye?s.enemyY-eye.height:0;
+   const eyeOpen=eye&&weakPointOpen(s,eye);
+   const hitEye=eyeOpen&&insideTarget(p,{x:s.enemyX,y:eyeY,rx:eye.halfWidth+p.radius,ry:eye.halfHeight+p.radius});
+   const hitBody=insideTarget(p,{x:s.enemyX,y:s.enemyY-c.hitbox.height/2,rx:c.hitbox.width/2+p.radius,ry:c.hitbox.height/2+p.radius});
+   if(hitEye||(!eye&&hitBody)){
+    if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}
+    continue;
+   }
+   // An aimed shot may enter the eye opening before it reaches the center of the sprite.
+   if(hitBody&&(!eyeOpen||Math.abs(p.y-eyeY)>=eye.halfHeight+p.radius)){result.enemyBlocked=true;continue}
+  }
   if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-heroHeight/2,rx:c.sofia.hitbox.width/2+p.radius,ry:heroHeight/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
  }
  s.projectiles=kept;

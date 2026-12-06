@@ -1,6 +1,6 @@
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
-import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,practiceLanes,practiceStart} from './bestiary.js';
+import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,bestiaryCombat,practiceStart} from './bestiary.js';
 import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
 import {preloadVisuals,createTarget,shotPose,laboratoryProjectile} from './visuals.js';
@@ -147,11 +147,13 @@ class MechanicsPlayground extends Phaser.Scene {
     this.floorEdge.setVisible(avatarKind==='foot'&&!bright);
     this.background=this.add.image(W/2,H/2,bright?'bestiario-hiperuraneo':this.mode.background).setDisplaySize(W,H).setDepth(-40);
     this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,bright?0:id==='shadows'?.37:.2).setDepth(-39);
-    const encounters=bestiaryMode?[bestiary[$('bestiary-enemy').value]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
+    const rival=$('bestiary-enemy').value;
+    const rules=bestiaryMode?bestiaryCombat[rival]:null;
+    const encounters=bestiaryMode?[bestiary[rival]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
       hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
-      shot:()=>this.muzzle(),enemyLanes:bestiaryMode?practiceLanes:undefined,
+      shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,
       projectileTexture:p=>p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
@@ -170,7 +172,7 @@ class MechanicsPlayground extends Phaser.Scene {
     }else this.slots=[];
     modeInfo(id);this.controlsVisibility();this.updateHud();
     jumpRequested=false;
-    if(bestiaryMode)$('walk-hint').textContent='Acércate para iniciar. Esquiva el orbe azul agachándote (C o ↓) y el dorado saltando (↑ o W). Arrastra Pulso para apuntar.';
+    if(rules)$('walk-hint').textContent='Acércate para iniciar. '+rules.hint+' Arrastra Pulso para apuntar.';
     $('learning-log').textContent=this.mode.instruction;
     $('feedback').classList.remove('show');clearTimeout(feedbackTimer);
   }
