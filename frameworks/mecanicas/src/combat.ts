@@ -23,10 +23,10 @@ export function parseCombatEncounter(raw:unknown):CombatEncounter{
  return c;
 }
 export interface CombatProjectile {id:number;side:'sofia'|'enemy';x:number;y:number;vx:number;vy:number;distance:number;radius:number;range:number;damage:number;lane?:'high'|'low'}
-export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastEnemyShot:number;patrol:1|-1;serial:number;enemyShots:number;projectiles:CombatProjectile[]}
-export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastEnemyShot:0,patrol:1,serial:0,enemyShots:0,projectiles:[]}}
+export interface CombatState {status:'inactive'|'active'|'defeated'|'retry';time:number;enemyX:number;enemyY:number;enemyHp:number;heroHp:number;invulnerableUntil:number;enemyProtectedUntil:number;lastShot:number;lastMelee:number;lastEnemyShot:number;patrol:1|-1;serial:number;enemyShots:number;projectiles:CombatProjectile[]}
+export function createCombat(c:CombatEncounter,active=false):CombatState{return{status:active?'active':'inactive',time:0,enemyX:c.x,enemyY:c.y,enemyHp:c.hp,heroHp:c.sofia.hp,invulnerableUntil:0,enemyProtectedUntil:0,lastShot:-c.sofia.interval,lastMelee:-1,lastEnemyShot:0,patrol:1,serial:0,enemyShots:0,projectiles:[]}}
 export interface CombatHero {x:number;y:number;facing:1|-1;height?:number}
-export interface EnemyShotLanes {high:number;low:number;minDistance:number;pattern?:Array<'high'|'low'>;fan?:number}
+export interface EnemyShotLanes {high:number;low:number;minDistance:number;pattern?:Array<'high'|'low'>;fan?:number;fanUp?:boolean}
 export interface EnemyWeakPoint {height:number;halfWidth:number;halfHeight:number;cycle:number;closedFor:number}
 export function weakPointOpen(state:CombatState,eye:EnemyWeakPoint){
  return state.status==='active'&&state.time%eye.cycle>=eye.closedFor;
@@ -35,8 +35,8 @@ export function nextShotLane(state:CombatState,lanes:EnemyShotLanes){
  const pattern=lanes.pattern??['high','low'];
  return pattern[state.enemyShots%pattern.length];
 }
-export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes;enemyWeakPoint?:EnemyWeakPoint},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
- const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,victory:false,defeat:false};
+export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes;enemyWeakPoint?:EnemyWeakPoint;melee?:boolean},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
+ const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,meleeSwing:false,victory:false,defeat:false};
  if(input.paused||s.status!=='active')return result;
  const dt=Math.max(0,Math.min(.04,delta));s.time+=dt;
  let direction=c.behavior==='patrol'?s.patrol:c.behavior==='chase'&&Math.abs(hero.x-s.enemyX)>60?Math.sign(hero.x-s.enemyX):0;
@@ -46,6 +46,14 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
  if(input.attack&&shotReady(s.time,s.lastShot,c.sofia.interval)){s.lastShot=s.time;const shot=input.shot??{x:hero.x+hero.facing*28,y:hero.y-c.sofia.hitbox.height/2,dx:hero.facing,dy:0};add('sofia',shot.x,shot.y,shot.dx*c.sofia.speed,shot.dy*c.sofia.speed,9,c.sofia.range,c.sofia.damage)}
  const distanceX=Math.abs(hero.x-s.enemyX),heroHeight=hero.height??c.sofia.hitbox.height;
  const lanes=input.enemyLanes;
+ if(input.melee&&shotReady(s.time,s.lastMelee,.45)){
+  s.lastMelee=s.time;result.meleeSwing=true;
+  const inFront=(s.enemyX-hero.x)*hero.facing>=0;
+  const overlaps=hero.y>s.enemyY-c.hitbox.height&&hero.y-heroHeight<s.enemyY;
+  if(!input.enemyWeakPoint&&inFront&&distanceX<=110&&overlaps&&s.time>=s.enemyProtectedUntil){
+   s.enemyHp=Math.max(0,s.enemyHp-2);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true;
+  }
+ }
  if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){
   s.lastEnemyShot=s.time;
   const dx=hero.x-s.enemyX;
@@ -54,6 +62,7 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
   if(lanes&&lane){
    const y=ground.floorAt(s.enemyX)-lanes[lane];
    const angles=lanes.fan?[-lanes.fan,0,lanes.fan]:[0];
+   if(lanes.fanUp)for(let i=0;i<angles.length;i++)angles[i]-=lanes.fan??0;
    for(const angle of angles)add('enemy',s.enemyX+facing*c.hitbox.width*.42,y,facing*Math.cos(angle)*c.attack.speed,Math.sin(angle)*c.attack.speed,c.attack.radius,c.attack.range,c.attack.damage,lane);
   }else{
    const y=s.enemyY-c.hitbox.height/2,dy=hero.y-heroHeight/2-y,length=Math.hypot(dx,dy)||1;
@@ -76,7 +85,7 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
     continue;
    }
    // An aimed shot may enter the eye opening before it reaches the center of the sprite.
-   if(hitBody&&(!eyeOpen||Math.abs(p.y-eyeY)>=eye.halfHeight+p.radius)){result.enemyBlocked=true;continue}
+   if(hitBody&&(!eyeOpen||Math.abs(p.y+(s.enemyX-p.x)*(p.vx?p.vy/p.vx:0)-eyeY)>=eye.halfHeight+p.radius)){result.enemyBlocked=true;continue}
   }
   if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-heroHeight/2,rx:c.sofia.hitbox.width/2+p.radius,ry:heroHeight/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
  }
