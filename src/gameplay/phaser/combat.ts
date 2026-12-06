@@ -12,7 +12,7 @@ interface CombatHost {
  enemyWeakPoint?:EnemyWeakPoint;
  weakPointFrames?:boolean;
  projectileTether?:boolean;
- stompFrame?:number;
+ attackPoses?:{windup:number;strike:number;recovery:number;bob:number;groundImpact?:boolean};
  projectileTexture?:(projectile:CombatProjectile)=>string;
  blocked:()=>boolean;editing:()=>boolean;floorAt:(x:number)=>number;canMove:(from:number,to:number)=>boolean;
  push:(dx:number)=>void;checkpoint:(x:number,y:number)=>void;approach:(x:number)=>void;
@@ -40,9 +40,10 @@ export class PhaserCombat {
   for(const c of this.configs){this.models.set(c.id,createCombat(c));const key=host.asset(c.asset);let view:any;
    if(scene.textures.exists(key)){
     const animation=host.enemyAnimation?.(c.asset),height=118*scene.scale.height/540*c.scale;
-    if(animation&&scene.anims.exists(animation)){
+    if(animation&&(scene.anims.exists(animation)||host.attackPoses)){
      const sprite=scene.add.sprite(c.x,c.y,key,0).setOrigin(.5,1);
-     sprite.setDisplaySize(height*sprite.width/sprite.height,height).play(animation);
+     sprite.setDisplaySize(height*sprite.width/sprite.height,height);
+     if(!host.attackPoses)sprite.play(animation);
      view=sprite;
     }else{
      view=scene.add.image(c.x,c.y,key).setOrigin(.5,1);
@@ -71,7 +72,7 @@ export class PhaserCombat {
    if(s.status==='inactive'&&record?.state==='active'){this.activate(c,true);break}
    if(s.status==='inactive'&&(c.trigger!=='interact'||this.requested.has(c.id))&&!this.pending.has(c.id)&&Math.abs(hero.x-s.enemyX)<=c.triggerRadius&&Math.abs(hero.y-s.enemyY)<180){this.requested.delete(c.id);this.pending.add(c.id);this.host.begin(c.id,()=>{if(!this.destroyed)this.activate(c)});break}
   }
-  for(const c of this.configs){const s=this.models.get(c.id)!;const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,meleeSwing:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.(),enemyLanes:this.host.enemyLanes,enemyWeakPoint:this.host.enemyWeakPoint,melee:this.meleeQueued},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.enemyBlocked||=r.enemyBlocked;result.meleeSwing||=r.meleeSwing;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);if(result.meleeSwing)this.host.meleeEffect?.(this.host.hero());
+  for(const c of this.configs){const s=this.models.get(c.id)!;const shotsBefore=s.enemyShots;const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,meleeSwing:false,victory:false,defeat:false};let remaining=paused?0:Math.max(0,Math.min(.25,delta));while(remaining>0){const dt=Math.min(.04,remaining),r=stepCombat(c,s,this.host.hero(),dt,{attack:this.queued||this.held,paused,shot:this.host.shot?.(),enemyLanes:this.host.enemyLanes,enemyWeakPoint:this.host.enemyWeakPoint,melee:this.meleeQueued},{floorAt:this.host.floorAt,canMove:this.host.canMove});remaining-=dt;result.heroPush+=r.heroPush;result.heroHit||=r.heroHit;result.enemyHit||=r.enemyHit;result.enemyBlocked||=r.enemyBlocked;result.meleeSwing||=r.meleeSwing;result.victory||=r.victory;result.defeat||=r.defeat}if(result.heroPush)this.host.push(result.heroPush);if(result.meleeSwing)this.host.meleeEffect?.(this.host.hero());
    if(result.victory&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();const v=this.views.get(c.id);this.scene.tweens.add({targets:v,alpha:0,duration:250,onComplete:()=>v?.setVisible(false)});this.host.victory(c.id)}
    if(result.defeat&&!this.finishing.has(c.id)){this.finishing.add(c.id);this.clearProjectiles();this.host.defeat(c.id,()=>{if(!this.destroyed)this.activate(c,true)})}
    const view=this.views.get(c.id);if(view?.active){
@@ -85,9 +86,32 @@ export class PhaserCombat {
       this.scene.tweens.killTweensOf(view);view.setAlpha(.65);this.scene.tweens.add({targets:view,alpha:1,duration:130});
      }
     }
-    view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
+    view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);
+    if(this.host.attackPoses)this.poseEnemy(c,s,view,!paused&&s.enemyShots>shotsBefore);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
   }
   if(!this.active()){const player=(this.scene as any).player??(this.scene as any).ship;player?.setAlpha(1)}this.queued=false;this.meleeQueued=false;this.paint(paused);if(!paused)for(const id of [...this.pending])if(this.host.record(id)?.state!=='active')this.pending.delete(id);
+ }
+ private poseEnemy(c:CombatEncounter,state:CombatState,view:Phaser.GameObjects.Sprite,fired:boolean){
+  const poses=this.host.attackPoses!;
+  const lanes=this.host.enemyLanes,dx=this.host.hero().x-state.enemyX,elapsed=state.time-state.lastEnemyShot;
+  const canShoot=Math.abs(dx)>= (lanes?.minDistance??0)&&Math.abs(dx)<=c.attack.range;
+  const waiting=enemyShotInterval(c,state,lanes)-elapsed;
+  const inBurst=Boolean(lanes?.burst&&state.enemyShots%lanes.burst.count);
+  let frame=0;
+  if(state.status==='active'){
+   if(state.enemyShots&&elapsed<poses.strike)frame=2;
+   else if(!inBurst&&canShoot&&waiting<=poses.windup)frame=1;
+   else if(state.enemyShots&&elapsed<poses.recovery)frame=3;
+  }
+  if(Number(view.frame.name)!==frame)view.setFrame(frame);
+  if(poses.bob&&state.status==='active')view.y+=Math.sin(state.time*3.1)*poses.bob*(frame===1?.45:1);
+  if(!fired)return;
+  const facing=Math.sign(dx)||-1;
+  const y=lanes?this.host.floorAt(state.enemyX)-lanes[nextShotLane({...state,enemyShots:state.enemyShots-1},lanes)]:state.enemyY-c.hitbox.height/2;
+  const x=state.enemyX+facing*c.hitbox.width*.42;
+  const flash=this.scene.add.star(x,y,5,4,poses.groundImpact?19:12,poses.groundImpact?0xe2bb94:0xc3edda,.85).setDepth(16);
+  this.scene.tweens.add({targets:flash,scale:1.55,alpha:0,duration:190,onComplete:()=>flash.destroy()});
+  if(poses.groundImpact)this.scene.cameras.main.shake(130,.0025);
  }
  private paint(paused:boolean){const visible=new Set<string>();
   for(const c of this.configs){const s=this.models.get(c.id)!;for(const p of s.projectiles){const key=c.id+':'+p.id;visible.add(key);let view=this.projectiles.get(key);if(!view){const labTexture=this.host.projectileTexture?.(p);
@@ -108,12 +132,7 @@ export class PhaserCombat {
    const state=this.models.get(active.id)!;
    const dx=this.host.hero().x-state.enemyX,remaining=enemyShotInterval(active,state,lanes)-(state.time-state.lastEnemyShot);
    const charging=Math.abs(dx)>=lanes.minDistance&&remaining<=.55;
-   if(this.host.stompFrame!==undefined){
-    const view=this.views.get(active.id);
-    view?.anims?.stop();
-    view?.setFrame(charging?this.host.stompFrame:0);
-   }
-   if(charging){
+   if(charging&&!this.host.attackPoses){
     const lane=nextShotLane(state,lanes),x=state.enemyX+(Math.sign(dx)||-1)*active.hitbox.width*.42;
     const y=this.host.floorAt(state.enemyX)-lanes[lane];
     const color=lane==='high'?0x9bdbff:0xffc778;

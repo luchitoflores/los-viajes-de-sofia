@@ -49,7 +49,7 @@ export function enemyShotInterval(c:CombatEncounter,state:CombatState,lanes?:Ene
  const burst=lanes?.burst;
  return burst&&state.enemyShots%burst.count!==0?burst.gap:c.attack.interval;
 }
-export function nextShotLane(state:CombatState,lanes:EnemyShotLanes){
+export function nextShotLane(state:CombatState,lanes:EnemyShotLanes):'high'|'low'{
  const pattern=lanes.pattern??['high','low'];
  return pattern[state.enemyShots%pattern.length];
 }
