@@ -1,6 +1,10 @@
 import {combatPreset} from '../../src/gameplay/combat.ts';
 
 export const bestiaryCombat={
+  encadenada:{
+    chained:true,projectile:'bestiario-proyeccion',
+    hint:'Aléjate de la cadena al verla tensarse. Ataca al recuperarse o rodéala cuando bloquee. Esquiva la proyección cuando extienda la mano.'
+  },
   sombra:{hint:'La Sombra persigue y golpea de cerca. Salta para esquivarla o usa Golpe (G) frente a ella.'},
   velo:{lanes:{high:112,low:43,minDistance:170,pattern:['high'],fan:.12,fanUp:true},hint:'El Velo abre un abanico de tres orbes azules. Agáchate para dejar que los tres pasen por encima.'},
   eco:{
@@ -38,6 +42,13 @@ const practice={
 };
 
 export const bestiary = {
+  encadenada: {
+    ...practice,
+    id:'lab-sombra-encadenada',name:'Sombra Encadenada',asset:'bestiario-encadenada',
+    y:practiceFloor,scale:1.28,hp:20,behavior:'chase',speed:108,
+    zone:{min:145,max:880},hitbox:{width:62,height:120},victoryFlag:'lab-sombra-encadenada-won',
+    attack:{...combatPreset.attack,type:'contact',damage:1}
+  },
   sombra: {
     ...practice,
     id:'lab-sombra-platon', name:'Sombra de Platón', asset:'bestiario-sombra',
@@ -92,16 +103,18 @@ export const bestiaryAnimation = asset => 'idle-'+asset;
 
 export function preloadBestiary(scene) {
   for(const {asset} of Object.values(bestiary)){
-    scene.load.spritesheet(asset,'./assets/'+asset+'.png',{frameWidth:160,frameHeight:160});
+    scene.load.spritesheet(asset,'./assets/'+asset+'.png',asset==='bestiario-encadenada'?{frameWidth:192,frameHeight:192}:{frameWidth:160,frameHeight:160});
   }
   for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
-  for(const name of ['pulso','emisor','corte','susurro','marioneta','onda'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
+  for(const name of ['pulso','emisor','corte','susurro','marioneta','onda','proyeccion'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
   scene.load.image('bestiario-suelo','./lab/gdevelop/assets/plantilla-suelo.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }
 
 export function registerBestiary(scene) {
+  scene.anims.create({key:'encadenada-derrota',frames:scene.anims.generateFrameNumbers('bestiario-encadenada',{start:36,end:39}),frameRate:6,repeat:0});
   for(const {asset} of Object.values(bestiary)){
+    if(asset==='bestiario-encadenada')continue;
     if(['bestiario-eco','bestiario-titiritero','bestiario-guardian'].includes(asset))continue;
     scene.anims.create({
       key:bestiaryAnimation(asset),

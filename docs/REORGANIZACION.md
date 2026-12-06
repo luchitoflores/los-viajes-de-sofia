@@ -139,3 +139,7 @@ El emisor de Sofía en el Bestiario es compacto, angular y sujeto al antebrazo. 
 El laboratorio incorpora el Eco Susurrante (ráfaga de dos susurros altos y uno bajo), el Titiritero Sombrío (marioneta unida por un hilo y nudo vulnerable al iluminarse) y el Guardián Ciego de la Cima (onda baja precedida de una postura de carga). Los tres tienen hojas PNG animadas y se pueden probar en ambos escenarios del Bestiario.
 
 El Eco, el Titiritero y el Guardián usan ilustraciones 2D con cuatro poses distintas: reposo, preparación, ataque y recuperación. Los fotogramas se sincronizan con la salida del proyectil. El Guardián alza ambos brazos antes del golpe y produce un temblor breve al lanzar la onda.
+
+### Sombra Encadenada
+
+La Sombra Encadenada es un rival independiente en `playground.html?mode=bestiary&enemy=encadenada`. Su hoja transparente contiene cuatro fotogramas por acción: reposo, caminar, correr, arrastrarse, corte, golpe pesado, bloqueo, ruptura de cadenas, reacción, derrota, fase de vacío y proyección. Los ataques se resuelven en su fotograma de impacto y el bloqueo protege de frente. La fase de vacío es intangible. Se puede practicar en la Caverna o en el Hiperuráneo.
