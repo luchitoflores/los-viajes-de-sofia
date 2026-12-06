@@ -92,7 +92,7 @@ class MechanicsPlayground extends Phaser.Scene {
       this.setAim(pointer.x-pose.x,pointer.y-pose.y);
       return true;
     };
-    this.input.on('pointermove',pointer=>{if(!pointer.wasTouch)aimAtPointer(pointer)});
+    this.input.on('pointermove',pointer=>{if(!pointer.wasTouch&&!pointer.event.sourceCapabilities?.firesTouchEvents)aimAtPointer(pointer)});
     this.input.on('pointerdown',pointer=>{if(aimAtPointer(pointer))this.fire()});
     this.setAvatar(requested.get('actor')==='ship'?'ship':'foot');
   }
@@ -247,13 +247,21 @@ class MechanicsPlayground extends Phaser.Scene {
   update(time,delta){
     const dt=clamp(delta/1000,0,.04),k=this.keys;
     const typing=document.activeElement?.matches('input,textarea,select');
-    const x=typing?0:stick.x||Number(k.right.isDown||k.d.isDown||touch.right)-Number(k.left.isDown||k.a.isDown||touch.left);
-    const y=typing?0:stick.y||Number(k.down.isDown||k.s.isDown||touch.down)-Number(k.up.isDown||k.w.isDown||touch.up);
+    const x=stick.x||(Number(touch.right||!typing&&(k.right.isDown||k.d.isDown))-Number(touch.left||!typing&&(k.left.isDown||k.a.isDown)));
+    const y=stick.y||(Number(touch.down||!typing&&(k.down.isDown||k.s.isDown))-Number(touch.up||!typing&&(k.up.isDown||k.w.isDown)));
     const ax=Number(k.aimRight.isDown)-Number(k.aimLeft.isDown),ay=Number(k.aimDown.isDown)-Number(k.aimUp.isDown);
-    if(!typing&&(ax||ay)&&this.modeId!=='movement')this.setAim(ax,ay);
+    const aimingWithKeys=!typing&&(ax||ay)&&this.modeId!=='movement';
+    if(aimingWithKeys)this.setAim(ax,ay);
     const direction=normalizedAxis(x,y);if(this.combatPaused){this.combat?.update(dt);return}
     if(avatarKind==='foot'){
-      stepActor(this.actor,{axis:x,run:!typing&&(k.run.isDown||touch.run),crouch:!typing&&(k.crouch.isDown||k.down.isDown||touch.crouch),jump:!typing&&(k.up.isDown||k.w.isDown||touch.jump||jumpRequested||this.modeId==='movement'&&k.fire.isDown)},profile,dt,{minX:this.modeId==='bestiary'?65:170,maxX:this.modeId==='bestiary'?W-65:W-210,floorAt:()=>H-80});
+      // La dirección de marcha sustituye el último apuntado al soltar los controles de disparo.
+      if(Math.abs(x)>.12&&!aimingWithKeys&&!touch.fire)this.aim=null;
+      stepActor(this.actor,{
+        axis:x,
+        run:touch.run||!typing&&k.run.isDown,
+        crouch:touch.crouch||!typing&&(k.crouch.isDown||k.down.isDown),
+        jump:touch.jump||jumpRequested||!typing&&(k.up.isDown||k.w.isDown||this.modeId==='movement'&&k.fire.isDown)
+      },profile,dt,{minX:this.modeId==='bestiary'?65:170,maxX:this.modeId==='bestiary'?W-65:W-210,floorAt:()=>H-80});
       jumpRequested=false;
       this.ship.setPosition(this.actor.x,this.actor.y).setAngle(0)
         .setFlipX(this.aim&&Math.abs(this.aim.x)>.12?this.aim.x<0:this.actor.facing<0);
@@ -269,7 +277,7 @@ class MechanicsPlayground extends Phaser.Scene {
     }
     this.labLighting.darkness=avatarKind==='foot'&&this.modeId==='movement'?.72:0;this.roomLight.update(time,this.ship);
     this.showAim(Boolean(this.aim)&&this.modeId!=='movement');
-    if(!typing&&(k.fire.isDown||(!this.combat&&k.pulse.isDown)||touch.fire))this.fire();
+    if(touch.fire||!typing&&(k.fire.isDown||!this.combat&&k.pulse.isDown))this.fire();
     if(this.combat){this.combat.update(dt);return}
 
     for(const bullet of [...this.bullets]){
@@ -346,8 +354,14 @@ for(const event of ['pointerup','pointercancel','lostpointercapture'])fireContro
 fireControl.addEventListener('keydown',event=>{
   if(event.key==='Enter'){event.preventDefault();activeScene?.fire()}
 });
-window.addEventListener('blur',()=>endAim());
-window.addEventListener('blur',()=>{jumpRequested=false;for(const key of Object.keys(touch))touch[key]=false});
+const cancelInput=()=>{
+  endAim();
+  jumpRequested=false;
+  for(const key of Object.keys(touch))touch[key]=false;
+  document.querySelectorAll('[data-dir].pressed').forEach(button=>button.classList.remove('pressed'));
+};
+window.addEventListener('blur',cancelInput);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelInput()});
 $('speed').addEventListener('input',e=>{settings.speed=Number(e.target.value);profile.speed=settings.speed;$('speed-label').textContent=String(settings.speed)});
 $('cadence').addEventListener('input',e=>{settings.cadence=Number(e.target.value);$('cadence-label').textContent=String(settings.cadence)});
 $('reset').addEventListener('click',()=>activeScene?.setAvatar(avatarKind));
