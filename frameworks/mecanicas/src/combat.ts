@@ -31,6 +31,20 @@ export interface EnemyWeakPoint {height:number;halfWidth:number;halfHeight:numbe
 export function weakPointOpen(state:CombatState,eye:EnemyWeakPoint){
  return state.status==='active'&&state.time%eye.cycle>=eye.closedFor;
 }
+export function weakPointTarget(state:CombatState,eye:EnemyWeakPoint){
+ return {x:state.enemyX,y:state.enemyY-eye.height,rx:eye.halfWidth,ry:eye.halfHeight};
+}
+function sweptHit(fromX:number,fromY:number,p:CombatProjectile,target:ReturnType<typeof weakPointTarget>){
+ let enter=0,leave=1;
+ for(const [start,end,center,half] of [[fromX,p.x,target.x,target.rx],[fromY,p.y,target.y,target.ry]]){
+  const delta=end-start,extent=half+p.radius;
+  if(delta===0){if(Math.abs(start-center)>extent)return false;continue}
+  const a=(center-extent-start)/delta,b=(center+extent-start)/delta;
+  enter=Math.max(enter,Math.min(a,b));leave=Math.min(leave,Math.max(a,b));
+  if(enter>leave)return false;
+ }
+ return true;
+}
 export function nextShotLane(state:CombatState,lanes:EnemyShotLanes){
  const pattern=lanes.pattern??['high','low'];
  return pattern[state.enemyShots%pattern.length];
@@ -73,19 +87,23 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
  }
  const damageHero=(damage:number,from:number)=>{if(s.time<s.invulnerableUntil)return;s.heroHp=Math.max(0,s.heroHp-damage);s.invulnerableUntil=s.time+c.sofia.invulnerability;result.heroHit=true;result.heroPush=(hero.x<from?-1:1)*c.sofia.knockback};
  const kept:CombatProjectile[]=[];
- for(const p of s.projectiles){advanceProjectile(p,{x:p.vx,y:p.vy},dt);p.distance+=Math.hypot(p.vx,p.vy)*dt;if(p.distance>p.range)continue;
+ for(const p of s.projectiles){const fromX=p.x,fromY=p.y;advanceProjectile(p,{x:p.vx,y:p.vy},dt);p.distance+=Math.hypot(p.vx,p.vy)*dt;if(p.distance>p.range)continue;
   if(p.side==='sofia'){
    const eye=input.enemyWeakPoint;
-   const eyeY=eye?s.enemyY-eye.height:0;
+   const target=eye?weakPointTarget(s,eye):undefined;
    const eyeOpen=eye&&weakPointOpen(s,eye);
-   const hitEye=eyeOpen&&insideTarget(p,{x:s.enemyX,y:eyeY,rx:eye.halfWidth+p.radius,ry:eye.halfHeight+p.radius});
+   const hitEye=eyeOpen&&target&&sweptHit(fromX,fromY,p,target);
    const hitBody=insideTarget(p,{x:s.enemyX,y:s.enemyY-c.hitbox.height/2,rx:c.hitbox.width/2+p.radius,ry:c.hitbox.height/2+p.radius});
    if(hitEye||(!eye&&hitBody)){
-    if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}
+    if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage*(hitEye?2:1));s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}
     continue;
    }
    // An aimed shot may enter the eye opening before it reaches the center of the sprite.
-   if(hitBody&&(!eyeOpen||Math.abs(p.y+(s.enemyX-p.x)*(p.vx?p.vy/p.vx:0)-eyeY)>=eye.halfHeight+p.radius)){result.enemyBlocked=true;continue}
+   if(hitBody&&target){
+    const timeToEye=p.vx?(target.x-p.x)/p.vx:-1;
+    const onCourse=timeToEye>=0&&Math.abs(p.y+p.vy*timeToEye-target.y)<=target.ry+p.radius;
+    if(!eyeOpen||!onCourse){result.enemyBlocked=true;continue}
+   }
   }
   if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-heroHeight/2,rx:c.sofia.hitbox.width/2+p.radius,ry:heroHeight/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
  }

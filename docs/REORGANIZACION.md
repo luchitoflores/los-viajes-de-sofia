@@ -131,3 +131,5 @@ El Bestiario inicia con Sofía a la izquierda y el rival a la derecha. Las barra
 Los rivales del Bestiario tienen ataques propios. La Sombra persigue y golpea por contacto; el Velo lanza un abanico de tres orbes azules; la Piedra lanza orbes bajos dorados y alterna entre ojo cerrado y abierto. Solo un disparo al ojo abierto le quita vida. El brillo del ojo marca la ventana vulnerable.
 
 La práctica añade Golpe cercano (G) y un lanzador 2D para Sofía. El Velo abre su abanico hacia arriba para dejar espacio al agacharse. La Piedra conserva el ojo vulnerable y la puntería se corrige levemente si el disparo ya va hacia el ojo abierto.
+
+El Bestiario usa una plataforma de 192 px de alto cuya superficie coincide con el suelo de colisión, el punto de aparición y el de reintento. La colisión del ojo abierto de la Piedra recorre el trayecto del proyectil entre fotogramas. Un impacto válido muestra una chispa y quita dos puntos de vida.

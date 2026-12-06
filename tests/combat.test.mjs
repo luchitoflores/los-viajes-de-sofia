@@ -70,7 +70,13 @@ test('A practice weak point rejects hits to the closed eye and to the body, and 
  };
  assert.equal(hit(.1,491),3);
  assert.equal(hit(2,521),3);
- assert.equal(hit(2,491),2);
+ assert.equal(hit(2,491),1);
+ const fast=createCombat(c,true);
+ fast.time=2;
+ fast.projectiles.push({id:1,side:'sofia',x:c.x-30,y:491,vx:1800,vy:0,distance:0,radius:9,range:850,damage:1});
+ stepCombat(c,fast,hero,.04,{attack:false,enemyWeakPoint:eye},floor);
+ assert.equal(fast.enemyHp,1);
+ assert.equal(fast.projectiles.length,0);
 });
 
 test('A fan launches three projectiles while a low-only pattern stays on the floor lane',()=>{

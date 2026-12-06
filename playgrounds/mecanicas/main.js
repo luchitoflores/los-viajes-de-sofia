@@ -1,7 +1,7 @@
-import {weakPointOpen} from '../../src/gameplay/combat.ts';
+import {weakPointOpen,weakPointTarget} from '../../src/gameplay/combat.ts';
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
-import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,bestiaryCombat,practiceStart} from './bestiary.js';
+import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,bestiaryCombat,practiceStart,practiceFloor,practicePlatformHeight} from './bestiary.js';
 import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
 import {preloadVisuals,createTarget,shotPose,laboratoryProjectile} from './visuals.js';
@@ -80,6 +80,8 @@ class MechanicsPlayground extends Phaser.Scene {
     this.emitter=this.add.image(0,0,'lab-emitter').setDisplaySize(27,12).setDepth(12).setVisible(false);
     this.aimLine=this.add.graphics().setDepth(13);
     this.floor=this.add.rectangle(W/2,H-40,W,80,0x304254,.95).setDepth(1).setVisible(false);
+    this.practiceGround=this.add.tileSprite(0,practiceFloor,W,practicePlatformHeight,'bestiario-suelo')
+      .setOrigin(0).setDepth(1).setVisible(false);
     this.floorEdge=this.add.rectangle(W/2,H-80,W,5,0xc6c5b0,.95).setDepth(2).setVisible(false);
     this.grounded=true;this.verticalVelocity=0;this.wasJump=false;
     this.actor=createActor(390,H-80);this.held=attachHeldLamp(this,this.ship,()=>toolConfig.lamp,()=>lampState(toolProgress,toolConfig),()=>avatarKind!=='foot');
@@ -142,15 +144,23 @@ class MechanicsPlayground extends Phaser.Scene {
     if(this.background)this.background.destroy();
     if(this.shade)this.shade.destroy();
     const bestiaryMode=id==='bestiary';
-    if(bestiaryMode){
-      this.actor=createActor(practiceStart,H-80);
+    const wasOnPracticeGround=this.floorY===practiceFloor;
+    this.floorY=bestiaryMode?practiceFloor:H-80;
+    if(bestiaryMode||wasOnPracticeGround){
+      this.actor=createActor(bestiaryMode?practiceStart:390,this.floorY);
       this.ship.setPosition(this.actor.x,this.actor.y).setFlipX(false);
     }
     const bright=bestiaryMode&&$('bestiary-arena').value==='hiperuraneo';
     $('bestiary-controls').hidden=!bestiaryMode;
-    this.floor.setVisible(avatarKind==='foot'&&!bright);
-    this.floorEdge.setVisible(avatarKind==='foot'&&!bright);
+    this.floor.setVisible(avatarKind==='foot'&&!bestiaryMode);
+    this.practiceGround.setVisible(bestiaryMode);
+    this.floorEdge.setY(this.floorY+2.5).setVisible(avatarKind==='foot');
     this.background=this.add.image(W/2,H/2,bright?'bestiario-hiperuraneo':this.mode.background).setDisplaySize(W,H).setDepth(-40);
+    if(bestiaryMode){
+      // Alinea con la superficie dibujada de cada fondo antes de superponer los tiles.
+      const originalSurface=bright?461:412;
+      this.background.setOrigin(.5,0).setY(0).setDisplaySize(W,H*practiceFloor/originalSurface);
+    }
     this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,bright?0:id==='shadows'?.37:.2).setDepth(-39);
     const rival=$('bestiary-enemy').value;
     const rules=bestiaryMode?bestiaryCombat[rival]:null;
@@ -160,8 +170,8 @@ class MechanicsPlayground extends Phaser.Scene {
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
       hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
       shot:()=>this.muzzle(),practiceHud:bestiaryMode,enemyLanes:rules?.lanes,enemyWeakPoint:rules?.eye,meleeEffect:bestiaryMode?hero=>this.showStrike(hero):undefined,
-      projectileTexture:p=>bestiaryMode&&p.side==='sofia'?'bestiario-pulso':p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
-      push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
+      projectileTexture:p=>bestiaryMode&&p.side==='sofia'?'bestiario-pulso':p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>this.floorY,canMove:()=>true,
+      push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,this.floorY)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
        if(this.modeId==='ignorance'){
@@ -192,7 +202,8 @@ class MechanicsPlayground extends Phaser.Scene {
     if(this.modeId==='bestiary')pose.barrel=24;
     const eye=this.bestiaryEye,state=this.combat?.models.get('lab-piedra-estoico');
     if(!eye||!state||!weakPointOpen(state,eye))return pose;
-    const x=state.enemyX-pose.x,y=state.enemyY-eye.height-pose.y,distance=Math.hypot(x,y);
+    const target=weakPointTarget(state,eye);
+    const x=target.x-pose.x,y=target.y-pose.y,distance=Math.hypot(x,y);
     // Corrige solo la puntería que ya está cerca del ojo, para que se pueda usar con el pulgar.
     const nearEye=!this.aim||Math.abs(y-pose.dy/pose.dx*x)<=24;
     if(distance>0&&nearEye&&(x*pose.dx+y*pose.dy)/distance>.983){
@@ -291,7 +302,7 @@ class MechanicsPlayground extends Phaser.Scene {
         run:touch.run||!typing&&k.run.isDown,
         crouch:touch.crouch||!typing&&(k.crouch.isDown||k.down.isDown),
         jump:touch.jump||jumpRequested||!typing&&(k.up.isDown||k.w.isDown||this.modeId==='movement'&&k.fire.isDown)
-      },profile,dt,{minX:this.modeId==='bestiary'?65:170,maxX:this.modeId==='bestiary'?W-65:W-210,floorAt:()=>H-80});
+      },profile,dt,{minX:this.modeId==='bestiary'?65:170,maxX:this.modeId==='bestiary'?W-65:W-210,floorAt:()=>this.floorY});
       jumpRequested=false;
       this.ship.setPosition(this.actor.x,this.actor.y).setAngle(0)
         .setFlipX(this.aim&&Math.abs(this.aim.x)>.12?this.aim.x<0:this.actor.facing<0);

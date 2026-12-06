@@ -1,5 +1,5 @@
 import type Phaser from 'phaser';
-import {combatPreset,parseCombatEncounter,createCombat,stepCombat,weakPointOpen,nextShotLane,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes,type EnemyWeakPoint} from '../combat';
+import {combatPreset,parseCombatEncounter,createCombat,stepCombat,weakPointOpen,weakPointTarget,nextShotLane,type CombatEncounter,type CombatState,type CombatRecord,type CombatProjectile,type CombatHero,type EnemyShotLanes,type EnemyWeakPoint} from '../combat';
 import {meets} from '../conditions';
 import './combat.css';
 interface CombatHost {
@@ -74,7 +74,13 @@ export class PhaserCombat {
    const view=this.views.get(c.id);if(view?.active){
     if(this.host.enemyWeakPoint&&view.anims){
      view.anims.stop();view.setFrame(weakPointOpen(s,this.host.enemyWeakPoint)?1:0);
-     if(result.enemyBlocked){this.scene.tweens.killTweensOf(view);view.setAlpha(.65);this.scene.tweens.add({targets:view,alpha:1,duration:130})}
+     if(!result.victory&&result.enemyHit){
+      const target=weakPointTarget(s,this.host.enemyWeakPoint);
+      const spark=this.scene.add.star(target.x,target.y,4,4,14,0xffdf9c).setDepth(121);
+      this.scene.tweens.add({targets:spark,scale:1.5,alpha:0,duration:235,onComplete:()=>spark.destroy()});
+     }else if(!result.victory&&result.enemyBlocked){
+      this.scene.tweens.killTweensOf(view);view.setAlpha(.65);this.scene.tweens.add({targets:view,alpha:1,duration:130});
+     }
     }
     view.setPosition(s.enemyX,s.enemyY).setFlipX?.(this.host.hero().x<s.enemyX);if(s.status!=='defeated')view.setVisible(true);else if(!this.finishing.has(c.id))view.setVisible(this.host.editing());view.input&&(view.input.enabled=!paused);}
   }
@@ -102,7 +108,8 @@ export class PhaserCombat {
   if(active&&eye&&!paused){
    const state=this.models.get(active.id)!;
    if(weakPointOpen(state,eye)){
-    this.outline.lineStyle(1,0xffd795,.85).strokeEllipse(state.enemyX,state.enemyY-eye.height,26,13);
+    const target=weakPointTarget(state,eye);
+    this.outline.lineStyle(1,0xffd795,.85).strokeEllipse(target.x,target.y,target.rx*2,target.ry*2);
    }
   }
   this.hud.hidden=paused||!active;if(active){const s=this.models.get(active.id)!,text=`Vida: ${s.heroHp}/${active.sofia.hp} · ${active.name}: ${s.enemyHp}/${active.hp} · F / Pulso`;if(this.bars){
