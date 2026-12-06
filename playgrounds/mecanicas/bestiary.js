@@ -1,29 +1,38 @@
 import {combatPreset} from '../../src/gameplay/combat.ts';
 
+export const practiceLanes={high:105,low:43,minDistance:170};
+export const practiceStart=145;
+const practice={
+  ...combatPreset,
+  x:880, hp:16, triggerRadius:625,
+  checkpoint:{x:255,y:460},
+  sofia:{...combatPreset.sofia,hp:16,range:900,knockback:12}
+};
+
 export const bestiary = {
   sombra: {
-    ...combatPreset,
+    ...practice,
     id:'lab-sombra-platon', name:'Sombra de Platón', asset:'bestiario-sombra',
-    x:550, y:460, scale:1, behavior:'chase', speed:90,
-    zone:{min:230,max:760}, hitbox:{width:93,height:85}, triggerRadius:230,
-    checkpoint:{x:390,y:460}, victoryFlag:'lab-sombra-platon-won',
+    y:460, scale:1, behavior:'chase', speed:90,
+    zone:{min:145,max:880}, hitbox:{width:96,height:74},
+    victoryFlag:'lab-sombra-platon-won',
     attack:{...combatPreset.attack,type:'contact',interval:1.15}
   },
   velo: {
-    ...combatPreset,
+    ...practice,
     id:'lab-velo-escepticismo', name:'Velo del Escepticismo', asset:'bestiario-velo',
-    x:590, y:422, scale:1.02, grounded:false, behavior:'patrol', speed:55,
-    zone:{min:505,max:755}, hitbox:{width:79,height:96}, triggerRadius:240,
-    checkpoint:{x:390,y:460}, victoryFlag:'lab-velo-escepticismo-won',
-    attack:{...combatPreset.attack,interval:1.55,speed:212,radius:13}
+    y:426, scale:1.02, grounded:false, behavior:'patrol', speed:40,
+    zone:{min:795,max:880}, hitbox:{width:79,height:96},
+    victoryFlag:'lab-velo-escepticismo-won',
+    attack:{...combatPreset.attack,interval:2.15,speed:258,radius:13,range:900}
   },
   piedra: {
-    ...combatPreset,
+    ...practice,
     id:'lab-piedra-estoico', name:'Piedra del Estoico', asset:'bestiario-piedra',
-    x:590, y:460, scale:1.12, hp:5, behavior:'static', speed:0,
-    zone:{min:555,max:655}, hitbox:{width:84,height:109}, triggerRadius:245,
-    checkpoint:{x:390,y:460}, victoryFlag:'lab-piedra-estoico-won',
-    attack:{...combatPreset.attack,interval:2.45,speed:153,radius:19}
+    y:460, scale:1.12, hp:20, behavior:'static', speed:0,
+    zone:{min:850,max:900}, hitbox:{width:84,height:109},
+    victoryFlag:'lab-piedra-estoico-won',
+    attack:{...combatPreset.attack,interval:2.65,speed:208,radius:14,range:900}
   }
 };
 
@@ -33,6 +42,7 @@ export function preloadBestiary(scene) {
   for(const {asset} of Object.values(bestiary)){
     scene.load.spritesheet(asset,'./assets/'+asset+'.png',{frameWidth:160,frameHeight:160});
   }
+  for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }
 

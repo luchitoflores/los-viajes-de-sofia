@@ -1,6 +1,6 @@
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
-import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary} from './bestiary.js';
+import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary,practiceLanes,practiceStart} from './bestiary.js';
 import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
 import {preloadVisuals,createTarget,shotPose,laboratoryProjectile} from './visuals.js';
@@ -19,7 +19,7 @@ const W=960,H=540,$=id=>document.getElementById(id);
 const touch={up:false,down:false,left:false,right:false,fire:false,jump:false,run:false,crouch:false};
 const stick={x:0,y:0};let profile=structuredClone(explorationProfile);const toolConfig=structuredClone(equipmentPreset),toolProgress={flags:[toolConfig.lamp.flag]};
 const settings={...DEFAULT_SETTINGS};
-let activeScene=null,feedbackTimer=null,avatarKind='foot';
+let activeScene=null,feedbackTimer=null,avatarKind='foot',jumpRequested=false;
 const ASSETS={
   ship:'polis-ship.png',galaxy:'galaxy.jpg',cave:'plato-03_fuego_y_sombras.png',
   vase:'polis-vase.png',warden:'cave-warden.png'
@@ -137,6 +137,10 @@ class MechanicsPlayground extends Phaser.Scene {
     if(this.background)this.background.destroy();
     if(this.shade)this.shade.destroy();
     const bestiaryMode=id==='bestiary';
+    if(bestiaryMode){
+      this.actor=createActor(practiceStart,H-80);
+      this.ship.setPosition(this.actor.x,this.actor.y).setFlipX(false);
+    }
     const bright=bestiaryMode&&$('bestiary-arena').value==='hiperuraneo';
     $('bestiary-controls').hidden=!bestiaryMode;
     this.floor.setVisible(avatarKind==='foot'&&!bright);
@@ -146,9 +150,10 @@ class MechanicsPlayground extends Phaser.Scene {
     const encounters=bestiaryMode?[bestiary[$('bestiary-enemy').value]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
-      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
-      shot:()=>this.muzzle(),projectileTexture:p=>laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
-      push:dx=>{this.actor.x=clamp(this.actor.x+dx,170,W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{this.actor.x=clamp(x-100,170,W-210)},
+      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1,height:this.actor.motion==='crouch'?Math.min(86,this.actor.height):this.actor.height}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
+      shot:()=>this.muzzle(),enemyLanes:bestiaryMode?practiceLanes:undefined,
+      projectileTexture:p=>p.lane?'bestiario-orbe-'+p.lane:laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
+      push:dx=>{this.actor.x=clamp(this.actor.x+dx,bestiaryMode?65:170,bestiaryMode?W-65:W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{if(!bestiaryMode)this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
        if(this.modeId==='ignorance'){
@@ -164,6 +169,8 @@ class MechanicsPlayground extends Phaser.Scene {
       for(const slot of this.slots)this.spawnTarget(slot);
     }else this.slots=[];
     modeInfo(id);this.controlsVisibility();this.updateHud();
+    jumpRequested=false;
+    if(bestiaryMode)$('walk-hint').textContent='Acércate para iniciar. Esquiva el orbe azul agachándote (C o ↓) y el dorado saltando (↑ o W). Arrastra Pulso para apuntar.';
     $('learning-log').textContent=this.mode.instruction;
     $('feedback').classList.remove('show');clearTimeout(feedbackTimer);
   }
@@ -246,7 +253,8 @@ class MechanicsPlayground extends Phaser.Scene {
     if(!typing&&(ax||ay)&&this.modeId!=='movement')this.setAim(ax,ay);
     const direction=normalizedAxis(x,y);if(this.combatPaused){this.combat?.update(dt);return}
     if(avatarKind==='foot'){
-      stepActor(this.actor,{axis:x,run:!typing&&(k.run.isDown||touch.run),crouch:!typing&&(k.crouch.isDown||k.down.isDown||touch.crouch),jump:!typing&&(k.up.isDown||k.w.isDown||touch.jump||this.modeId==='movement'&&k.fire.isDown)},profile,dt,{minX:170,maxX:W-210,floorAt:()=>H-80});
+      stepActor(this.actor,{axis:x,run:!typing&&(k.run.isDown||touch.run),crouch:!typing&&(k.crouch.isDown||k.down.isDown||touch.crouch),jump:!typing&&(k.up.isDown||k.w.isDown||touch.jump||jumpRequested||this.modeId==='movement'&&k.fire.isDown)},profile,dt,{minX:this.modeId==='bestiary'?65:170,maxX:this.modeId==='bestiary'?W-65:W-210,floorAt:()=>H-80});
+      jumpRequested=false;
       this.ship.setPosition(this.actor.x,this.actor.y).setAngle(0)
         .setFlipX(this.aim&&Math.abs(this.aim.x)>.12?this.aim.x<0:this.actor.facing<0);
       animateActor(this.ship,this.actor.motion);
@@ -301,6 +309,7 @@ document.querySelectorAll('[data-dir]').forEach(button=>{
   if(name==='fire')return;
   button.addEventListener('pointerdown',e=>{
     e.preventDefault();touch[name]=true;button.classList.add('pressed');
+    if(name==='jump')jumpRequested=true;
     button.setPointerCapture?.(e.pointerId);
   });
   const stop=e=>{e.preventDefault();touch[name]=false;button.classList.remove('pressed')};
@@ -338,7 +347,7 @@ fireControl.addEventListener('keydown',event=>{
   if(event.key==='Enter'){event.preventDefault();activeScene?.fire()}
 });
 window.addEventListener('blur',()=>endAim());
-window.addEventListener('blur',()=>{for(const key of Object.keys(touch))touch[key]=false});
+window.addEventListener('blur',()=>{jumpRequested=false;for(const key of Object.keys(touch))touch[key]=false});
 $('speed').addEventListener('input',e=>{settings.speed=Number(e.target.value);profile.speed=settings.speed;$('speed-label').textContent=String(settings.speed)});
 $('cadence').addEventListener('input',e=>{settings.cadence=Number(e.target.value);$('cadence-label').textContent=String(settings.cadence)});
 $('reset').addEventListener('click',()=>activeScene?.setAvatar(avatarKind));
