@@ -1,5 +1,6 @@
 import {PhaserCombat} from '../../src/gameplay/phaser/combat';
 import combatExamples from '../../public/presets/combat-lab.json';
+import {bestiary,bestiaryAnimation,preloadBestiary,registerBestiary} from './bestiary.js';
 import {shadowEncounters,shadowAnimations,registerShadowAnimations,preloadShadows} from './ignorance.js';
 import {shotReady,advanceProjectile,insideTarget} from '../../src/gameplay/projectiles.ts';
 import {preloadVisuals,createTarget,shotPose,laboratoryProjectile} from './visuals.js';
@@ -45,12 +46,12 @@ function modeInfo(modeId){
 }
 class MechanicsPlayground extends Phaser.Scene {
   constructor(){super('MechanicsPlayground')}
-  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);preloadShadows(this);preloadVisuals(this);
+  preload(){preloadSofiaActions(this);preloadHeldLamp(this,toolConfig.lamp.asset);preloadShadows(this);preloadVisuals(this);preloadBestiary(this);
     for(const [key,file] of Object.entries(ASSETS))this.load.image(key,'./assets/'+file);
     for(let i=0;i<6;i++)this.load.image('sofia_'+i+'.png','./assets/sofia_'+i+'.png');
   }
   create(){
-    prepareSofia(this);prepareSofiaActions(this);registerShadowAnimations(this);
+    prepareSofia(this);prepareSofiaActions(this);registerShadowAnimations(this);registerBestiary(this);
     this.keys=this.input.keyboard.addKeys({
       left:Phaser.Input.Keyboard.KeyCodes.LEFT,right:Phaser.Input.Keyboard.KeyCodes.RIGHT,
       up:Phaser.Input.Keyboard.KeyCodes.UP,down:Phaser.Input.Keyboard.KeyCodes.DOWN,
@@ -83,6 +84,8 @@ class MechanicsPlayground extends Phaser.Scene {
     const requested=new URLSearchParams(location.search);
     const mode=requested.get('mode');
     this.modeId=Object.hasOwn(MODES,mode)?mode:'movement';
+    if(Object.hasOwn(bestiary,requested.get('enemy')))$('bestiary-enemy').value=requested.get('enemy');
+    if(requested.get('arena')==='hiperuraneo')$('bestiary-arena').value='hiperuraneo';
     const aimAtPointer=pointer=>{
       if(pointer.event.target!==this.game.canvas||this.modeId==='movement')return false;
       const pose=this.pose();
@@ -116,12 +119,12 @@ class MechanicsPlayground extends Phaser.Scene {
     document.querySelector('[data-dir=run]').hidden=false;document.querySelector('[data-dir=run]').disabled=!foot||!profile.run;
     document.querySelector('[data-dir=crouch]').hidden=false;document.querySelector('[data-dir=crouch]').disabled=!foot||!profile.crouch;
     document.getElementById('tool-light').hidden=!foot||!movement;
-    document.querySelector('[data-avatar=ship]').disabled=this.modeId==='ignorance'||this.modeId==='combat';
+    document.querySelector('[data-avatar=ship]').disabled=['ignorance','combat','bestiary'].includes(this.modeId);
     document.querySelector('.right-actions').classList.toggle('movement-controls',foot&&movement);
   }
   setMode(id){
     if(!MODES[id])return;
-    if((id==='ignorance'||id==='combat')&&avatarKind!=='foot'){this.modeId=id;this.setAvatar('foot');return}
+    if(['ignorance','combat','bestiary'].includes(id)&&avatarKind!=='foot'){this.modeId=id;this.setAvatar('foot');return}
     this.combat?.destroy();this.combat=null;this.combatPaused=false;this.modeId=id;this.mode=MODES[id];this.sequence=makeSequence(id);
     if(id==='fallacies'||id==='badFaith'){
       const firstAlternative=this.sequence.findIndex(target=>!target.valid);
@@ -133,19 +136,25 @@ class MechanicsPlayground extends Phaser.Scene {
     this.targets=[];this.bullets=[];
     if(this.background)this.background.destroy();
     if(this.shade)this.shade.destroy();
-    this.background=this.add.image(W/2,H/2,this.mode.background).setDisplaySize(W,H).setDepth(-40);
-    this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,id==='shadows'?.37:.2).setDepth(-39);
-    const encounters=id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
+    const bestiaryMode=id==='bestiary';
+    const bright=bestiaryMode&&$('bestiary-arena').value==='hiperuraneo';
+    $('bestiary-controls').hidden=!bestiaryMode;
+    this.floor.setVisible(avatarKind==='foot'&&!bright);
+    this.floorEdge.setVisible(avatarKind==='foot'&&!bright);
+    this.background=this.add.image(W/2,H/2,bright?'bestiario-hiperuraneo':this.mode.background).setDisplaySize(W,H).setDepth(-40);
+    this.shade=this.add.rectangle(W/2,H/2,W,H,0x0a1130,bright?0:id==='shadows'?.37:.2).setDepth(-39);
+    const encounters=bestiaryMode?[bestiary[$('bestiary-enemy').value]]:id==='ignorance'?shadowEncounters:id==='combat'?combatExamples:null;
     if(encounters){
      const flags=[],records={};this.combat=new PhaserCombat(this,encounters,{
-      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>shadowAnimations[id],
+      hero:()=>({x:this.ship.x,y:this.ship.y,facing:this.ship.flipX?-1:1}),flags:()=>flags,record:id=>records[id],asset:id=>id,enemyAnimation:id=>bestiaryMode?bestiaryAnimation(id):shadowAnimations[id],
       shot:()=>this.muzzle(),projectileTexture:p=>laboratoryProjectile[p.side],blocked:()=>this.combatPaused,editing:()=>false,floorAt:()=>H-80,canMove:()=>true,
       push:dx=>{this.actor.x=clamp(this.actor.x+dx,170,W-210)},checkpoint:x=>{this.actor=createActor(x,H-80)},approach:x=>{this.actor.x=clamp(x-100,170,W-210)},
       begin:(id,ready)=>{records[id]={state:'active',attempts:0};ready()},victory:id=>{records[id]={state:'defeated',attempts:records[id]?.attempts??0};flags.push(encounters.find(c=>c.id===id).victoryFlag);
        const log=$('learning-log');
        if(this.modeId==='ignorance'){
         log.textContent=flags.length===encounters.length?'La luz vuelve al laboratorio. Las dos sombras se han disipado.':'La Rastreadora se disipó. Camina hacia la derecha para encontrar a la Veladora.';
-       }else log.textContent='Enemigo vencido. Camina hacia la derecha para probar el siguiente aspecto.'},
+       }else if(bestiaryMode)log.textContent=encounters[0].name+' · encuentro superado. Elige otro rival o reinicia la prueba.';
+       else log.textContent='Enemigo vencido. Camina hacia la derecha para probar el siguiente aspecto.'},
       defeat:(id,retry)=>{this.combatPaused=true;const b=document.createElement('button');b.textContent='Reintentar encuentro';b.id='lab-combat-retry';$('learning-log').replaceChildren(b);b.onclick=()=>{records[id]={state:'active',attempts:(records[id]?.attempts??0)+1};this.combatPaused=false;retry();b.remove()}}
      });
     }
@@ -283,6 +292,9 @@ new Phaser.Game({
   scene:[MechanicsPlayground]
 });
 document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>activeScene?.setMode(b.dataset.mode)));
+for(const control of ['bestiary-enemy','bestiary-arena'])$(control).addEventListener('change',()=>{
+  if(activeScene?.modeId==='bestiary')activeScene.setAvatar('foot');
+});
 document.querySelectorAll('[data-avatar]').forEach(b=>b.addEventListener('click',()=>activeScene?.setAvatar(b.dataset.avatar)));
 document.querySelectorAll('[data-dir]').forEach(button=>{
   const name=button.dataset.dir;

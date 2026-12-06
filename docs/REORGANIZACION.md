@@ -121,3 +121,7 @@ En `playground.html?mode=ignorance` se prueban dos sombras originales con animac
 ### Pruebas visuales de lógica, Sartre y Platón
 
 En Mecánicas, la lógica se prueba con soportes quebrados y estructuras reforzadas; Sartre, con máscaras atadas y puertas abiertas. Las siluetas de Platón son cuatro PNG transparentes que revelan su figura al iluminarlas. Los objetivos ocupan posiciones separadas y se reponen después de mostrar el resultado. Se apunta hacia cualquier ángulo al arrastrar el botón Pulso, al tocar el escenario o con I/J/K/L. F y Espacio disparan. El pulso de Sofía sale del emisor de su mano y el de la nave, de su proa. La representación material de los proyectiles se aplica al laboratorio, incluido el combate.
+
+### Bestiario 2D en el laboratorio
+
+La prueba `playground.html?mode=bestiary` incluye la Sombra de Platón, el Velo del Escepticismo y la Piedra del Estoico. Sus hojas PNG transparentes tienen seis fotogramas de 160 × 160. Se puede elegir rival y probar los mismos sprites y reglas de combate en la caverna o en un fondo de prueba iluminado inspirado en el Hiperuráneo. El escenario se cambia en el laboratorio, sin aplicar cambios a un mundo narrativo.
