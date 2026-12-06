@@ -1,6 +1,14 @@
 import {combatPreset} from '../../src/gameplay/combat.ts';
 
-export const practiceLanes={high:105,low:43,minDistance:170};
+export const bestiaryCombat={
+  sombra:{hint:'La Sombra persigue y golpea de cerca. Salta para esquivarla.'},
+  velo:{lanes:{high:108,low:43,minDistance:170,pattern:['high'],fan:.17},hint:'El Velo abre un abanico de tres orbes azules. Agáchate o cambia de posición antes de que lleguen.'},
+  piedra:{
+    lanes:{high:105,low:39,minDistance:170,pattern:['low']},
+    eye:{height:69,halfWidth:15,halfHeight:8,cycle:4.8,closedFor:1.7},
+    hint:'Salta el orbe dorado. Cuando la Piedra abra el ojo, apunta al centro del ojo y dispara.'
+  }
+};
 export const practiceStart=145;
 const practice={
   ...combatPreset,
