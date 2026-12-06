@@ -271,3 +271,34 @@ Dirección propuesta en conversación: crear primero un banco de pruebas aislado
 - **Simulador/validador:** probar nodo y rama aislados, modificar flags temporales, historial, reinicio, móvil/escritorio; detectar destinos ausentes, IDs duplicados, variables no definidas, referencias, caminos sin salida y condiciones incompatibles. No confundir advertencia estática con prueba exhaustiva de alcanzabilidad.
 - **Datos y compatibilidad:** separar lógica, textos/idiomas, estilos y adaptadores. JSON común y adaptador Yarn cuando sea necesario; conservar los recursos Yarn reales de GDevelop y la exportación Phaser `sofia-dialogues`. Yarn no es YAML. Validar ida/vuelta sin perder ramas, condiciones, efectos ni IDs.
 - **Secuencia de desarrollo propuesta:** runtime lineal/ramificado → editor → simulador → swipe/feedback → condiciones/acciones → estilos → importación/exportación → minijuegos → escenas/misiones → localización/audio. La integración Tiled se desarrolla separadamente; no reescribir mundos completos para probar una conversación.
+
+
+## Integración prioritaria para cerrar la caverna — 6-dic-2026
+
+Dirección aprobada: [Diseño general](DISENO-GENERAL.md). No desarrollar otro framework desde cero. La revisión de main (base de código f06dda11e59d2ed4644c18e5046bfe54707e1e65) confirma:
+
+| Componente | Evidencia | Decisión |
+|---|---|---|
+| Diálogos Phaser | `src/worlds/schema.ts`, `src/engine/content-player.ts`, `src/worlds/dialogues.ts` | Conservar nodos, opciones, entradas condicionales, recompensas, feedback, guardado y editor. |
+| Actividades Phaser | `ContentPlayer.activity`, `Activity` y acción `activity` del esquema | Ya ejecuta question, pairs, classify y decisions; usar el punto de invocación existente. |
+| [Framework de preguntas](https://github.com/luchitoflores/framework-preguntas) | README: catálogo pedagógico por Bloom; package.json no localizado en main | Referencia curricular; no asumir que todos los modos están programados. |
+| [Actividades interactivas / Pizarrón](https://github.com/luchitoflores/actividades-interactivas) | `src/data/types.js` registra 25 modos; `src/pages/Play.jsx` monta GameComp con act y no expone callback de resultado al anfitrión en esa vista | Reutilizar componentes y esquemas mediante adaptador; no abrir la aplicación entera con su editor dentro de la aventura. Auditar componentes concretos, licencias y eventos de finalización. |
+| Nuevo framework swipe | El autor informa que lo subió; búsqueda de código y ramas de Sofía no permite localizar su implementación | Solicitar archivo/enlace exacto si no aparece; analizar antes de integrar. No confundir propuesta documentada con código nuevo. |
+
+### Modalidades de conversación
+
+1. Narrativa breve (existente): introducir el problema sin anticipar toda la teoría.
+2. Exploratoria (ramas existentes): preguntas opcionales, curiosidad y descubrimientos.
+3. Socrática, inspirada en Socrates Jones: afirmaciones examinables; acciones «¿Qué quieres decir?», «¿En qué te fundamentas?», «¿Qué relación tiene?» y «Tengo una objeción». Registrar ideas/evidencias por ID y permitir presentarlas contra afirmaciones concretas. El acierto depende de la pertinencia, no de acumular una cantidad de ideas. Respuesta errónea orienta y permite reintentar; no exigir que todas las conversaciones sean debates.
+4. Comprensión: opciones con feedback específico, reutilizando preguntas y ramas.
+5. Evidencias: seleccionar un concepto u objeto descubierto, con condiciones y resultado verificable.
+6. Dilema: elección y justificación; consecuencias narrativas sin calificar una postura legítima como error. Swipe como presentación opcional de dos alternativas, con botones/teclado equivalentes y confirmación accesible.
+
+### Contrato propuesto, pendiente de validar
+
+- Un único estado de misión y progreso. Adaptador de diálogo o actividad recibe ID estable, contenido, contexto y estado necesario; informa resultado y evidencias. El anfitrión valida y aplica efectos tipados, pausa exploración y restaura controles al cerrar. No permitir que una actividad externa escriba partidas o flags directamente.
+- Resultado de actividad: estado completada/cancelada, evidencia de aciertos o elementos completados, intentos y, si procede, elección/justificación. El umbral pedagógico pertenece a la definición de la actividad, no a una recompensa visual. Recompensa una vez, reintento sin duplicar monedas, persistencia y retorno al mismo punto.
+- Para la primera integración elegir pocos componentes de Pizarrón (emparejar, clasificación, ordenar y cuestionario), aprovechar los equivalentes nativos donde ya sirvan y añadir solo lo que falte. Inspeccionar los callbacks de final de partida y compatibilidad con imágenes; conservar autoría por datos. Evitar duplicar actividades o introducir una dependencia de Firebase para jugar.
+- Primero validar en entorno de prueba; luego enlazar un diálogo y una actividad reales de la caverna mediante IDs y comprobar el flujo completo. No cambiar motores, geometría, guardados ni el proyecto Cloud por esta decisión documental.
+
+Referencias de diseño: [Making a Debate Game](https://www.gamedeveloper.com/design/making-a-debate-game-the-design-challenges-of-socrates-jones) y [Education and Hobbyist Game Design](https://www.gamedeveloper.com/design/socrates-jones-education-and-hobbyist-game-design). Inspiración, no copia de implementación, guion o arte.
