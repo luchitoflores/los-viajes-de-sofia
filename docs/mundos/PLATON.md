@@ -62,3 +62,32 @@ Se utiliza el recorrido de `propuesta-platon-parallax.json`, no la composición 
 El primer recinto contiene la linterna; encenderla permite continuar directamente a B. Se retira del recorrido la antigua obligación de volver a Platón para pedir permiso. Se conservan llave, rescate y los dos ascensos de la experiencia narrativa. Los pasos laterales son bidireccionales; los portales siguen siendo interacciones explícitas.
 
 La variante anterior está respaldada en `art-source/variantes/platon-rampas-2026-12-02/`: JSON y cinco PNG. No es un mapa Tiled. El respaldo no introduce otro planeta canónico y sus recursos públicos permanecen. Los nuevos TMJ están en `public/maps/plato/`.
+
+
+## Cierre narrativo y pedagógico — dirección 6-dic-2026
+
+Esta actualización desarrolla el diseño general acordado y complementa, no reemplaza, el guion rector. Prevalece la corrección de linterna dentro de A, sin regreso temprano a Platón. Mantener llave, rescate, regreso obligatorio y segundo ascenso, con ambas decisiones del prisionero. Referencia filosófica: República VII, 514a–521b; distinguir la ficción añadida de la alegoría original. No confundir objetos sensibles vistos detrás del muro con Ideas.
+
+**Diagnóstico de contenido:** el JSON de Platón en main revisado tiene 20 conversaciones nominales (incluidas variantes antiguas de linterna), 9 misiones, 6 interiores (5 de caverna más ágora), registros activities y concepts vacíos. Esto no prueba ausencia de toda actividad en otros motores o archivos; sí indica que faltan contenidos conectados en este JSON. El intérprete Phaser ya tiene question/pairs/classify/decisions. El repositorio de Actividades Interactivas contiene componentes React: QuizGame, MatchGame, GroupsGame y SortGame revisados; gestionan estado local y no reciben callback de resultado externo. MatchGame limita a 8 parejas y admite imagen en la izquierda, no en ambos lados en su versión inspeccionada; SortGame trabaja con texto. Ampliar solo lo necesario para las actividades visuales, sin duplicar sus motores.
+
+| Momento | Ritmo de juego y diálogo | Actividad/evidencia a conectar |
+|---|---|---|
+| A: entrada | Caída, caminar a oscuras, recoger y encender linterna, monedas y saltos; pregunta breve: ¿algo deja de existir si no lo vemos? | Existencia y percepción; continuar directo a B. |
+| B: prisioneros | Explorar y conversar; «Las sombras son todo lo real porque siempre las vemos». Preguntar qué significa, qué fundamento tiene, cuestionar la conclusión sin revelar aún C. | Reconocer siluetas; registrar perspectiva limitada como pista, no resolución anticipada. |
+| C: fuego | Descubrir figuras y fuego; conservar el encuentro genérico con el encapuchado y la llave; alternar movimiento, breve conversación y observación. | Emparejar objetos con sombras (caballo, figura humana y vasija existentes; árbol opcional si se incorpora); distinguir representación y realidad. |
+| B: liberación | Regresar, mostrar evidencia pertinente, escuchar y obtener consentimiento; abrir cadenas con llave según flujo vigente. | Objeción fundada, no mero conteo de pistas. |
+| D: primer ascenso | Tres tramos de luz creciente, obstáculos accesibles y diálogos cortos. El prisionero teme abandonar sus creencias. | Clasificar opinión/conocimiento fundamentado y reconocer educación como transformación; puertas mediante evidencias de aprendizaje donde encaje, no exámenes repetitivos. |
+| E: primer exterior | Descubrimiento gradual de reflejos, objetos y sol; breve diálogo sobre Bien y conocimiento. | Reconocer el sentido simbólico sin habilitar salida definitiva. |
+| E-D-B: regreso | Recorrer de vuelta, escuchar rechazo. «Ahora ves peor nuestras sombras; salir fue un error». Presentar la idea de adaptación a oscuridad y distinguir dificultad perceptiva de invalidez del conocimiento. | Debate con evidencias; elegir quedarse a ayudar o acompañar, ambas opciones legítimas. |
+| D-E: segundo ascenso y cierre | Mantener continuidad, rescate y llave según misiones actuales; Platón sintetiza la experiencia. | Ordenar sucesos; emparejar símbolos/significados; aplicar a una situación actual de desinformación; reflexión abierta «¿Qué cavernas existen hoy?». Desbloquear folio y portal solo tras pruebas obligatorias. |
+
+### Monedas especiales de PLATÓN (propuesta de distribución)
+- A: P; B: L; C: A; D: T y Ó; E: N. Distribución editable, no coordenadas definitivas. Usar rutas seguras con algunos desvíos de exploración y permitir recuperación al volver.
+- La colección tiene HUD de seis casillas, identidad y persistencia separadas de las monedas comunes. Completarla concede insignia o bonus; no sustituye las evidencias ERCA ni bloquea portal pedagógico. Conservar las 21 monedas comunes existentes en los mapas.
+- Registrar cada moneda por ID y posición, no por carácter únicamente (permite letras repetidas en otros filósofos). Probar revisita, reanudación y recogida fuera de orden sin recompensas duplicadas.
+
+### Criterios de cierre
+1. Revisar diálogos existentes antes de reescribir: reutilizar IDs y ramificaciones. Intercalar intervenciones de 1–3 frases con exploración; evitar penalizar reflexión abierta.
+2. Integrar primero un desafío de comprensión, uno de emparejar/ordenar y una objeción con evidencia usando los frameworks existentes; ampliar solo las modalidades que falten. Ver [arquitectura](../ARQUITECTURA-AUTORIA-DIALOGOS-MISIONES-I18N.md).
+3. Probar desde caída hasta cierre, ambas decisiones del prisionero, regreso y segundo ascenso, reintentos, guardado/carga, recuperación de letras, recompensas únicas, controles móvil/escritorio y no bypass de portal. Mantener separación entre autoría GDevelop y runtime Phaser.
+4. Estos cambios son especificaciones documentales: no se han cambiado mapas, escenas, código ejecutable, diálogos JSON ni guardados, ni se ha probado la integración swipe.
