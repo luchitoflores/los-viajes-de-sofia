@@ -10,10 +10,12 @@ export const bestiaryCombat={
   }
 };
 export const practiceStart=145;
+export const practicePlatformHeight=192;
+export const practiceFloor=540-practicePlatformHeight;
 const practice={
   ...combatPreset,
   x:880, hp:16, triggerRadius:625,
-  checkpoint:{x:255,y:460},
+  checkpoint:{x:255,y:practiceFloor},
   sofia:{...combatPreset.sofia,hp:16,range:900,knockback:12}
 };
 
@@ -21,7 +23,7 @@ export const bestiary = {
   sombra: {
     ...practice,
     id:'lab-sombra-platon', name:'Sombra de Platón', asset:'bestiario-sombra',
-    y:460, scale:1, behavior:'chase', speed:90,
+    y:practiceFloor, scale:1, behavior:'chase', speed:90,
     zone:{min:145,max:880}, hitbox:{width:96,height:74},
     victoryFlag:'lab-sombra-platon-won',
     attack:{...combatPreset.attack,type:'contact',interval:1.15}
@@ -29,7 +31,7 @@ export const bestiary = {
   velo: {
     ...practice,
     id:'lab-velo-escepticismo', name:'Velo del Escepticismo', asset:'bestiario-velo',
-    y:446, scale:1.02, grounded:false, behavior:'patrol', speed:40,
+    y:practiceFloor-14, scale:1.02, grounded:false, behavior:'patrol', speed:40,
     zone:{min:795,max:880}, hitbox:{width:79,height:96},
     victoryFlag:'lab-velo-escepticismo-won',
     attack:{...combatPreset.attack,interval:2.15,speed:258,radius:13,range:900}
@@ -37,7 +39,7 @@ export const bestiary = {
   piedra: {
     ...practice,
     id:'lab-piedra-estoico', name:'Piedra del Estoico', asset:'bestiario-piedra',
-    y:460, scale:1.12, hp:20, behavior:'static', speed:0,
+    y:practiceFloor, scale:1.12, hp:20, behavior:'static', speed:0,
     zone:{min:850,max:900}, hitbox:{width:84,height:109},
     victoryFlag:'lab-piedra-estoico-won',
     attack:{...combatPreset.attack,interval:2.65,speed:208,radius:14,range:900}
@@ -52,6 +54,7 @@ export function preloadBestiary(scene) {
   }
   for(const lane of ['high','low'])scene.load.image('bestiario-orbe-'+lane,'./assets/bestiario-orbe-'+lane+'.png');
   for(const name of ['pulso','lanzador','corte'])scene.load.image('bestiario-'+name,'./assets/bestiario-'+name+'.png');
+  scene.load.image('bestiario-suelo','./lab/gdevelop/assets/plantilla-suelo.png');
   scene.load.image('bestiario-hiperuraneo','./assets/bestiario-hiperuraneo.png');
 }
 
