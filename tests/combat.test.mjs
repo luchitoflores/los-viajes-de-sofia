@@ -135,3 +135,24 @@ test('A three-shot burst uses its short gap before returning to the normal coold
  assert.deepEqual(launches.map(shot=>shot.lane),['high','high','low']);
  for(let i=1;i<launches.length;i++)assert.ok(Math.abs(launches[i].time-launches[i-1].time-.32)<.021);
 });
+
+test('The Chained Shadow blocks frontal fire, winds up its heavy hit and projects one pulse',()=>{
+ const c=config(),hero={x:390,y:560,facing:1},s=createCombat(c,true);
+ c.attack.type='contact';
+ const step=()=>stepCombat(c,s,hero,.02,{attack:false,chainedShadow:true},floor);
+ // The heavy hit connects only at its impact frame.
+ s.patrol=-1;
+ s.time=6.15;
+ step();
+ assert.equal(s.heroHp,3);
+ s.time=6.17;
+ step();
+ assert.equal(s.heroHp,1);
+ s.time=7.01;
+ s.projectiles.push({id:1,side:'sofia',x:s.enemyX-20,y:500,vx:500,vy:0,distance:0,radius:9,range:90,damage:1});
+ for(let i=0;i<4;i++)step();
+ assert.equal(s.enemyHp,3);
+ s.time=10.55;
+ for(let i=0;i<12;i++)step();
+ assert.equal(s.enemyShots,1);
+});

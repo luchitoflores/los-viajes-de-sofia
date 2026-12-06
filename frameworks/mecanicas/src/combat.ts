@@ -1,3 +1,4 @@
+import {chainedShadowPhase} from './chained-shadow.ts';
 import {shotReady,advanceProjectile,insideTarget} from './projectiles.ts';
 import type {Conditions} from './conditions.ts';
 export interface CombatRecord {state:'inactive'|'active'|'defeated';attempts:number}
@@ -53,23 +54,27 @@ export function nextShotLane(state:CombatState,lanes:EnemyShotLanes):'high'|'low
  const pattern=lanes.pattern??['high','low'];
  return pattern[state.enemyShots%pattern.length];
 }
-export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes;enemyWeakPoint?:EnemyWeakPoint;melee?:boolean},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
+export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta:number,input:{attack:boolean;paused?:boolean;shot?:{x:number;y:number;dx:number;dy:number};enemyLanes?:EnemyShotLanes;enemyWeakPoint?:EnemyWeakPoint;melee?:boolean;chainedShadow?:boolean},ground:{floorAt:(x:number)=>number;canMove?:(from:number,to:number)=>boolean}){
  const result={heroPush:0,heroHit:false,enemyHit:false,enemyBlocked:false,meleeSwing:false,victory:false,defeat:false};
  if(input.paused||s.status!=='active')return result;
  const dt=Math.max(0,Math.min(.04,delta));s.time+=dt;
+ const chain=input.chainedShadow?chainedShadowPhase(s.time):undefined;
  let direction=c.behavior==='patrol'?s.patrol:c.behavior==='chase'&&Math.abs(hero.x-s.enemyX)>60?Math.sign(hero.x-s.enemyX):0;
  if(c.behavior==='patrol'&&(s.enemyX>=c.zone.max||s.enemyX<=c.zone.min)){s.patrol=s.enemyX>=c.zone.max?-1:1;direction=s.patrol}
- const next=Math.max(c.zone.min,Math.min(c.zone.max,s.enemyX+direction*c.speed*dt));if(!ground.canMove||ground.canMove(s.enemyX,next))s.enemyX=next;if(c.grounded)s.enemyY=ground.floorAt(s.enemyX);
+ const next=Math.max(c.zone.min,Math.min(c.zone.max,s.enemyX+direction*c.speed*(chain?.speed??1)*dt));if(!ground.canMove||ground.canMove(s.enemyX,next))s.enemyX=next;if(c.grounded)s.enemyY=ground.floorAt(s.enemyX);
  const add=(side:'sofia'|'enemy',x:number,y:number,vx:number,vy:number,radius:number,range:number,damage:number,lane?:CombatProjectile['lane'])=>s.projectiles.push({id:++s.serial,side,x,y,vx,vy,radius,range,damage,distance:0,...(lane&&{lane})});
  if(input.attack&&shotReady(s.time,s.lastShot,c.sofia.interval)){s.lastShot=s.time;const shot=input.shot??{x:hero.x+hero.facing*28,y:hero.y-c.sofia.hitbox.height/2,dx:hero.facing,dy:0};add('sofia',shot.x,shot.y,shot.dx*c.sofia.speed,shot.dy*c.sofia.speed,9,c.sofia.range,c.sofia.damage)}
  const distanceX=Math.abs(hero.x-s.enemyX),heroHeight=hero.height??c.sofia.hitbox.height;
  const lanes=input.enemyLanes;
+ if(chain&&chain.impact===undefined)s.patrol=hero.x<s.enemyX?-1:1;
+ const chainImmune=chain?.row===10||chain?.row===6&&(hero.x-s.enemyX)*s.patrol>=0;
+ const enemyProtection=chain?.speed ? .26 : .12;
  if(input.melee&&shotReady(s.time,s.lastMelee,.45)){
   s.lastMelee=s.time;result.meleeSwing=true;
   const inFront=(s.enemyX-hero.x)*hero.facing>=0;
   const overlaps=hero.y>s.enemyY-c.hitbox.height&&hero.y-heroHeight<s.enemyY;
-  if(!input.enemyWeakPoint&&inFront&&distanceX<=110&&overlaps&&s.time>=s.enemyProtectedUntil){
-   s.enemyHp=Math.max(0,s.enemyHp-2);s.enemyProtectedUntil=s.time+.12;result.enemyHit=true;
+  if(!input.enemyWeakPoint&&!chainImmune&&inFront&&distanceX<=110&&overlaps&&s.time>=s.enemyProtectedUntil){
+   s.enemyHp=Math.max(0,s.enemyHp-2);s.enemyProtectedUntil=s.time+enemyProtection;result.enemyHit=true;
   }
  }
  if(c.attack.type==='projectile'&&distanceX<=c.attack.range&&distanceX>=(lanes?.minDistance??0)&&shotReady(s.time,s.lastEnemyShot,enemyShotInterval(c,s,lanes))){
@@ -90,6 +95,15 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
   s.enemyShots++;
  }
  const damageHero=(damage:number,from:number)=>{if(s.time<s.invulnerableUntil)return;s.heroHp=Math.max(0,s.heroHp-damage);s.invulnerableUntil=s.time+c.sofia.invulnerability;result.heroHit=true;result.heroPush=(hero.x<from?-1:1)*c.sofia.knockback};
+ if(chain&&chain.impact!==undefined&&chain.elapsed>=chain.impact&&chain.elapsed-dt<chain.impact){
+  if(chain.row===11){
+   const y=s.enemyY-73;
+   add('enemy',s.enemyX+s.patrol*40,y,s.patrol*280,0,19,820,c.attack.damage);
+   s.enemyShots++;
+  }else if(chain.reach!==undefined&&distanceX<=chain.reach&&(hero.x-s.enemyX)*s.patrol>=0&&hero.y>s.enemyY-(chain.height??72)&&hero.y-heroHeight<s.enemyY){
+   damageHero(chain.row===5?2:c.attack.damage,s.enemyX);
+  }
+ }
  const kept:CombatProjectile[]=[];
  for(const p of s.projectiles){const fromX=p.x,fromY=p.y;advanceProjectile(p,{x:p.vx,y:p.vy},dt);p.distance+=Math.hypot(p.vx,p.vy)*dt;if(p.distance>p.range)continue;
   if(p.side==='sofia'){
@@ -98,8 +112,9 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
    const eyeOpen=eye&&weakPointOpen(s,eye);
    const hitEye=eyeOpen&&target&&sweptHit(fromX,fromY,p,target);
    const hitBody=insideTarget(p,{x:s.enemyX,y:s.enemyY-c.hitbox.height/2,rx:c.hitbox.width/2+p.radius,ry:c.hitbox.height/2+p.radius});
+   if(hitBody&&chainImmune){result.enemyBlocked=true;continue}
    if(hitEye||(!eye&&hitBody)){
-    if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage*(hitEye?2:1));s.enemyProtectedUntil=s.time+.12;result.enemyHit=true}
+    if(s.time>=s.enemyProtectedUntil){s.enemyHp=Math.max(0,s.enemyHp-p.damage*(hitEye?2:1));s.enemyProtectedUntil=s.time+enemyProtection;result.enemyHit=true}
     continue;
    }
    // An aimed shot may enter the eye opening before it reaches the center of the sprite.
@@ -112,7 +127,7 @@ export function stepCombat(c:CombatEncounter,s:CombatState,hero:CombatHero,delta
   if(p.side==='enemy'&&insideTarget(p,{x:hero.x,y:hero.y-heroHeight/2,rx:c.sofia.hitbox.width/2+p.radius,ry:heroHeight/2+p.radius})){damageHero(p.damage,p.x-p.vx*.01);continue}kept.push(p);
  }
  s.projectiles=kept;
- if(c.attack.type==='contact'&&Math.abs(hero.x-s.enemyX)<(c.hitbox.width+c.sofia.hitbox.width)/2&&(hero.height===undefined?Math.abs(hero.y-s.enemyY)<80:hero.y>s.enemyY-c.hitbox.height&&hero.y-heroHeight<s.enemyY)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){s.lastEnemyShot=s.time;damageHero(c.attack.damage,s.enemyX)}
+ if(!chain&&c.attack.type==='contact'&&Math.abs(hero.x-s.enemyX)<(c.hitbox.width+c.sofia.hitbox.width)/2&&(hero.height===undefined?Math.abs(hero.y-s.enemyY)<80:hero.y>s.enemyY-c.hitbox.height&&hero.y-heroHeight<s.enemyY)&&shotReady(s.time,s.lastEnemyShot,c.attack.interval)){s.lastEnemyShot=s.time;damageHero(c.attack.damage,s.enemyX)}
  if(s.enemyHp<=0){s.status='defeated';s.projectiles=[];result.victory=true}else if(s.heroHp<=0){s.status='retry';s.projectiles=[];result.defeat=true}
  return result;
 }
