@@ -21,7 +21,7 @@ export const bestiary = {
   velo: {
     ...practice,
     id:'lab-velo-escepticismo', name:'Velo del Escepticismo', asset:'bestiario-velo',
-    y:426, scale:1.02, grounded:false, behavior:'patrol', speed:40,
+    y:446, scale:1.02, grounded:false, behavior:'patrol', speed:40,
     zone:{min:795,max:880}, hitbox:{width:79,height:96},
     victoryFlag:'lab-velo-escepticismo-won',
     attack:{...combatPreset.attack,interval:2.15,speed:258,radius:13,range:900}

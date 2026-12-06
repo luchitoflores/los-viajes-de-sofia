@@ -13,3 +13,7 @@
 .combat-bar progress::-webkit-progress-value{background:#49cf98}
 .combat-bar.enemy progress{accent-color:#e86a79}
 .combat-bar.enemy progress::-webkit-progress-value{background:#e86a79}
+
+#arena .combat-hud.combat-bars{align-items:end}
+.combat-bar{min-width:0}
+.combat-bar span{overflow-wrap:anywhere}
