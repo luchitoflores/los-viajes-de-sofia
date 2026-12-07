@@ -81,3 +81,9 @@ El autor ha probado en otra implementación de Sofía una mecánica que le gusta
 ### Corrección del autor — Locke, no Hume (7-dic-2026)
 
 La mecánica observada en la otra implementación pertenece al planeta de John Locke. Son específicamente los sprites/tiles del terreno jugable por los que camina Sofía los que adquieren color al contacto, no una franja de todo el escenario ni necesariamente sus fondos. Adoptar como identidad principal del mundo de Locke (tabula rasa, sensación y reflexión). Propuesta: cada tile transitable empieza desaturado y recupera su textura original cuando Sofía lo pisa; conservar el color al revisitarlo y mantener colisiones intactas. No exigir colorear todos los tiles para aprobar. El efecto representa la adquisición de ideas por experiencia, no la creación del mundo externo. Mantener para Hume una identidad diferenciada basada en impresiones, ideas, asociación, hábito y causalidad. Las variantes anteriores son propuestas, no funcionalidades implementadas.
+
+
+
+### Precisión visual del autor — Locke: activación cromática tipo piano
+
+La referencia observada no consiste en desaturar texturas ni recuperar sus colores originales. Cada bloque del terreno jugable cambia a un color nuevo al pisarlo Sofía, como las teclas o notas iluminadas de un videojuego musical. Esta precisión sustituye las propuestas previas de desaturación/revelado. Propuesta de implementación: paleta multicolor configurable por tile, transición luminosa al contacto, estado de activación independiente de la textura y de la colisión. Conservar las texturas y fondos existentes; no aplicar filtro global. La persistencia al volver es una propuesta de diseño, no una característica comprobada de la app de referencia. Metáfora de la experiencia en Locke; no se requiere introducir música, ritmo obligatorio ni un motor adicional. Pendiente implementar y probar.
