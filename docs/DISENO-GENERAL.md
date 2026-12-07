@@ -64,3 +64,14 @@ Tierra del año 3000 como hogar futurista de Sofía, exploradora que viaja en su
 ### Primer contraste de producción — propuesta
 
 Terminar la caverna como aventura extensa; después producir una experiencia de novela visual o narrativa breve con los frameworks existentes. La Ciudad Ideal de Platón permite probar el formato sin crear otro planeta completo; el caso Sartre ya configurado (Café de las Máscaras / Sala de los Dos Caminos) permite una segunda prueba en otro filósofo. Ver [Platón](mundos/PLATON.md) y [Sartre](SARTRE-DISENO.md). No exigir una aventura extensa por filósofo. Mantener cinco capítulos de Platón según diseño rector, sin dar por construidos sus accesos.
+
+
+## Mecánica del empirismo: el mundo adquiere color con la experiencia — 7-dic-2026
+
+El autor ha probado en otra implementación de Sofía una mecánica que le gusta: en el mundo de Hume, el terreno jugable empieza sin color y se colorea conforme Sofía pasa por él. Registrar como dirección de diseño para nuestros mundos empiristas, no como implementación ya realizada.
+
+- Mantener suelo y plataformas inicialmente blancos/grises, con contornos y peligros legibles. Revelar sus colores originales progresivamente al recorrerlos o interactuar con ellos; no pintar solo con un filtro global ni revelar todo al entrar.
+- El color descubierto representa la huella de la experiencia en la mente, no la creación literal de la realidad exterior. Propuesta técnica: máscara de revelado o estado por tile/zona, persistente por escena y partida; reutilizar los mapas y colisiones, sin necesidad de añadir física nueva. Conservar lo descubierto al regresar. Probar saltos, rendimiento móvil y guardado.
+- Locke: tabula rasa como metáfora de la adquisición de ideas a partir de sensación y reflexión. Hume: distinguir impresiones vivas de ideas menos vivas que reproducen las impresiones simples; asociar experiencias en la imaginación. La causalidad y la inducción pueden trabajarse aparte mediante acontecimientos repetidos y expectativas que no constituyen certeza lógica.
+- Posible eje epistemológico de cinco escenas para Hume (propuesta): llegada sin color; valle de las impresiones; galería de recuerdos e ideas; taller de asociación; laboratorio de hábito y causalidad. Nous interviene mediante diálogos y no requiere seguimiento físico permanente. Introducir los conceptos a partir de lo experimentado y usar actividades existentes; el porcentaje de terreno coloreado no acredita por sí solo comprensión.
+- No reconstruir mundos o sistemas ya funcionales; este efecto debe ser un componente configurable y reutilizable, con variantes por filósofo. No confundir una metáfora jugable con una tesis filosófica literal.
