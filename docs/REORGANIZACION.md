@@ -155,3 +155,10 @@ El Eco, el Titiritero y el Guardián usan ilustraciones 2D con cuatro poses dist
 ### Sombra Encadenada
 
 La Sombra Encadenada es un rival independiente en `playground.html?mode=bestiary&enemy=encadenada`. Su hoja transparente contiene cuatro fotogramas por acción: reposo, caminar, correr, arrastrarse, corte, golpe pesado, bloqueo, ruptura de cadenas, reacción, derrota, fase de vacío y proyección. Los ataques se resuelven en su fotograma de impacto y el bloqueo protege de frente. La fase de vacío es intangible. Se puede practicar en la Caverna o en el Hiperuráneo.
+
+
+### Sincronización del autor — 8 de diciembre de 2026
+
+Se integran los cambios locales de mantenimiento con los 36 commits nuevos de GitHub hasta 0ad5108, conservando las nuevas mecánicas, recursos, laboratorios y decisiones. Los conflictos de formato se resuelven conservando la implementación remota y las extracciones locales; el enlace al centro de desarrollo se mantiene en Pausa. TypeScript y las 187 pruebas automatizadas pasan. Las limitaciones de pruebas de navegador anotadas el 4 de diciembre no se consideran resueltas por esta sincronización.
+
+La carpeta externa filosofia/tile se copia íntegra a recursos/tiles/kenney, con los paquetes y sus subcarpetas temáticas, licencias y archivos comprimidos. No se mueven los originales ni se añade esta biblioteca a public: versionarla no implica cargarla completa en el juego.
