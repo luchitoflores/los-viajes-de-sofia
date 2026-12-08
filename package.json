@@ -59,10 +59,17 @@
     "tiled:preparar": "python frameworks/tiled/tools/preparar-atlas.py",
     "test:taller-mapas": "python tests/browser_tiled_workshop.py",
     "tiled:generar": "node --experimental-strip-types frameworks/tiled/tools/generar.mjs",
-    "tiled:preparar-respaldo": "python frameworks/tiled/tools/preparar-kenney.py"
+    "tiled:preparar-respaldo": "python frameworks/tiled/tools/preparar-kenney.py",
+    "lint": "eslint src frameworks scripts",
+    "format": "prettier --write \"{src,frameworks,scripts}/**/*.{ts,js,mjs,css}\"",
+    "format:check": "prettier --check \"{src,frameworks,scripts}/**/*.{ts,js,mjs,css}\"",
+    "build:fuentes": "npm run build -- --mode laboratorios"
   },
   "devDependencies": {
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
     "vite": "^6.3.5"
   },
   "dependencies": {

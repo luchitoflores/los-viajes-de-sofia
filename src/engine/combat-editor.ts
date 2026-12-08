@@ -25,9 +25,25 @@ export function combatEditor(
               ([id, a]) =>
                 `<option value="${id}" ${id === current.asset ? 'selected' : ''}>${escape(a.label ?? id)}</option>`
             )
+            .join('')}</select></label>${['x', 'y', 'scale', 'hp', 'speed', 'triggerRadius']
+            .map(
+              (k) =>
+                `<label>${
+                  (
+                    {
+                      x: 'Posición X',
+                      y: 'Apoyo de los pies Y',
+                      scale: 'Escala',
+                      hp: 'Vida',
+                      speed: 'Velocidad',
+                      triggerRadius: 'Distancia de encuentro',
+                    } as Record<string, string>
+                  )[k]
+                }<input type="number" step="any" data-combat="${k}" value="${(current as any)[k]}"></label>`
+            )
             .join(
               ''
-            )}</select></label>${['x', 'y', 'scale', 'hp', 'speed', 'triggerRadius'].map((k) => `<label>${({ x: 'Posición X', y: 'Apoyo de los pies Y', scale: 'Escala', hp: 'Vida', speed: 'Velocidad', triggerRadius: 'Distancia de encuentro' } as Record<string, string>)[k]}<input type="number" step="any" data-combat="${k}" value="${(current as any)[k]}"></label>`).join('')}<label>Comportamiento<select data-combat="behavior">${['static', 'patrol', 'chase'].map((v, i) => `<option value="${v}" ${v === current.behavior ? 'selected' : ''}>${['Quieto', 'Patrullar', 'Perseguir'][i]}</option>`).join('')}</select></label>${[
+            )}<label>Comportamiento<select data-combat="behavior">${['static', 'patrol', 'chase'].map((v, i) => `<option value="${v}" ${v === current.behavior ? 'selected' : ''}>${['Quieto', 'Patrullar', 'Perseguir'][i]}</option>`).join('')}</select></label>${[
             'beforeDialogue',
             'afterDialogue',
           ]

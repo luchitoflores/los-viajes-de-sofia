@@ -59,7 +59,29 @@ export function activityEditor(
     field('activity-error').textContent = (e as Error).message;
   };
   const rows = (kind: string, values: { id: string }[], fields: string[]) =>
-    `<fieldset><legend>${kind === 'reason' ? 'Razones' : kind === 'pair' ? 'Parejas' : 'Alternativas / elementos'}</legend><div id="rows-${kind}">${values.map((v, i) => `<div class="core-item" data-kind="${kind}" data-index="${i}"><label>ID<input data-field="id" value="${escape(String(v.id))}" required maxlength="90"></label>${fields.map((f) => (f === 'correct' || f === 'adequate' ? `<label><input type="checkbox" data-field="${f}" ${Reflect.get(v, f) ? 'checked' : ''}> ${f === 'correct' ? 'Es una respuesta válida' : 'Es una razón pertinente'}</label>` : `<label>${({ text: 'Texto', feedback: 'Retroalimentación', left: 'Elemento izquierdo', right: 'Elemento derecho', category: 'ID de categoría', consequence: 'Consecuencia narrativa' } as Record<string, string>)[f]}<textarea data-field="${f}" maxlength="600" required>${escape(String(Reflect.get(v, f) ?? ''))}</textarea></label>`)).join('')}<button type="button" data-remove="${kind}:${i}">Quitar</button></div>`).join('')}</div><button type="button" data-add="${kind}">Añadir</button></fieldset>`;
+    `<fieldset><legend>${kind === 'reason' ? 'Razones' : kind === 'pair' ? 'Parejas' : 'Alternativas / elementos'}</legend><div id="rows-${kind}">${values
+      .map(
+        (v, i) =>
+          `<div class="core-item" data-kind="${kind}" data-index="${i}"><label>ID<input data-field="id" value="${escape(String(v.id))}" required maxlength="90"></label>${fields
+            .map((f) =>
+              f === 'correct' || f === 'adequate'
+                ? `<label><input type="checkbox" data-field="${f}" ${Reflect.get(v, f) ? 'checked' : ''}> ${f === 'correct' ? 'Es una respuesta válida' : 'Es una razón pertinente'}</label>`
+                : `<label>${
+                    (
+                      {
+                        text: 'Texto',
+                        feedback: 'Retroalimentación',
+                        left: 'Elemento izquierdo',
+                        right: 'Elemento derecho',
+                        category: 'ID de categoría',
+                        consequence: 'Consecuencia narrativa',
+                      } as Record<string, string>
+                    )[f]
+                  }<textarea data-field="${f}" maxlength="600" required>${escape(String(Reflect.get(v, f) ?? ''))}</textarea></label>`
+            )
+            .join('')}<button type="button" data-remove="${kind}:${i}">Quitar</button></div>`
+      )
+      .join('')}</div><button type="button" data-add="${kind}">Añadir</button></fieldset>`;
   const render = () => {
     field('activity-id').value = id;
     field('activity-id').readOnly = existing;

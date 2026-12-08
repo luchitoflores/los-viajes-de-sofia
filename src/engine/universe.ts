@@ -2066,9 +2066,50 @@ export class Universe {
           (id) =>
             `<option value="${id}" ${id === object.asset ? 'selected' : ''}>${escape(id)}</option>`
         )
+        .join('')}</select></label><label>Acción<select id="world-action">${[
+        'examine',
+        'talk',
+        'collect',
+        'activate',
+        'open',
+        'activity',
+        'unlock',
+        'enter',
+        'concept',
+        'memory',
+        'return',
+        'portal',
+        'return-world',
+        'surface',
+        'lift',
+      ]
+        .map(
+          (type) =>
+            `<option value="${type}" ${type === (first?.type ?? 'examine') ? 'selected' : ''}>${
+              (
+                {
+                  examine: 'Examinar',
+                  talk: 'Hablar',
+                  collect: 'Recoger',
+                  activate: 'Activar',
+                  open: 'Abrir',
+                  activity: 'Minijuego',
+                  unlock: 'Desbloquear',
+                  enter: 'Entrar',
+                  concept: 'Concepto',
+                  memory: 'Recuerdo',
+                  return: 'Volver al escenario anterior',
+                  surface: 'Salir del interior al planeta',
+                  portal: 'Portal a otro planeta',
+                  'return-world': 'Regresar por el portal',
+                  lift: 'Usar ascensor',
+                } as Record<string, string>
+              )[type]
+            }</option>`
+        )
         .join(
           ''
-        )}</select></label><label>Acción<select id="world-action">${['examine', 'talk', 'collect', 'activate', 'open', 'activity', 'unlock', 'enter', 'concept', 'memory', 'return', 'portal', 'return-world', 'surface', 'lift'].map((type) => `<option value="${type}" ${type === (first?.type ?? 'examine') ? 'selected' : ''}>${({ examine: 'Examinar', talk: 'Hablar', collect: 'Recoger', activate: 'Activar', open: 'Abrir', activity: 'Minijuego', unlock: 'Desbloquear', enter: 'Entrar', concept: 'Concepto', memory: 'Recuerdo', return: 'Volver al escenario anterior', surface: 'Salir del interior al planeta', portal: 'Portal a otro planeta', 'return-world': 'Regresar por el portal', lift: 'Usar ascensor' } as Record<string, string>)[type]}</option>`).join('')}</select></label><label>Destino<select id="world-target"></select></label><label>Texto<textarea id="world-action-text" maxlength="2500">${escape(first && 'text' in first ? first.text : object.label)}</textarea></label><label>Requiere marcas (separadas por comas)<input id="world-requires" value="${escape((b?.requires ?? []).join(', '))}"></label><label>Marcas de recompensa<input id="world-rewards" value="${escape(first && 'reward' in first ? (first.reward?.flags ?? []).join(', ') : '')}"></label><button id="world-save-behavior">Aplicar comportamiento</button></fieldset>`
+        )}</select></label><label>Destino<select id="world-target"></select></label><label>Texto<textarea id="world-action-text" maxlength="2500">${escape(first && 'text' in first ? first.text : object.label)}</textarea></label><label>Requiere marcas (separadas por comas)<input id="world-requires" value="${escape((b?.requires ?? []).join(', '))}"></label><label>Marcas de recompensa<input id="world-rewards" value="${escape(first && 'reward' in first ? (first.reward?.flags ?? []).join(', ') : '')}"></label><button id="world-save-behavior">Aplicar comportamiento</button></fieldset>`
     );
     root.insertAdjacentHTML(
       'beforeend',

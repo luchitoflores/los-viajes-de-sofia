@@ -23,17 +23,8 @@ import { sceneActionsEditor } from './scene-actions-editor';
 import { validateConnections } from '../worlds/generator';
 import type { WorldDefinition } from '../worlds/schema';
 
-const routes = [
-  'personajes',
-  'misiones',
-  'edicion',
-  'dialogos',
-  'apariencia',
-  'eventos',
-  'preguntas',
-  'minijuegos',
-];
-export const isCoreRoute = () => routes.includes(location.hash.replace(/^#\//, '').split('?')[0]);
+import { isCoreRoute } from './core-routes';
+export { isCoreRoute };
 interface CoreHost {
   exit: (sameScene: boolean, changed: boolean) => Promise<void>;
   universe: Universe;
@@ -72,11 +63,13 @@ export function bindCoreWorkbench(host: CoreHost) {
   closeButton.classList.remove('compact-icon');
   closeButton.title = 'Cerrar y volver al juego';
   closeButton.setAttribute('aria-label', 'Cerrar editor');
-  const launcher = document.createElement('a');
-  launcher.id = 'core-launcher';
-  launcher.href = '#/edicion';
-  launcher.textContent = 'Abrir motor / edición';
-  document.querySelector('footer span')?.append(launcher);
+  if (!document.getElementById('core-launcher')) {
+    const launcher = document.createElement('a');
+    launcher.id = 'core-launcher';
+    launcher.href = '#/edicion';
+    launcher.textContent = 'Abrir motor / edición';
+    document.querySelector('footer span')?.append(launcher);
+  }
   new ResizeObserver(() => {
     document.documentElement.style.setProperty(
       '--core-nav-height',
