@@ -126,3 +126,32 @@ El archivo del autor se conserva en art-source/prototipos/dialogue-studio-v2-pla
 Verificación de estabilización: TypeScript, ESLint, Prettier, Vite y 180 pruebas automatizadas correctas. La prueba de carga de Platón recorre A–E con un borrador antiguo, solicita recursos optimizados, conserva sus suelos y no registra errores JavaScript; incluye toque emulado horizontal, no teléfono físico. Las evidencias adicionales de navegador se conservan localmente en captures/revision-browser-*.txt.
 
 Límites de la revisión: la batería completa de navegador todavía no queda aprobada. Core alcanza la edición y las cuatro resoluciones, pero busca un marcador de conversación que permanece oculto; nave busca un botón antiguo; inicio usa una URL fija (corregida para aceptar SOFIA_URL) y después espera otro marcador oculto. Derrota pierde la fase hold durante su sondeo; la prueba adicional de navegación rápida entre rutas también agotó su espera. Estos resultados requieren distinguir pruebas desactualizadas de defectos reales antes de publicar o declarar terminada la estabilización. No se publicaron estos cambios. Tamaño medido de dist: 107.459.646 bytes (102,48 MiB), frente a 263.402.602 bytes anteriores. main.ts tiene 1.098 líneas tras formatearlo.
+### Sombras de la ignorancia en el laboratorio de Mecánicas
+
+En `playground.html?mode=ignorance` se prueban dos sombras originales con animaciones de seis fotogramas. La Rastreadora persigue a Sofía y hace daño por contacto. La Veladora patrulla y lanza ecos oscuros después de que Sofía disipe a la primera. F o el botón Pulso permiten responder. El encuentro utiliza el controlador de combate común, incluido el reintento, y su estado dura solo durante la prueba.
+
+### Pruebas visuales de lógica, Sartre y Platón
+
+En Mecánicas, la lógica se prueba con soportes quebrados y estructuras reforzadas; Sartre, con máscaras atadas y puertas abiertas. Las siluetas de Platón son cuatro PNG transparentes que revelan su figura al iluminarlas. Los objetivos ocupan posiciones separadas y se reponen después de mostrar el resultado. Se apunta hacia cualquier ángulo al arrastrar el botón Pulso, al tocar el escenario o con I/J/K/L. F y Espacio disparan. El pulso de Sofía sale del emisor de su mano y el de la nave, de su proa. La representación material de los proyectiles se aplica al laboratorio, incluido el combate.
+
+### Bestiario 2D en el laboratorio
+
+La prueba `playground.html?mode=bestiary` incluye la Sombra de Platón, el Velo del Escepticismo y la Piedra del Estoico. Sus hojas PNG transparentes tienen seis fotogramas de 160 × 160. Se puede elegir rival y probar los mismos sprites y reglas de combate en la caverna o en un fondo de prueba iluminado inspirado en el Hiperuráneo. El escenario se cambia en el laboratorio, sin aplicar cambios a un mundo narrativo.
+
+El Bestiario inicia con Sofía a la izquierda y el rival a la derecha. Las barras aparecen al entrar en alcance. Sofía tiene 16 puntos de vida; los rivales tienen 16 o 20. La Sombra ataca por contacto; el Velo y la Piedra alternan orbes altos azules y bajos dorados desde lejos, con aviso antes del disparo. La colisión de Sofía se reduce al agacharse y el salto evita los orbes bajos.
+
+Los rivales del Bestiario tienen ataques propios. La Sombra persigue y golpea por contacto; el Velo lanza un abanico de tres orbes azules; la Piedra lanza orbes bajos dorados y alterna entre ojo cerrado y abierto. Solo un disparo al ojo abierto le quita vida. El brillo del ojo marca la ventana vulnerable.
+
+La práctica añade Golpe cercano (G) y un lanzador 2D para Sofía. El Velo abre su abanico hacia arriba para dejar espacio al agacharse. La Piedra conserva el ojo vulnerable y la puntería se corrige levemente si el disparo ya va hacia el ojo abierto.
+
+El Bestiario usa una plataforma de 192 px de alto cuya superficie coincide con el suelo de colisión, el punto de aparición y el de reintento. La colisión del ojo abierto de la Piedra recorre el trayecto del proyectil entre fotogramas. Un impacto válido muestra una chispa y quita dos puntos de vida.
+
+El emisor de Sofía en el Bestiario es compacto, angular y sujeto al antebrazo. En pantalla completa vertical, la arena conserva sus proporciones al centro de la pantalla y los controles táctiles quedan abajo.
+
+El laboratorio incorpora el Eco Susurrante (ráfaga de dos susurros altos y uno bajo), el Titiritero Sombrío (marioneta unida por un hilo y nudo vulnerable al iluminarse) y el Guardián Ciego de la Cima (onda baja precedida de una postura de carga). Los tres tienen hojas PNG animadas y se pueden probar en ambos escenarios del Bestiario.
+
+El Eco, el Titiritero y el Guardián usan ilustraciones 2D con cuatro poses distintas: reposo, preparación, ataque y recuperación. Los fotogramas se sincronizan con la salida del proyectil. El Guardián alza ambos brazos antes del golpe y produce un temblor breve al lanzar la onda.
+
+### Sombra Encadenada
+
+La Sombra Encadenada es un rival independiente en `playground.html?mode=bestiary&enemy=encadenada`. Su hoja transparente contiene cuatro fotogramas por acción: reposo, caminar, correr, arrastrarse, corte, golpe pesado, bloqueo, ruptura de cadenas, reacción, derrota, fase de vacío y proyección. Los ataques se resuelven en su fotograma de impacto y el bloqueo protege de frente. La fase de vacío es intangible. Se puede practicar en la Caverna o en el Hiperuráneo.

@@ -742,6 +742,7 @@ async function startPhaser(): Promise<void> {
     modal(
       `<div class="eyebrow">PAUSA</div><h2>Un descanso para pensar</h2><p>En interiores: Espacio, ↑ o W para saltar. En móvil, desliza hacia arriba sobre el escenario. Un toque sigue dirigiendo a Sofía.</p><p>Tu progreso se guarda en este navegador.</p><p>Modo ${modeName(PLAY_MODE)} · Guardado automático local.</p>${buttons(['continue', 'Continuar'], ['save-game', 'Guardar con nombre'], ['play-modes', 'Menú principal'], ['change-mode', 'Cambiar modo'], ['core-settings', 'Motor y edición'], ['restart-menu', 'Empezar de nuevo'], ['galaxy', 'Galaxia'])}`
     );
+    el('panel').insertAdjacentHTML('beforeend', '<a class="dev-center-link" href="./laboratorios.html" target="_blank" rel="noopener">Centro de desarrollo · Laboratorios y frameworks</a>');
     action('continue', closeModal);
     action('save-game', menus.save);
     action('play-modes', playMenu);

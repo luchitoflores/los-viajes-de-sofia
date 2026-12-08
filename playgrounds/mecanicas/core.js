@@ -4,6 +4,16 @@
  */
 export const MODES = Object.freeze({
   combat:{id:'combat',title:'Combate común',philosopher:'Laboratorio aislado',action:'Pulso de energía',instruction:'F o botón Pulso. Tres impactos por enemigo. Prueba derrota y reintento; no se guardan partidas. El encapuchado y la vasija de prueba usan el mismo controlador.',background:'cave',projectile:'pulse',targetSpeed:0,targets:[]},
+  bestiary:{
+    id:'bestiary',title:'Bestiario 2D',philosopher:'Laboratorio de combate',
+    action:'Pulso de Sofía',instruction:'Elige un rival y acércate para iniciar. Cada rival tiene un ataque y una forma de esquivarlo.',
+    background:'cave',projectile:'pulse',targetSpeed:0,targets:[]
+  },
+  ignorance:{
+    id:'ignorance',title:'Sombras de la ignorancia',philosopher:'Sofía · Conocimiento y filosofía',
+    action:'Pulso de claridad',instruction:'La Rastreadora persigue a Sofía y la Veladora lanza ecos oscuros. Defiende la sabiduría con F o Pulso y avanza hacia la segunda sombra.',
+    background:'cave',projectile:'pulse',targetSpeed:0,targets:[]
+  },
   movement: {
     id:'movement', title:'Mecánicas de Sofía', philosopher:'Laboratorio de movimiento',
     action:'Movimiento lateral 2D',
@@ -13,7 +23,7 @@ export const MODES = Object.freeze({
   fallacies: {
     id:'fallacies', title:'Cazar falacias', philosopher:'Laboratorio de lógica',
     action:'Disparo de análisis',
-    instruction:'Dispara solamente contra afirmaciones falaces. No destruyas los razonamientos fundamentados.',
+    instruction:'Rompe los soportes agrietados. Conserva las estructuras que se sostienen con varias conexiones.',
     background:'galaxy', projectile:'pulse', targetSpeed:74,
     targets:[
       {id:'ad-populum',label:'Todos lo creen; por eso es verdad',valid:true,tag:'AD POPULUM',explanation:'La popularidad no demuestra que una proposición sea verdadera.'},
@@ -26,7 +36,7 @@ export const MODES = Object.freeze({
   },
   shadows: {
     id:'shadows',title:'Iluminar las sombras',philosopher:'Platón · La caverna',
-    action:'Haz de luz',instruction:'Ilumina las sombras para reconocer sus fuentes. No son enemigos.',
+    action:'Haz de luz',instruction:'Apunta la luz a las siluetas para descubrir qué figura está proyectando cada sombra.',
     background:'cave',projectile:'light',targetSpeed:55,
     targets:[
       {id:'horse',label:'Sombra del caballo',valid:true,sprite:'horse',tag:'CABALLO',explanation:'La sombra depende del caballo y de la luz; no es el caballo mismo.'},
@@ -37,7 +47,7 @@ export const MODES = Object.freeze({
   },
   badFaith: {
     id:'badFaith',title:'Desmontar la mala fe',philosopher:'Sartre · Libertad situada',
-    action:'Pulso de reflexión',instruction:'Cuestiona excusas que ocultan elecciones. No confundas límites reales con mala fe.',
+    action:'Pulso de reflexión',instruction:'Rompe las ataduras de las máscaras. Las puertas abiertas representan opciones que ya puedes ver.',
     background:'galaxy',projectile:'pulse',targetSpeed:68,
     targets:[
       {id:'rol',label:'Soy solo mi cargo; no puedo elegir',valid:true,tag:'MALA FE',explanation:'Reducirse por completo a un rol puede ocultar la libertad situada.'},
