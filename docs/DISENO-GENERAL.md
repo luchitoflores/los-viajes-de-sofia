@@ -1,5 +1,18 @@
 # Diseño general y prioridades de autoría
 
+## Regla prioritaria de diseño: la filosofía se experimenta mediante las plataformas — 9-dic-2026
+
+Directriz explícita del autor para la planificación de todos los mundos y ejes. Prevalece sobre propuestas anteriores incompatibles de escenarios meramente decorativos, economías, NPC conversacionales secundarios o mecánicas de juego independientes. No implica que las funcionalidades descritas estén ya implementadas.
+
+- Diseñar cada nivel como un recorrido de plataformas y terrenos cuya interacción permita experimentar el concepto filosófico. Los fondos parallax y la ambientación refuerzan esa experiencia, pero no la sustituyen. No basta dibujar una casa, mercado, ciudad, reloj o símbolo: especificar qué hace el terreno, cómo se recorre y qué concepto permite comprender.
+- Mantener los verbos de juego de Sofía: correr, saltar y nadar. No exigir nuevos controles, sistemas económicos, compras ni géneros de juego distintos por filósofo.
+- Libertad para combinar plataformas horizontales, verticales, circulares y ruedas o plataformas dependientes entre sí; superficies que aparecen, desaparecen, se deshacen al pisarlas, se congelan, derriten o transforman (p. ej. fuego a hielo); interruptores y palancas; desplazamiento entre pisos o zonas; cambios de terreno y parallax al decidir o alcanzar un punto. Usar suelo firme, hielo, terreno volcánico, agua para nadar, viento, fuego y otras variantes compatibles. Reutilizar comportamientos parametrizables; no limitar artificialmente estas combinaciones.
+- Monedas exclusivamente recolectables: orientan el recorrido y los enemigos las sueltan al ser pisados. Runas coleccionables forman el nombre del filósofo. No usar monedas para pagar, comprar ni como requisito de una economía.
+- Enemigos: patrulla de un lado a otro, sin diálogo. El filósofo es el interlocutor del mundo y conversa únicamente cuando el recorrido de plataformas lo requiera; no interrumpir constantemente los saltos. En mundos compartidos, el representante del nivel cumple esa función.
+- Evitar exigir casas, ciudades, personajes o arquitecturas detalladas cuya producción exceda las posibilidades del autor. Priorizar tiles, sprites reutilizables, comportamientos físicos y fondos parallax.
+- Formato para futuras propuestas: filósofo y eje; concepto riguroso en pocas líneas; recorrido por tramos con terreno, comportamiento de las plataformas, acción concreta de Sofía y aprendizaje asociado; diálogo filosófico solo donde resulte pertinente. La mecánica debe ser comprensible y jugable incluso sin leer las explicaciones. Distinguir siempre metáfora jugable de doctrina literal. Proponer y acordar antes de implementar.
+- Conservar la organización aprobada de planetas individuales y compartidos y las experiencias existentes; adaptar solo lo necesario. No exigir cinco habitaciones distintas si un recorrido reutilizable y transformable funciona mejor. La regla no implica reconstrucción del juego ni eliminación automática de contenidos.
+
 ## Dirección vigente acordada con el autor
 
 - GDevelop es la implementación principal para nuevas ediciones: `public/lab/gdevelop/propuesta-platon-parallax.json` conforme al catálogo y a las instrucciones de autoría de esa carpeta; Phaser conserva su funcionalidad previa y Godot queda experimental. No ejecutar generadores sobre proyectos modificados por el autor.
