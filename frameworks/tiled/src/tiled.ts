@@ -15,6 +15,7 @@ export interface TiledObject {
   height?: number;
   rotation?: number;
   visible?: boolean;
+  polygon?: { x: number; y: number }[];
   properties?: TiledProperty[];
 }
 export interface TiledLayer {

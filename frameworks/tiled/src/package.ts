@@ -93,7 +93,7 @@ export async function tiledPackage(source: TiledMap) {
     {
       name: 'LEEME.txt',
       data: new TextEncoder().encode(
-        'Abrir escenario.tmx en Tiled. Mantener tilesets e imagenes. El terreno utiliza el atlas Kenney original sin recortes. Los fondos permanecen separados. Kenney CC0; los recursos propios de Sofia conservan su autoria.\n'
+        'Abrir escenario.tmx en Tiled. Mantener tilesets e imagenes. Los fondos permanecen separados. Kenney CC0; los recursos propios de Sofia conservan su autoria.\n'
       ),
     }
   );

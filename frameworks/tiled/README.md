@@ -2,6 +2,8 @@
 
 ## Flujo vigente: atlas original + TSX + TMX
 
+El preset [Caverna y curvas](../../mapas.html?map=caverna-curvas) se abre en el playground de mapas y se puede descargar como paquete editable para Tiled. `createCurvedCave` de `src/cave.ts` ensambla el [material de piedra](../../public/maps/taller/piedra-curva) con cuatro curvas de 128 × 128 px, dos bordes rectos de 64 × 64 px y un tile de relleno. Los PNG adaptan la piedra CC0 de Kenney con un tinte y bordes nuevos. El suelo usa ocho segmentos de pendiente por curva y el techo usa colisión sólida escalonada. En el playground, **Ver colisiones** muestra la geometría y **Descargar mapa + imágenes para Tiled** exporta el conjunto. La [muestra visual](../../public/lab/curvas-caverna.html) conserva las descargas individuales.
+
 El terreno usa `public/maps/taller/atlas/spritesheet-tiles-default.png` completo: tiles de 64×64, margen 0 y separación 1. `kenney-default.tsx` contiene nombres y colisiones; `kenney-double.tsx` corresponde a la hoja de 128×128 (separación 1), como alternativa, no se mezcla automáticamente con mapas de 64. Los PNG son copias exactas de los originales Kenney.
 
 Abrir `public/maps/taller/atlas/rampas-ascenso.tmx` en Tiled. Hay cinco plantillas, con terreno pintable por celdas y fondos separados. Son adaptaciones a la cuadrícula de 64, no los recortes del respaldo anterior ni sustituciones de la aventura. El generador y su descarga usan el mismo atlas; las rampas emplean las piezas Kenney inclinadas con volteo horizontal. El paquete contiene `escenario.tmx`, TSX e imágenes compartidas. El renderizador usa fotogramas de una textura y el importador conserva el atlas completo: no exporta un PNG por tile.

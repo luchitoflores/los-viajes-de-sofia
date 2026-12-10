@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caverna y curvas · Los Viajes de Sofía</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; }
+    body { margin: 0; background: #101921; color: #e5eff0; }
+    main { max-width: 1080px; margin: auto; padding: 24px clamp(16px, 4vw, 48px) 48px; }
+    a { color: #a6dfda; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin: 16px 0 0; }
+    p { color: #bdd1d6; }
+    label { display: inline-flex; gap: 8px; align-items: center; padding: 8px 0 14px; }
+    canvas { display: block; max-width: 100%; height: auto; }
+    #caverna { width: 100%; border-radius: 14px; outline: 1px solid #45626d; background: url("gdevelop/assets/kenney-caverna-remastered/mid.png") center / cover, radial-gradient(ellipse at 26% 55%, #335565, #152833 72%); }
+    #piezas { display: grid; grid-template-columns: repeat(auto-fit, minmax(138px, 1fr)); gap: 12px; }
+    article { background: #192a35; border: 1px solid #385762; border-radius: 10px; padding: 12px; }
+    article strong, article a { display: block; margin-top: 8px; }
+    article canvas { background: #0e1c24; border-radius: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <a href="../laboratorios.html">← Centro de desarrollo</a>
+  <h1>Caverna y curvas</h1>
+  <p>Las curvas de subida, bajada y techo usan la textura de piedra de Kenney.</p>
+  <label><input id="guias" type="checkbox"> Ver contorno y rejilla de 64 px</label>
+  <canvas id="caverna" width="1024" height="448" role="img"
+    aria-label="Caverna con un suelo que sube y baja suavemente y un techo que se estrecha sobre el paso central"></canvas>
+  <h2>Piezas para montar la curva</h2>
+  <p>Importa cada curva como una imagen de 128 × 128 px. En la rejilla ocupa 2 × 2 celdas. Empalma sus extremos con los tramos rectos de 64 × 64 px. Para un nivel jugable, dibuja una colisión de varios segmentos que siga el borde.</p>
+  <div id="piezas"></div>
+</main>
+<script>
+  const cell = 64;
+  const echo = 24;
+  const palette = {
+    fill: '#314954',
+    border: '#152631',
+    rim: '#b7d4cf',
+    guide: '#ffd784',
+  };
+  const pieces = [
+    { id: 'suelo-recto', name: 'Suelo recto', width: cell, left: 0, right: 0, roof: false },
+    { id: 'suelo-subida', name: 'Curva de subida', width: 2 * cell, left: cell, right: 0, roof: false },
+    { id: 'suelo-bajada', name: 'Curva de bajada', width: 2 * cell, left: 0, right: cell, roof: false },
+    { id: 'techo-recto', name: 'Techo recto', width: cell, left: cell, right: cell, roof: true },
+    { id: 'techo-descenso', name: 'Curva de techo descendente', width: 2 * cell, left: cell, right: 2 * cell, roof: true },
+    { id: 'techo-ascenso', name: 'Curva de techo ascendente', width: 2 * cell, left: 2 * cell, right: cell, roof: true },
+  ];
+
+  const stone = new Image();
+  let stonePattern;
+
+  function trace(context, piece, x, y) {
+    const midpoint = x + piece.width / 2;
+    context.moveTo(x, y + piece.left);
+    context.bezierCurveTo(midpoint, y + piece.left, midpoint, y + piece.right, x + piece.width, y + piece.right);
+  }
+
+  function drawPiece(context, piece, x, y, solidEdge, guides = false) {
+    context.save();
+    context.beginPath();
+    trace(context, piece, x, y);
+    context.lineTo(x + piece.width, solidEdge);
+    context.lineTo(x, solidEdge);
+    context.closePath();
+    context.clip();
+    const top = Math.min(y + piece.left, y + piece.right, solidEdge);
+    const bottom = Math.max(y + piece.left, y + piece.right, solidEdge);
+    context.fillStyle = stonePattern || palette.fill;
+    context.fillRect(x, top, piece.width, bottom - top);
+    context.fillStyle = '#1b3a4990';
+    context.fillRect(x, top, piece.width, bottom - top);
+    for (const [offset, color, width] of [
+      [piece.roof ? -echo : echo, '#273d4860', 28],
+      [piece.roof ? -9 : 9, '#62878c', 9],
+      [0, palette.border, 4],
+      [piece.roof ? -4 : 4, palette.rim, 3],
+    ]) {
+      context.beginPath();
+      trace(context, piece, x, y + offset);
+      context.strokeStyle = color;
+      context.lineWidth = width;
+      context.stroke();
+    }
+    context.restore();
+    if (guides) {
+      context.beginPath();
+      trace(context, piece, x, y);
+      context.strokeStyle = palette.guide;
+      context.lineWidth = 2;
+      context.stroke();
+    }
+  }
+
+  const scene = document.querySelector('#caverna');
+  const context = scene.getContext('2d');
+  const guides = document.querySelector('#guias');
+  const route = [0, 0, 0, 0, 1, 0, 0, 0, 0, 2, 0, 0, 0, 0];
+
+  function render() {
+    context.clearRect(0, 0, scene.width, scene.height);
+    let x = 0;
+    for (const segment of route) {
+      const outer = segment === 0 && (x < 256 || x >= 768);
+      drawPiece(context, pieces[segment], x, outer ? 320 : 256, scene.height, guides.checked);
+      drawPiece(context, pieces[segment + 3], x, outer ? 0 : segment ? 0 : 64, 0, guides.checked);
+      x += pieces[segment].width;
+    }
+    if (guides.checked) {
+      context.beginPath();
+      for (let column = cell; column < scene.width; column += cell) {
+        context.moveTo(column, 0);
+        context.lineTo(column, scene.height);
+      }
+      for (let row = cell; row < scene.height; row += cell) {
+        context.moveTo(0, row);
+        context.lineTo(scene.width, row);
+      }
+      context.strokeStyle = '#ffffff29';
+      context.lineWidth = 1;
+      context.stroke();
+    }
+  }
+
+  function addPieceCard(piece) {
+    const card = document.createElement('article');
+    const tile = document.createElement('canvas');
+    tile.width = tile.height = piece.width;
+    drawPiece(tile.getContext('2d'), piece, 0, 0, piece.roof ? 0 : tile.height);
+    tile.setAttribute('aria-hidden', 'true');
+    const name = document.createElement('strong');
+    name.textContent = piece.name;
+    const download = document.createElement('a');
+    download.download = piece.id + '.png';
+    download.href = tile.toDataURL('image/png');
+    download.textContent = 'Descargar PNG';
+    download.setAttribute('aria-label', 'Descargar PNG: ' + piece.name);
+    card.append(tile, name, download);
+    document.querySelector('#piezas').append(card);
+  }
+  function showPieces() {
+    render();
+    pieces.forEach(addPieceCard);
+  }
+
+  guides.addEventListener('change', render);
+  stone.addEventListener('load', () => {
+    stonePattern = context.createPattern(stone, 'repeat');
+    showPieces();
+  });
+  stone.addEventListener('error', showPieces);
+  // Embedded CC0 tile so canvas exports also work when opened via file://.
+  stone.src = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAABGdBTUEAALGPC/xhBQAAAEtQTFRFq7a+qLS8tb/GyM/Vxs3TrbjAx87UqbW+xczSucLKrbjBs73FrLfAp7O8tL7GytDWwcnPzNLYqLS9usPKsLvDq7a/z9XaprK7u8TLQZ6eigAAAVdJREFUWMPt19uSgyAMAFB6U9taBQO4//+l2wpqSOgl7s50Z2seGXJeTEJUXz8M9QlA41yPwrlGBjQ9i0YEdBzoRECfiQTw12hbLQd0295yB+AaWgromDgCRgoYAngp4LPAOXxz587LADvfsYuAy3znsgjIfesPAop7wIHnH27nBQHgHgAcGO5CCkBJWndqWcMEGMq+jILChXOab51GoPIsKlx0ChfesR7z6+NUy3uavw/nUVDru/AGgM4cKcBmjhRgMycF4qwfI/NesHZJAM3LVosAwwEjAnwm/h/AZo4UYDNHCrCZIwUeN9MK/AJQ8PziKYD3X+AA4DmWzLK4Qyu8/5ZAGtqEN9Omj6PFO7TChW35S2zJHJtmWUeA0FqWXrXZJQOfqdwC/WzZXIG/CmykgCIASAFIga0R/PoNZW+2EcC73wtLwdQfVbqp7h43fY3z63C2C5nfzORyARQb4RYAAAAASUVORK5CYII=';
+</script>
+</body>
+</html>
